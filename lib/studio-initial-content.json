@@ -1,0 +1,798 @@
+{
+  "home": {
+    "eyebrow": {
+      "en": "Arjaa. For your next chapter.",
+      "ar": "أرجاء. لخطوتك القادمة."
+    },
+    "headline": {
+      "en": "Your future.",
+      "ar": "مستقبلك."
+    },
+    "headlineAccent": {
+      "en": "Wide open.",
+      "ar": "بلا حدود."
+    },
+    "description": {
+      "en": "Study abroad, with someone on your side.",
+      "ar": "ادرس في الخارج، ومعك من يساندك."
+    },
+    "descriptionAccent": {
+      "en": "Personal guidance for Omani students.",
+      "ar": "إرشاد شخصي للطلاب العُمانيين."
+    }
+  },
+  "programmes": [
+    {
+      "slug": "high-school-scholarship-mentoring",
+      "title": {
+        "en": "High School Scholarship Mentoring",
+        "ar": "إرشاد المنح للمرحلة الثانوية"
+      },
+      "audience": {
+        "en": "For High School Students",
+        "ar": "لطلاب المرحلة الثانوية"
+      },
+      "description": {
+        "en": "Expert advice and strategic guidance for high school students striving to secure prestigious government scholarships. Our mentors have been through the exact same process.",
+        "ar": "نصائح متخصصة وتوجيه استراتيجي لطلاب المرحلة الثانوية الساعين للحصول على منح حكومية مرموقة."
+      },
+      "benefits": [
+        {
+          "en": "Personalised scholarship strategy and university selection",
+          "ar": "خطة مخصصة للمنح الدراسية واختيار الجامعة المناسبة"
+        },
+        {
+          "en": "Personal statement and essay coaching from award recipients",
+          "ar": "إرشاد لكتابة البيان الشخصي ومقالات التقديم من حاصلين على منح دراسية"
+        },
+        {
+          "en": "Interview preparation and confidence building",
+          "ar": "الإعداد للمقابلات وبناء الثقة بالنفس"
+        },
+        {
+          "en": "Full application timeline and deadline management",
+          "ar": "تنظيم خطوات التقديم ومتابعة المواعيد النهائية"
+        }
+      ],
+      "image": "/assets/programmes-editorial/mentoring-photo.webp"
+    },
+    {
+      "slug": "takatuf-scholars-programme",
+      "title": {
+        "en": "Takatuf Scholars' Programme",
+        "ar": "برنامج رواد تكاتف"
+      },
+      "audience": {
+        "en": "Grade 11 Takatuf & Scholars Oman",
+        "ar": "لطلاب الصف الحادي عشر · رواد تكاتف ورواد عُمان"
+      },
+      "description": {
+        "en": "A dedicated course for Grade 11 students preparing to become elite candidates for Takatuf Oman or Scholars Oman. We know the selection criteria inside out and build your profile around it.",
+        "ar": "دورة متخصصة لطلاب الصف الحادي عشر للاستعداد للتقديم إلى برنامج رواد تكاتف أو رواد عُمان."
+      },
+      "benefits": [
+        {
+          "en": "Deep dive into Takatuf and Scholars Oman selection criteria",
+          "ar": "فهم معايير الاختيار في رواد تكاتف ورواد عُمان"
+        },
+        {
+          "en": "Academic preparation and subject-specific tutoring",
+          "ar": "التحضير الأكاديمي والدعم في المواد الدراسية"
+        },
+        {
+          "en": "Extracurricular and leadership profile development",
+          "ar": "تطوير الخبرات القيادية والأنشطة اللاصفية"
+        },
+        {
+          "en": "Mentorship from current Takatuf scholars at top universities",
+          "ar": "إرشاد من رواد تكاتف الدارسين حالياً في جامعات رائدة"
+        }
+      ],
+      "image": "/assets/programmes-editorial/scholars-photo.webp"
+    },
+    {
+      "slug": "life-abroad-scholarship-guidance",
+      "title": {
+        "en": "Life Abroad Scholarship Guidance",
+        "ar": "الإرشاد للدراسة والحياة في الخارج"
+      },
+      "audience": {
+        "en": "For Scholarship Recipients",
+        "ar": "للمبتعثين"
+      },
+      "description": {
+        "en": "Comprehensive guidance for scholarship recipients preparing for life and study abroad. From finding accommodation to managing finances and cultural adjustment we cover everything.",
+        "ar": "توجيه شامل للمبتعثين الذين يستعدون للحياة والدراسة في الخارج."
+      },
+      "benefits": [
+        {
+          "en": "Pre-arrival city and university orientation",
+          "ar": "التعرّف على الجامعة والمدينة قبل الوصول"
+        },
+        {
+          "en": "Accommodation search support and rental advice",
+          "ar": "المساعدة في البحث عن السكن وفهم ترتيبات الإيجار"
+        },
+        {
+          "en": "Financial planning, budgeting and scholarship management",
+          "ar": "التخطيط المالي وإدارة المنحة والميزانية"
+        },
+        {
+          "en": "Community connection with Arjaa scholars in your city",
+          "ar": "التواصل مع طلاب أرجاء في مدينتك"
+        }
+      ],
+      "image": "/assets/programmes-editorial/life-abroad-photo.webp"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "what-is-arjaa",
+      "category": "starting",
+      "question": {
+        "en": "What is ARJAA, and who is it for?",
+        "ar": "ما هي أرجاء، ولمن تقدم خدماتها؟"
+      },
+      "answer": {
+        "en": "ARJAA is an Omani-led study abroad consultancy and student community. We support Omani students as they explore universities, prepare applications and settle into life abroad, including students on scholarship and self-funded pathways.",
+        "ar": "أرجاء جهة للإرشاد الدراسي ومجتمع طلابي بقيادة عُمانية. ندعم الطلاب العُمانيين في استكشاف الجامعات وتجهيز الطلبات والاستقرار في الخارج، سواء عبر المنح والابتعاث أو الدراسة على النفقة الخاصة."
+      },
+      "link": {
+        "href": "/about",
+        "label": {
+          "en": "Get to know ARJAA",
+          "ar": "تعرّف على أرجاء"
+        }
+      }
+    },
+    {
+      "id": "why-arjaa",
+      "category": "starting",
+      "question": {
+        "en": "What makes ARJAA’s approach personal?",
+        "ar": "ما الذي يميز أسلوب أرجاء في الدعم؟"
+      },
+      "answer": {
+        "en": "We begin with your goals, circumstances and questions. Our approach is shaped by Omani experiences abroad, an understanding of different funding pathways and the importance of family involvement. Mentors and ambassadors bring a personal perspective to your planning.",
+        "ar": "نبدأ بأهدافك وظروفك وأسئلتك. تنطلق رؤيتنا من تجارب عُمانية في الخارج، وفهم مسارات التمويل المختلفة وأهمية مشاركة الأسرة. ويضيف المرشدون والسفراء خبراتهم الشخصية إلى رحلتك في التخطيط."
+      }
+    },
+    {
+      "id": "services",
+      "category": "starting",
+      "question": {
+        "en": "What can ARJAA help me with?",
+        "ar": "كيف يمكن لأرجاء مساعدتي؟"
+      },
+      "answer": {
+        "en": "Our support covers university and country guidance, mentoring and application preparation, student insights and community connections. This can include personal statements, interview practice, planning deadlines and preparing for arrival. Discuss your needs with us so we can agree on the right scope of support.",
+        "ar": "يشمل دعمنا الإرشاد لاختيار الجامعات والدول، والتوجيه والاستعداد للتقديم، وتجارب الطلاب والتواصل المجتمعي. وقد يتضمن ذلك إعداد البيان الشخصي ومقالات التقديم والتدريب على المقابلات وتنظيم المواعيد والاستعداد للوصول. ناقش احتياجاتك معنا لنحدد نطاق الدعم المناسب."
+      },
+      "link": {
+        "href": "/#programmes",
+        "label": {
+          "en": "Explore our programmes",
+          "ar": "استكشف برامجنا"
+        }
+      }
+    },
+    {
+      "id": "first-consultation",
+      "category": "starting",
+      "question": {
+        "en": "Is my first consultation free?",
+        "ar": "هل الاستشارة الأولى مجانية؟"
+      },
+      "answer": {
+        "en": "Yes. Your first conversation with ARJAA is complimentary. It is a chance to discuss your background, goals and timeline, ask initial questions and understand how we can support you before making a commitment.",
+        "ar": "نعم، استشارتك الأولى مع أرجاء مجانية. وهي فرصة لمناقشة خلفيتك وأهدافك وجدولك الزمني، وطرح أسئلتك الأولية، وفهم كيفية دعمنا لك قبل اتخاذ أي التزام."
+      },
+      "link": {
+        "href": "#faq-contact",
+        "label": {
+          "en": "Plan your first conversation",
+          "ar": "خطّط لحوارك الأول"
+        }
+      }
+    },
+    {
+      "id": "get-started",
+      "category": "starting",
+      "question": {
+        "en": "How do I get started?",
+        "ar": "كيف أبدأ مع أرجاء؟"
+      },
+      "answer": {
+        "en": "Use the consultation planner below, email arjaaom@gmail.com or contact us on WhatsApp. Tell us your current stage, the subjects or destinations you are considering and any important deadlines. You do not need to have everything figured out before you reach out.",
+        "ar": "استخدم نموذج طلب الاستشارة أدناه، أو راسل arjaaom@gmail.com، أو تواصل معنا عبر واتساب. أخبرنا بمرحلتك الحالية والتخصصات أو الوجهات التي تفكر فيها وأي مواعيد مهمة. لا تحتاج إلى اتخاذ جميع قراراتك قبل التواصل."
+      },
+      "link": {
+        "href": "#faq-contact",
+        "label": {
+          "en": "Talk to the team",
+          "ar": "تحدث مع الفريق"
+        }
+      }
+    },
+    {
+      "id": "location",
+      "category": "starting",
+      "question": {
+        "en": "Where does ARJAA operate?",
+        "ar": "أين تعمل أرجاء؟"
+      },
+      "answer": {
+        "en": "ARJAA operates across Oman and the United Kingdom. You can reach the team by email, WhatsApp or phone on +968 7266 5405 or +44 7879 050672. Contact us to arrange a suitable consultation time.",
+        "ar": "تعمل أرجاء بين عُمان والمملكة المتحدة. يمكنك التواصل مع الفريق عبر البريد الإلكتروني أو واتساب أو الهاتف على ‎+968 7266 5405 أو ‎+44 7879 050672. تواصل معنا لترتيب موعد استشارة مناسب."
+      }
+    },
+    {
+      "id": "when-to-start",
+      "category": "applications",
+      "question": {
+        "en": "When should I start preparing?",
+        "ar": "متى ينبغي أن أبدأ الاستعداد؟"
+      },
+      "answer": {
+        "en": "Starting around 12–18 months before your intended intake can give you time to research courses, prepare documents and consider scholarships. The right timeline depends on your course and application route. If your deadline is closer, share the dates with us so we can discuss what is still practical.",
+        "ar": "قد يمنحك البدء قبل موعد الدراسة بنحو ١٢–١٨ شهراً وقتاً للبحث عن البرامج وتجهيز المستندات واستكشاف المنح. يعتمد التوقيت المناسب على البرنامج ومسار التقديم. إذا كان الموعد أقرب، شاركنا التواريخ لنناقش الخطوات التي لا تزال ممكنة."
+      }
+    },
+    {
+      "id": "personal-statement",
+      "category": "applications",
+      "question": {
+        "en": "Can you help with my personal statement?",
+        "ar": "هل تساعدونني في كتابة البيان الشخصي؟"
+      },
+      "answer": {
+        "en": "Yes. Mentoring can help you identify relevant experiences, structure your ideas and improve your drafts. The statement should remain in your own voice and accurately reflect your experience. Follow the current instructions for each university or application platform.",
+        "ar": "نعم. يساعدك الإرشاد على اختيار التجارب ذات الصلة وتنظيم أفكارك وتحسين مسوداتك. ينبغي أن يعكس البيان أسلوبك وتجربتك بصدق. والتزم بالتعليمات الحالية لكل جامعة أو منصة تقديم."
+      }
+    },
+    {
+      "id": "interview-preparation",
+      "category": "applications",
+      "question": {
+        "en": "Do you offer interview preparation?",
+        "ar": "هل تقدمون تدريباً على المقابلات؟"
+      },
+      "answer": {
+        "en": "Yes. We can discuss interview preparation and practice suited to your intended programme. Sessions focus on explaining your motivation, discussing your experiences and responding clearly to questions. Tell us the interview format and date when you contact us.",
+        "ar": "نعم. يمكننا مناقشة الاستعداد والتدريب المناسبين لبرنامجك المستهدف. تركز الجلسات على توضيح دوافعك ومناقشة تجاربك والإجابة بوضوح عن الأسئلة. أخبرنا بنوع المقابلة وموعدها عند التواصل."
+      }
+    },
+    {
+      "id": "application-documents",
+      "category": "applications",
+      "question": {
+        "en": "What should I bring to my first conversation?",
+        "ar": "ماذا أجهّز قبل الاستشارة الأولى؟"
+      },
+      "answer": {
+        "en": "A short outline of your current qualifications, interests, preferred destinations and target start date is a useful starting point. If you already have a shortlist or an offer, mention it. The team can then explain which documents are relevant to your next step.",
+        "ar": "ابدأ بملخص لمؤهلاتك الحالية واهتماماتك والوجهات المفضلة وموعد الدراسة المستهدف. إذا كانت لديك قائمة جامعات أو قبول بالفعل، فاذكر ذلك. يوضح لك الفريق بعد ذلك المستندات المناسبة لخطوتك التالية."
+      }
+    },
+    {
+      "id": "family-involvement",
+      "category": "applications",
+      "question": {
+        "en": "Can my family be involved?",
+        "ar": "هل يمكن لعائلتي المشاركة؟"
+      },
+      "answer": {
+        "en": "Yes. Family involvement is welcome. Let us know when arranging your consultation who would like to join and which questions matter most, so the conversation can address the student’s plans and the family’s concerns together.",
+        "ar": "نعم، نرحّب بمشاركة الأسرة. أخبرنا عند ترتيب الاستشارة بمن يرغب في المشاركة وأهم الأسئلة، حتى يتناول الحوار خطط الطالب واستفسارات الأسرة معاً."
+      }
+    },
+    {
+      "id": "takatuf",
+      "category": "funding",
+      "question": {
+        "en": "Can ARJAA help with the Takatuf pathway?",
+        "ar": "هل تساعد أرجاء في الاستعداد لبرنامج رواد تكاتف؟"
+      },
+      "answer": {
+        "en": "We can discuss preparation for the Takatuf pathway, including organising your questions, application materials and interview preparation. Confirm the current eligibility rules, approved options and deadlines directly with the programme; these determine what you can apply for.",
+        "ar": "يمكننا مناقشة الاستعداد لبرنامج رواد تكاتف، بما يشمل تنظيم أسئلتك ومستندات التقديم والتحضير للمقابلات. تحقّق من شروط الأهلية والخيارات المعتمدة والمواعيد الحالية لدى البرنامج مباشرة، فهي التي تحدد ما يمكنك التقديم عليه."
+      }
+    },
+    {
+      "id": "self-funded",
+      "category": "funding",
+      "question": {
+        "en": "Do you support self-funded students?",
+        "ar": "هل تدعمون الطلاب على النفقة الخاصة؟"
+      },
+      "answer": {
+        "en": "Yes. ARJAA supports self-funded students as well as students exploring government-sponsored and other scholarship pathways. For self-funded study, we can discuss your shortlist, budget considerations and university funding opportunities to research.",
+        "ar": "نعم. تدعم أرجاء الطلاب على النفقة الخاصة والطلاب الذين يستكشفون الابتعاث الحكومي ومسارات المنح الأخرى. ويمكننا مناقشة قائمة جامعاتك واعتبارات الميزانية وفرص التمويل الجامعي التي تستحق البحث."
+      }
+    },
+    {
+      "id": "service-fees",
+      "category": "funding",
+      "question": {
+        "en": "How much do ARJAA’s services cost?",
+        "ar": "ما تكلفة خدمات أرجاء؟"
+      },
+      "answer": {
+        "en": "Fees depend on the type and extent of support you need. Your first consultation is free; contact the team for a breakdown of any further services, what is included and the applicable terms before you decide.",
+        "ar": "تعتمد الرسوم على نوع الدعم الذي تحتاج إليه ونطاقه. الاستشارة الأولى مجانية؛ تواصل مع الفريق للحصول على تفاصيل الخدمات الإضافية وما تشمله والشروط المطبقة قبل اتخاذ قرارك."
+      },
+      "link": {
+        "href": "#faq-contact",
+        "label": {
+          "en": "Ask about your options",
+          "ar": "اسأل عن الخيارات المناسبة لك"
+        }
+      }
+    },
+    {
+      "id": "study-budget",
+      "category": "funding",
+      "question": {
+        "en": "What costs should I plan for when studying abroad?",
+        "ar": "ما التكاليف التي أخطط لها للدراسة في الخارج؟"
+      },
+      "answer": {
+        "en": "Consider tuition, accommodation, food, transport, travel, insurance and any application or visa-related charges. Costs differ by course, city and circumstances. Use current university fee pages and accommodation listings to build your budget, and check exactly what any scholarship covers.",
+        "ar": "ضع في الحسبان الرسوم الدراسية والسكن والطعام والمواصلات والسفر والتأمين وأي رسوم للتقديم أو التأشيرة. تختلف التكاليف حسب البرنامج والمدينة والظروف. اعتمد على صفحات الرسوم الجامعية وإعلانات السكن الحالية لإعداد ميزانيتك، وتحقّق مما تغطيه المنحة تحديداً."
+      }
+    },
+    {
+      "id": "scholarship-guarantee",
+      "category": "funding",
+      "question": {
+        "en": "Does mentoring guarantee admission or a scholarship?",
+        "ar": "هل يضمن الإرشاد قبولاً جامعياً أو منحة؟"
+      },
+      "answer": {
+        "en": "No. Mentoring supports your preparation, but admissions and scholarship decisions are made by the university or awarding body. Requirements and competition vary. We focus on helping you understand your options and prepare thoughtfully.",
+        "ar": "لا. يدعم الإرشاد استعدادك، لكن قرارات القبول والمنح تصدر عن الجامعة أو الجهة المانحة. تختلف المتطلبات والمنافسة، ونركز على مساعدتك في فهم خياراتك والاستعداد لها بعناية."
+      }
+    },
+    {
+      "id": "study-destinations",
+      "category": "destinations",
+      "question": {
+        "en": "Which destinations can I explore with ARJAA?",
+        "ar": "ما وجهات الدراسة التي أستطيع استكشافها مع أرجاء؟"
+      },
+      "answer": {
+        "en": "Our destinations page lets you explore countries and institutions in one place. ARJAA’s published guidance includes the UK, USA and other destinations across Europe and beyond. Ask us about support for your particular country, course and funding route.",
+        "ar": "تتيح صفحة الوجهات استكشاف الدول والمؤسسات في مكان واحد. تشمل إرشادات أرجاء المنشورة المملكة المتحدة والولايات المتحدة ووجهات أخرى في أوروبا وخارجها. اسألنا عن الدعم المتاح لوجهتك وبرنامجك ومسار تمويلك."
+      },
+      "link": {
+        "href": "/destinations",
+        "label": {
+          "en": "Explore destinations",
+          "ar": "استكشف الوجهات"
+        }
+      }
+    },
+    {
+      "id": "university-choice",
+      "category": "destinations",
+      "question": {
+        "en": "Do I need to choose a university before contacting you?",
+        "ar": "هل أحتاج إلى اختيار جامعة قبل التواصل؟"
+      },
+      "answer": {
+        "en": "No. You can come with a favourite subject, a few countries in mind or simply an interest in studying abroad. We can help you compare course content, entry requirements, location and practical considerations before building a shortlist.",
+        "ar": "لا. يمكنك البدء بتخصص تحبه أو بعض الدول التي تفكر فيها أو مجرد رغبة في الدراسة بالخارج. نساعدك على مقارنة محتوى البرامج وشروط القبول والموقع والاعتبارات العملية قبل إعداد قائمة مختصرة."
+      }
+    },
+    {
+      "id": "recognition",
+      "category": "destinations",
+      "question": {
+        "en": "How do I check university recognition for Oman?",
+        "ar": "كيف أتحقّق من الاعتراف بالجامعة في عُمان؟"
+      },
+      "answer": {
+        "en": "Use the Ministry of Higher Education, Research and Innovation’s official university search, and confirm how its guidance applies to your specific programme, qualification and mode of study. Our destinations guide helps you explore; check the current official position before committing.",
+        "ar": "استخدم خدمة البحث الرسمية عن الجامعات لدى وزارة التعليم العالي والبحث العلمي والابتكار، وتحقّق من انطباق الإرشادات على برنامجك ومؤهلك ونمط دراستك تحديداً. يساعدك دليل الوجهات على الاستكشاف؛ راجع أحدث إرشادات الوزارة قبل الالتزام."
+      },
+      "link": {
+        "href": "https://eservices.moheri.gov.om/student/findextuniversity.aspx?culture=ar",
+        "label": {
+          "en": "Open the official ministry search",
+          "ar": "افتح البحث الرسمي للوزارة"
+        }
+      }
+    },
+    {
+      "id": "language-requirements",
+      "category": "destinations",
+      "question": {
+        "en": "Will I need an English language test?",
+        "ar": "هل أحتاج إلى اختبار للغة الإنجليزية؟"
+      },
+      "answer": {
+        "en": "This depends on the institution, course and your previous qualifications. Check the course’s current language requirements, accepted tests, minimum scores and any exemptions directly with the university. Bring those requirements to your consultation if you would like help planning your preparation.",
+        "ar": "يعتمد ذلك على المؤسسة والبرنامج ومؤهلاتك السابقة. تحقّق مباشرة لدى الجامعة من متطلبات اللغة الحالية والاختبارات المقبولة والدرجات الدنيا وأي إعفاءات. أحضر المتطلبات إلى الاستشارة إذا رغبت في المساعدة على تنظيم استعدادك."
+      }
+    },
+    {
+      "id": "after-offer",
+      "category": "life",
+      "question": {
+        "en": "Can ARJAA support me after I receive an offer?",
+        "ar": "هل يستمر دعم أرجاء بعد حصولي على القبول؟"
+      },
+      "answer": {
+        "en": "Yes. You can discuss pre-departure preparation, practical arrival questions and connecting with the student community. Tell us what support you need around accommodation, your new city and settling in so we can agree on the next steps.",
+        "ar": "نعم. يمكنك مناقشة الاستعداد للسفر والأسئلة العملية حول الوصول والتواصل مع المجتمع الطلابي. أخبرنا بالدعم الذي تحتاج إليه بشأن السكن والمدينة الجديدة والاستقرار لنحدد الخطوات التالية معاً."
+      }
+    },
+    {
+      "id": "ambassador-network",
+      "category": "life",
+      "question": {
+        "en": "How can I connect with an ARJAA ambassador?",
+        "ar": "كيف أتواصل مع أحد سفراء أرجاء؟"
+      },
+      "answer": {
+        "en": "Browse the team and scholar profiles, then request an introduction through ARJAA. Ambassadors can share their own experiences of study and everyday life. Introductions depend on availability and the relevance of their experience to your questions.",
+        "ar": "تصفّح ملفات الفريق والطلاب ثم اطلب التواصل عبر أرجاء. يستطيع السفراء مشاركة تجاربهم الشخصية في الدراسة والحياة اليومية. يعتمد ترتيب التواصل على التوافر ومدى ارتباط خبراتهم بأسئلتك."
+      },
+      "link": {
+        "href": "/scholars",
+        "label": {
+          "en": "Meet our student community",
+          "ar": "تعرّف على مجتمع طلابنا"
+        }
+      }
+    },
+    {
+      "id": "settling-in",
+      "category": "life",
+      "question": {
+        "en": "What is it like to settle into life abroad?",
+        "ar": "كيف تكون تجربة الاستقرار في الخارج؟"
+      },
+      "answer": {
+        "en": "Experiences differ. Learning a new city, academic expectations and daily routines can take time. Speaking with students already there, joining university societies and knowing where to find student support can help you build a routine and a sense of belonging.",
+        "ar": "تختلف التجارب من شخص لآخر. وقد يحتاج التعرف على المدينة ومتطلبات الدراسة والروتين اليومي إلى وقت. يساعدك التواصل مع الطلاب الموجودين هناك والانضمام إلى الجمعيات الجامعية ومعرفة خدمات الدعم على بناء روتين والشعور بالانتماء."
+      }
+    },
+    {
+      "id": "faith-and-community",
+      "category": "life",
+      "question": {
+        "en": "How can I find halal food and prayer facilities?",
+        "ar": "كيف أجد الطعام الحلال وأماكن الصلاة؟"
+      },
+      "answer": {
+        "en": "Availability varies by university and neighbourhood. Check the university’s Muslim student society, faith or chaplaincy services and local community resources. Ask about facilities near your campus and accommodation; ambassadors may also be able to share local experience.",
+        "ar": "يختلف التوافر حسب الجامعة والحي. راجع الجمعية الطلابية الإسلامية وخدمات الشؤون الدينية في الجامعة ومصادر المجتمع المحلي. اسأل عن المرافق القريبة من الحرم والسكن؛ وقد يستطيع السفراء مشاركة تجربتهم المحلية."
+      }
+    }
+  ],
+  "scholars": [
+    {
+      "id": "fajer-al-balushi",
+      "name": {
+        "en": "Fajer Al Balushi",
+        "ar": "فجر البلوشية"
+      },
+      "image": "/assets/5e2c0b690515.jpg",
+      "region": "uk",
+      "country": {
+        "en": "Scotland, UK",
+        "ar": "اسكتلندا، المملكة المتحدة"
+      },
+      "focus": {
+        "en": "Community leadership",
+        "ar": "قيادة المجتمع"
+      },
+      "institution": {
+        "en": "Scotland Lead Ambassador",
+        "ar": "سفيرة أرجاء الرئيسية في اسكتلندا"
+      },
+      "description": {
+        "en": "Fajer leads ARJAA’s Scottish chapter, helping Omani students find guidance, mentorship and a sense of belonging across Scotland.",
+        "ar": "تقود فجر فرع أرجاء في اسكتلندا، وتساند الطلاب العُمانيين بالإرشاد والتوجيه وبناء مجتمع يشعرون فيه بالانتماء."
+      },
+      "topics": [
+        {
+          "en": "Settling into Scotland",
+          "ar": "الاستقرار في اسكتلندا"
+        },
+        {
+          "en": "Student community",
+          "ar": "المجتمع الطلابي"
+        },
+        {
+          "en": "Peer mentorship",
+          "ar": "إرشاد الأقران"
+        }
+      ],
+      "source": "https://www.arjaaom.com/meet-the-team"
+    },
+    {
+      "id": "shihab-al-kindi",
+      "name": {
+        "en": "Shihab Al Kindi",
+        "ar": "شهاب الكندي"
+      },
+      "image": "/assets/8497cdfdeb42.jpg",
+      "region": "usa",
+      "country": {
+        "en": "USA",
+        "ar": "الولايات المتحدة"
+      },
+      "focus": {
+        "en": "Engineering ambitions",
+        "ar": "طموح هندسي"
+      },
+      "institution": {
+        "en": "UWC-USA",
+        "ar": "UWC-USA"
+      },
+      "description": {
+        "en": "An Omani scholar at UWC-USA with an ambition to pursue hydrogen engineering. Shihab shares his study-abroad experience through leadership and social media.",
+        "ar": "طالب عُماني في UWC-USA يطمح إلى دراسة هندسة الهيدروجين. يشارك شهاب تجربته الدراسية عبر القيادة الطلابية ومنصات التواصل."
+      },
+      "topics": [
+        {
+          "en": "UWC experience",
+          "ar": "تجربة UWC"
+        },
+        {
+          "en": "Life in the USA",
+          "ar": "الحياة في أمريكا"
+        },
+        {
+          "en": "Study aspirations",
+          "ar": "الطموحات الدراسية"
+        }
+      ],
+      "source": "https://www.arjaaom.com/meet-our-ambassadors"
+    },
+    {
+      "id": "rawan-al-sidairi",
+      "name": {
+        "en": "Rawan Al Sidairi",
+        "ar": "روان السيدري"
+      },
+      "image": "/assets/815b1cbcc9ae.jpg",
+      "region": "nz",
+      "country": {
+        "en": "New Zealand",
+        "ar": "نيوزيلندا"
+      },
+      "focus": {
+        "en": "Mathematics education",
+        "ar": "تعليم الرياضيات"
+      },
+      "institution": {
+        "en": "University of Auckland",
+        "ar": "جامعة أوكلاند"
+      },
+      "description": {
+        "en": "Rawan studies Mathematics Education at the University of Auckland. She shares her scholarship journey to help other students approach studying abroad with confidence.",
+        "ar": "تدرس روان تعليم الرياضيات في جامعة أوكلاند. تشارك رحلتها مع الابتعاث لتساعد الطلاب على الإقدام على الدراسة في الخارج بثقة."
+      },
+      "topics": [
+        {
+          "en": "Scholarship journeys",
+          "ar": "رحلات الابتعاث"
+        },
+        {
+          "en": "Life in New Zealand",
+          "ar": "الحياة في نيوزيلندا"
+        },
+        {
+          "en": "Education",
+          "ar": "التعليم"
+        }
+      ],
+      "source": "https://www.arjaaom.com/meet-our-ambassadors"
+    },
+    {
+      "id": "tariq-al-quri",
+      "name": {
+        "en": "Tariq Al Quri",
+        "ar": "طارق القري"
+      },
+      "image": "/assets/ef30a197b69f.jpg",
+      "region": "uk",
+      "country": {
+        "en": "Scotland",
+        "ar": "اسكتلندا"
+      },
+      "focus": {
+        "en": "Medicine",
+        "ar": "الطب"
+      },
+      "institution": {
+        "en": "University of Glasgow",
+        "ar": "جامعة غلاسكو"
+      },
+      "description": {
+        "en": "A medical student at the University of Glasgow, Tariq shares insights into life abroad and the experience of studying medicine in Scotland.",
+        "ar": "يدرس طارق الطب في جامعة غلاسكو، ويشارك رؤى عن الحياة في الخارج وتجربة دراسة الطب في اسكتلندا."
+      },
+      "topics": [
+        {
+          "en": "Studying medicine",
+          "ar": "دراسة الطب"
+        },
+        {
+          "en": "Life in Glasgow",
+          "ar": "الحياة في غلاسكو"
+        },
+        {
+          "en": "Preparing to travel",
+          "ar": "الاستعداد للسفر"
+        }
+      ],
+      "source": "https://www.arjaaom.com/meet-our-ambassadors"
+    }
+  ],
+  "team": [
+    {
+      "id": "emad",
+      "name": [
+        "Emad Al Khusaibi",
+        "عماد الخصيبي"
+      ],
+      "role": [
+        "Founder",
+        "المؤسس"
+      ],
+      "place": [
+        "Oman · Our beginnings",
+        "عُمان · البداية"
+      ],
+      "image": "/assets/emad-al-khusaibi-portrait.png",
+      "bio": [
+        "Emad founded ARJAA to connect Omani students with universities and opportunities around the world. His work brings the team together around a shared purpose: making the journey to studying abroad more personal and better supported.",
+        "أسّس عماد أرجاء لربط الطلاب العُمانيين بالجامعات والفرص حول العالم. ويجمع الفريق حول هدف مشترك: تقديم دعم شخصي يرافق الطالب في رحلته الدراسية، ودعماً يرافقه في خطواته."
+      ]
+    },
+    {
+      "id": "fajer",
+      "name": [
+        "Fajer Al Balushi",
+        "فجر البلوشية"
+      ],
+      "role": [
+        "Scotland Lead Ambassador",
+        "السفيرة الرئيسية في اسكتلندا"
+      ],
+      "place": [
+        "Scotland",
+        "اسكتلندا"
+      ],
+      "image": "/assets/5e2c0b690515.jpg",
+      "bio": [
+        "Fajer leads the Scottish chapter, supporting Omani students with guidance, mentorship and a sense of community across Scotland’s universities.",
+        "تقود فجر فريق أرجاء في اسكتلندا، وتدعم الطلاب العُمانيين بالإرشاد والتوجيه وبناء مجتمع طلابي مترابط في جامعات اسكتلندا."
+      ]
+    },
+    {
+      "id": "ahmed",
+      "name": [
+        "Ahmed Al Hinai",
+        "أحمد الهنائي"
+      ],
+      "role": [
+        "Liverpool Lead Ambassador",
+        "السفير الرئيسي في ليفربول"
+      ],
+      "place": [
+        "Liverpool",
+        "ليفربول"
+      ],
+      "image": "/assets/7de700677df1.jpg",
+      "bio": [
+        "Ahmed builds connections for Omani students at the University of Liverpool and nearby institutions, helping strengthen their local student community.",
+        "يساهم أحمد في بناء الروابط بين الطلاب العُمانيين في جامعة ليفربول والمؤسسات القريبة منها، ويعمل على تعزيز مجتمعهم الطلابي."
+      ]
+    },
+    {
+      "id": "qaisar",
+      "name": [
+        "Qaisar Al Hosni",
+        "قيصر الحوسني"
+      ],
+      "role": [
+        "Liverpool Lead Ambassador",
+        "السفير الرئيسي في ليفربول"
+      ],
+      "place": [
+        "Liverpool",
+        "ليفربول"
+      ],
+      "image": "/assets/cd2278dd01f2.jpg",
+      "bio": [
+        "Qaisar co-leads the Liverpool chapter, helping Omani students feel welcomed and supported throughout their academic journey in the city.",
+        "يشارك قيصر في قيادة فريق ليفربول، ويساعد الطلاب العُمانيين على الشعور بالترحيب والحصول على الدعم طوال رحلتهم الدراسية في المدينة."
+      ]
+    },
+    {
+      "id": "shihab",
+      "name": [
+        "Shihab Al Kindi",
+        "شهاب الكندي"
+      ],
+      "role": [
+        "USA Lead Ambassador",
+        "السفير الرئيسي في الولايات المتحدة"
+      ],
+      "place": [
+        "United States",
+        "الولايات المتحدة"
+      ],
+      "image": "/assets/86292a1cee87.jpg",
+      "bio": [
+        "Shihab leads the American chapter, helping Omani students navigate university life in the United States and find their feet far from home.",
+        "يقود شهاب فريق أرجاء في الولايات المتحدة، ويساعد الطلاب العُمانيين على فهم الحياة الجامعية والتأقلم مع الدراسة بعيداً عن الوطن."
+      ]
+    },
+    {
+      "id": "rawan",
+      "name": [
+        "Rawan Al Sidairi",
+        "روان السيدري"
+      ],
+      "role": [
+        "New Zealand Lead Ambassador",
+        "السفيرة الرئيسية في نيوزيلندا"
+      ],
+      "place": [
+        "New Zealand",
+        "نيوزيلندا"
+      ],
+      "image": "/assets/815b1cbcc9ae.jpg",
+      "bio": [
+        "Rawan supports Omani students in Auckland and Wellington through community activities and academic guidance as the lead of the New Zealand chapter.",
+        "تقود روان فريق نيوزيلندا، وتدعم الطلاب العُمانيين في أوكلاند وويلينغتون من خلال الأنشطة المجتمعية والإرشاد الأكاديمي."
+      ]
+    },
+    {
+      "id": "amal",
+      "name": [
+        "Amal Al Ghafri",
+        "أمل الغافرية"
+      ],
+      "role": [
+        "Germany Lead Ambassador",
+        "السفيرة الرئيسية في ألمانيا"
+      ],
+      "place": [
+        "Germany",
+        "ألمانيا"
+      ],
+      "image": "/assets/9943c0278aaa.jpg",
+      "bio": [
+        "Amal leads the German chapter, fostering connections between Omani students across Germany’s universities and research institutions.",
+        "تقود أمل فريق أرجاء في ألمانيا، وتعمل على توثيق الروابط بين الطلاب العُمانيين في الجامعات والمؤسسات البحثية الألمانية."
+      ]
+    },
+    {
+      "id": "thabat",
+      "name": [
+        "Thabat Al Fakhri",
+        "ثبات الفخرية"
+      ],
+      "role": [
+        "France Lead Ambassador",
+        "السفيرة الرئيسية في فرنسا"
+      ],
+      "place": [
+        "France",
+        "فرنسا"
+      ],
+      "image": "/assets/59198d144749.jpg",
+      "bio": [
+        "Thabat leads the French chapter, connecting Omani students in Paris and beyond with resources, events and a welcoming community.",
+        "تقود ثبات فريق أرجاء في فرنسا، وتربط الطلاب العُمانيين في باريس وخارجها بالموارد والفعاليات ومجتمع يشعرون بالانتماء إليه."
+      ]
+    }
+  ]
+}

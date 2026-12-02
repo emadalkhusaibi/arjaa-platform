@@ -1,0 +1,2 @@
+export const metadata={title:'Preview expired | ARJAA',robots:{index:false,follow:false}};
+export default function PreviewExpired(){return <section style={{padding:'100px 24px',maxWidth:720,margin:'auto',textAlign:'center'}}><h1>This preview has expired.</h1><p style={{margin:'24px 0'}}>Return to ARJAA Studio and open a new preview. Your saved drafts are still there.</p><a href="https://studio.arjaa.om/">Return to Studio →</a></section>}

@@ -1,0 +1,108 @@
+/* A single backdrop spans the header and content, so the glow has no cut edge. */
+:is(.about-shell,.scholars-shell){
+  min-height:100svh;
+  background:var(--page);
+}
+:is(.about-shell,.scholars-shell) header.global-header{
+  background:transparent;
+  border:0;
+}
+:is(.about-shell,.scholars-shell) :is(.about-page,.faq-page,.ss-page,.sch-page){
+  background:transparent;
+}
+
+/* Keep keyboard focus clear, with the same soft corners as the navigation. */
+.global-header .desktop-nav a{
+  border-radius:8px;
+  padding:7px 5px;
+  margin:-7px -5px;
+}
+.global-header .desktop-nav a:focus-visible{
+  outline:2px solid #846633;
+  outline-offset:3px;
+}
+html[data-theme=green] .global-header .desktop-nav a:focus-visible{
+  outline-color:#dfc797;
+}
+
+/* Shared page geometry. Route styles own content, not the site's outer frame. */
+html body .arjaa-shell{
+  --page-title-size:clamp(40px,4.45vw,64px);
+  --page-title-leading:1.12;
+  --page-title-tracking:-.05em;
+  min-height:100svh;
+  background:var(--page);
+}
+html body .arjaa-shell :is(.destinations-page,.about-page,.sch-page,.ss-page,.faq-page,.apple-home){background:transparent}
+html body .arjaa-shell header.global-header{
+  position:relative;inset:auto;padding:16px 24px 0;background:transparent;border:0;
+}
+html body .arjaa-shell.homepage-shell header.global-header{position:absolute;inset:0 0 auto}
+html body .arjaa-shell header.global-header .nav-inner{
+  height:62px;max-width:1230px;padding-inline:24px;gap:20px;
+  border-radius:24px;border:1px solid var(--line);background:var(--glass);
+  box-shadow:inset 0 1px 0 #ffffff0c;
+  backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);
+}
+html body .arjaa-shell .global-header .desktop-nav{gap:18px;font-size:12px}
+html body .arjaa-shell .global-header .desktop-nav a{white-space:nowrap}
+html body .arjaa-shell .global-header .desktop-nav a.active{position:relative;color:var(--ink)}
+html body .arjaa-shell .global-header .desktop-nav a.active::after{content:'';position:absolute;bottom:-3px;inset-inline:40%;height:2px;border-radius:2px;background:#b79a5f}
+html body .arjaa-shell .global-header .nav-actions{gap:12px}
+html body .arjaa-shell .global-header .nav-consultation{
+  background:#d8c393;color:#1c271f;border-radius:40px;padding:9px 17px;font-size:12px;
+}
+html body .arjaa-shell .global-header .language{font-size:12px;padding:8px}
+html body .arjaa-shell :is(.atlas-container,.ab-wrap,.sch-wrap,.ss-wrap,.fq-wrap){
+  width:min(1200px,calc(100% - 80px));max-width:none;margin-inline:auto;padding-inline:0;
+}
+html body .arjaa-shell :is(.study-intro,.sch-intro){padding-top:0}
+html body .arjaa-shell :is(.atlas-breadcrumb,.ab-breadcrumb,.sch-breadcrumb,.ss-breadcrumb,.fq-breadcrumb){
+  display:flex;align-items:center;gap:12px;font-size:10px;line-height:18px;
+  margin:0;padding-block:32px 44px;color:var(--secondary);
+}
+html body .arjaa-shell :is(.ab-hero-grid,.pc-intro-row){padding-top:0;align-items:start}
+html body .arjaa-shell .study-title-row{margin:0 0 36px;align-items:flex-start}
+html body .arjaa-shell .study-title-stats{padding-top:38px}
+html body .arjaa-shell :is(.ab-hero,.sch-intro,.pc-intro,.pg-intro,.bk-intro,.study-title-row,.fq-hero-heading) h1{
+  font-size:var(--page-title-size);line-height:var(--page-title-leading);
+  font-weight:500;letter-spacing:var(--page-title-tracking);margin:0;text-wrap:balance;
+}
+html body .arjaa-shell :is(.ab-hero,.sch-intro,.pc-intro,.pg-intro,.bk-intro,.study-title-row,.fq-hero-heading) :is(.ab-eyebrow,.sch-eyebrow,.ss-eyebrow,.atlas-eyebrow,.fq-eyebrow){
+  font-size:10px;line-height:17px;letter-spacing:.1em;margin:0 0 20px;
+}
+html body .arjaa-shell .study-title-row h1{margin-bottom:24px}
+html body .arjaa-shell :is(.ab-hero-copy>p,.sch-lead,.pc-intro-aside>p,.bk-intro>p,.study-title-row>div>p:last-child,.fq-hero-heading>p){
+  font-size:14px;line-height:1.85;color:var(--secondary);
+}
+html body .arjaa-shell :is(.study-title-row h1 em,.ab-hero h1>span,.sch-intro h1>span,.ss-page h1>span,.fq-hero-heading h1>span){color:var(--secondary)}
+/* One dark canvas on every route; cards retain their surface contrast. */
+html[data-theme=green] body .arjaa-shell :is(.new-hero,.home-contact){background:var(--page)}
+html body .arjaa-shell .footer{background:var(--surface);color:var(--secondary);border-color:var(--line)}
+
+/* Fade only on pathname changes: filters and in-page navigation keep their state. */
+.arjaa-shell .route-content{animation:arjaa-route-enter .24s ease-out both}
+.programme-section-links{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+html body .arjaa-shell .sch-intro .sch-reveal{animation:none}
+@keyframes arjaa-route-enter{from{opacity:0}to{opacity:1}}
+html[lang=ar] body .arjaa-shell{--page-title-leading:1.35;--page-title-tracking:0}
+html[lang=ar] body .arjaa-shell :is(.ab-hero,.sch-intro,.pc-intro,.pg-intro,.bk-intro,.study-title-row,.fq-hero-heading) :is(.ab-eyebrow,.sch-eyebrow,.ss-eyebrow,.atlas-eyebrow,.fq-eyebrow){letter-spacing:0}
+@media(max-width:1100px){
+  html body .arjaa-shell .global-header .desktop-nav{display:none}
+  html body .arjaa-shell .global-header .mobile-menu{display:inline-flex;background:none;border:0}
+}
+@media(max-width:760px){
+  html body .arjaa-shell :is(.atlas-container,.ab-wrap,.sch-wrap,.ss-wrap,.fq-wrap){width:calc(100% - 40px)}
+  html body .arjaa-shell{--page-title-size:40px}
+  html body .arjaa-shell :is(.atlas-breadcrumb,.ab-breadcrumb,.sch-breadcrumb,.ss-breadcrumb,.fq-breadcrumb){padding-block:26px 32px}
+  html body .arjaa-shell .study-title-stats{padding-top:0}
+  html body .arjaa-shell :is(.ab-hero-copy>p,.sch-lead,.pc-intro-aside>p,.bk-intro>p,.study-title-row>div>p:last-child,.fq-hero-heading>p){font-size:13px}
+}
+@media(max-width:640px){
+  html body .arjaa-shell header.global-header{padding:12px 12px 0}
+  html body .arjaa-shell header.global-header .nav-inner{height:57px;padding-inline:13px;gap:9px;border-radius:21px}
+  html body .arjaa-shell .global-header .nav-actions{gap:7px}
+  html body .arjaa-shell .global-header .nav-consultation{display:none}
+  html body .arjaa-shell .global-header .language{font-size:10px;padding:6px}
+}
+@media(prefers-reduced-motion:reduce){.arjaa-shell .route-content{animation:none}}

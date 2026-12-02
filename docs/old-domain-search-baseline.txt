@@ -1,0 +1,253 @@
+- banner:
+  - button "Main menu":
+  - link "Google Search Console":
+    - /url: ./search-console?resource_id=sc-domain%3Aarjaaom.com
+  - search:
+    - textbox [disabled]: Inspect any URL in "arjaaom.com"
+    - combobox "Inspect any URL in arjaa.om"
+    - button "Search":
+  - button "Help":
+    - generic: help_outline
+  - tooltip: Help
+  - button "User settings":
+    - generic: manage_accounts
+  - tooltip: User settings
+  - 'button "Unread messages: 4"':
+    - generic: notifications
+  - tooltip: Messages
+  - generic: "4"
+  - button "Google apps":
+  - 'button "Google Account: Emad Alkhusaibi (emad.alkhusaibi17@gmail.com)"':
+- dialog "navigational drawer":
+  - navigation "Primary":
+    - button "Search property":
+      - img "favicon"
+      - combobox "arjaaom.com"
+      - generic: 
+    - link "Overview":
+      - /url: ./search-console?resource_id=sc-domain%3Aarjaaom.com
+      - generic: home
+      - generic: Overview
+    - link "Insights":
+      - /url: ./search-console/performance/insights?resource_id=sc-domain%3Aarjaaom.com
+      - generic: lightbulb_2
+      - generic: Insights
+    - link "Performance" [active]:
+      - /url: ./search-console/performance/search-analytics?resource_id=sc-domain%3Aarjaaom.com
+      - generic: trending_up
+      - generic: Performance
+    - button "Performance report section":
+      - generic: keyboard_arrow_down
+    - button "URL inspection":
+      - generic: search
+      - generic: URL inspection
+    - generic: Indexing
+    - button "Indexing report section" [expanded]:
+      - generic: keyboard_arrow_up
+    - link "Pages":
+      - /url: ./search-console/index?resource_id=sc-domain%3Aarjaaom.com
+      - generic: file_copy
+      - generic: Pages
+    - link "Sitemaps":
+      - /url: ./search-console/sitemaps?resource_id=sc-domain%3Aarjaaom.com
+      - generic: account_tree
+      - generic: Sitemaps
+    - link "Removals":
+      - /url: ./search-console/removals?resource_id=sc-domain%3Aarjaaom.com
+      - generic: visibility_off
+      - generic: Removals
+    - generic: Experience
+    - button "Experience report section" [expanded]:
+      - generic: keyboard_arrow_up
+    - link "Core Web Vitals":
+      - /url: ./search-console/core-web-vitals?resource_id=sc-domain%3Aarjaaom.com
+      - generic: speed
+      - generic: Core Web Vitals
+    - link "HTTPS":
+      - /url: ./search-console/https?resource_id=sc-domain%3Aarjaaom.com
+      - generic: lock
+      - generic: HTTPS
+    - generic: Security & Manual Actions
+    - button "Security & Manual Actions report section":
+      - generic: keyboard_arrow_down
+    - link "Links report":
+      - /url: ./search-console/links?resource_id=sc-domain%3Aarjaaom.com
+      - generic: link_2
+      - generic: Links
+    - link "Achievements":
+      - /url: ./search-console/achievements?resource_id=sc-domain%3Aarjaaom.com
+      - generic: trophy
+      - generic: Achievements
+    - link "Settings":
+      - /url: ./search-console/settings?resource_id=sc-domain%3Aarjaaom.com
+      - generic: settings
+      - generic: Settings
+    - button "Submit feedback":
+      - generic: feedback
+      - generic: Submit feedback
+    - button "About Search Console":
+      - generic: info
+      - generic: About Search Console
+    - link "Privacy":
+      - /url: https://myaccount.google.com/privacypolicy?hl=en
+    - link "Terms":
+      - /url: https://myaccount.google.com/termsofservice?hl=en
+- navigation "Breadcrumbs":
+  - heading "Performance" [level=1]
+- button "EXPORT":
+  - generic: 
+  - generic: EXPORT
+- radiogroup "Select time range":
+  - radio "24 hours":
+    - generic: 24 hours
+  - radio "7 days":
+    - generic: 7 days
+  - radio "28 days":
+    - generic: 28 days
+  - radio "3 months" [checked]:
+    - generic: 3 months
+- button "More time ranges":
+  - generic: More
+  - generic: arrow_drop_down
+- list:
+  - 'button "Search type: Web"':
+    - generic: "Search type: Web"
+    - generic: arrow_drop_down
+  - tooltip: "Search type: Web"
+  - button "Add filter":
+    - generic: add
+    - generic: Add filter
+  - tooltip: Add filter
+  - button "Customize your Performance report using AI":
+    - generic: filter_list_spark
+  - tooltip: Customize your Performance report using AI
+- generic: "Last update: 4.5 hours ago"
+- main:
+  - button "Total clicks 17":
+    - generic "Total clicks":
+      - generic: 
+      - generic: Total clicks
+    - generic "17"
+  - button "null":
+    - generic: 
+  - button "Total impressions 296":
+    - generic "Total impressions":
+      - generic: 
+      - generic: Total impressions
+    - generic "296"
+  - button "null":
+    - generic: 
+  - button "Average CTR 5.7%":
+    - generic "Average CTR":
+      - generic: Average CTR
+    - generic "5.7%"
+  - button "null":
+    - generic: 
+  - button "Average position 5.9":
+    - generic "Average position":
+      - generic: Average position
+    - generic "5.9"
+  - button "null":
+    - generic: 
+  - 'button "Selected Time Granularity: Daily"':
+    - generic: Daily
+  - generic: Clicks
+  - generic: Impressions
+  - application "chart":
+    - generic: Chart, containing counts of Total clicks, Total impressions, Average CTR, and Average position from July 14, 2026 to September 8, 2026
+  - generic: info
+  - generic: Get more details on your site’s performance in generative AI features on Google Search
+  - generic: Open report
+  - generic: chevron_forward
+  - link "Open the Google Search generative AI features performance report.":
+    - /url: ./search-console/performance/search-analytics/ai?resource_id=sc-domain%3Aarjaaom.com
+  - tablist:
+    - tab "Queries" [selected]:
+      - generic: Queries
+    - tab "Pages":
+      - generic: Pages
+    - tab "Countries":
+      - generic: Countries
+    - tab "Devices":
+      - generic: Devices
+    - tab "Search appearance":
+      - generic: Search appearance
+    - tab "Days":
+      - generic: Days
+  - tabpanel:
+    - button "Filter table rows":
+      - generic: 
+    - table:
+      - rowgroup:
+        - row "Top queries Sort Top queries Sort Clicks Clicks Sort Impressions Impressions":
+          - columnheader "Top queries Sort Top queries":
+            - generic: Top queries
+            - button "Sort Top queries":
+          - columnheader "Sort Clicks Clicks":
+            - button "Sort Clicks":
+            - generic: Clicks
+          - columnheader "Sort Impressions Impressions":
+            - button "Sort Impressions":
+            - generic: Impressions
+      - rowgroup:
+        - row "arjaa 1 136":
+          - cell "arjaa":
+            - generic: arjaa
+          - cell "1":
+            - generic: "1"
+          - cell "136":
+            - generic: "136"
+        - row "arjsaa 0 5":
+          - cell "arjsaa":
+            - generic: arjsaa
+          - cell "0":
+            - generic: "0"
+          - cell "5":
+            - generic: "5"
+        - row "وين يدرس 0 1":
+          - cell "وين يدرس":
+            - generic: وين يدرس
+          - cell "0":
+            - generic: "0"
+          - cell "1":
+            - generic: "1"
+        - row "shihab al kindi 0 1":
+          - cell "shihab al kindi":
+            - generic: shihab al kindi
+          - cell "0":
+            - generic: "0"
+          - cell "1":
+            - generic: "1"
+        - row "give an estimate 0 1":
+          - cell "give an estimate":
+            - generic: give an estimate
+          - cell "0":
+            - generic: "0"
+          - cell "1":
+            - generic: "1"
+    - generic: "Rows per page:"
+    - listbox "Number of rows per page":
+      - option "5"
+      - option "10" [selected]
+      - option "25"
+      - option "50"
+      - option "100"
+      - option "250"
+      - option "500"
+    - generic: 1-5 of 5
+    - button "Previous page" [disabled]:
+    - tooltip: Previous page
+    - button "Next page" [disabled]:
+    - tooltip: Next page
+- generic: 
+- generic: Performance on Search results
+- generic: Explore your property's performance on Google Search, including impressions, position, CTR, and top query strings.
+- generic: Learn more
+- generic "Learn more"
+- generic: Got it
+- generic "Got it"
+- generic: Performance on Search results
+- iframe [name="a-jfyrmitu7ut9"]:
+  - text: protected by
+  - strong: reCAPTCHA
+- generic: Performance

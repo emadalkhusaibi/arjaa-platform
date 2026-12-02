@@ -1,0 +1,119 @@
+[
+  {
+    "ttl": "3600",
+    "type": "TXT",
+    "values": [
+      "mandrill._domainkey",
+      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCrLHiExVd55zd/IQ/J/mRwSRMAocV/hMB3jXwaHH36d9NaVynQFYV8NaWi69c1veUtRzGt7yAioXqLj7Z4TeEUoOLgrKsn8YnckGs9i3B3tVFB+Ch/4mPhXWiNfNdynHWBcPcbJ8kjEQ2U8y78dHZj1YeRXXVvWob2OaKynO8/lQIDAQAB;",
+      ""
+    ]
+  },
+  {
+    "ttl": "900",
+    "type": "CNAME",
+    "values": [
+      "www",
+      "2c2693542dc27b3e.vercel-dns-016.com",
+      ""
+    ]
+  },
+  {
+    "ttl": "3600",
+    "type": "CNAME",
+    "values": [
+      "autodiscover",
+      "block.mail.webador.com",
+      ""
+    ]
+  },
+  {
+    "ttl": "3600",
+    "type": "SRV",
+    "values": [
+      "_autodiscover._tcp",
+      "0 443 autoconfig.mail.webador.com",
+      "0"
+    ]
+  },
+  {
+    "ttl": "3600",
+    "type": "CNAME",
+    "values": [
+      "mail",
+      "mail.webador.com",
+      ""
+    ]
+  },
+  {
+    "ttl": "3600",
+    "type": "CNAME",
+    "values": [
+      "autoconfig",
+      "autoconfig.mail.webador.com",
+      ""
+    ]
+  },
+  {
+    "ttl": "3600",
+    "type": "TXT",
+    "values": [
+      "_dmarc",
+      "v=DMARC1; p=none",
+      ""
+    ]
+  },
+  {
+    "ttl": "3600",
+    "type": "CNAME",
+    "values": [
+      "*",
+      "website-rendering.webador.com",
+      ""
+    ]
+  },
+  {
+    "ttl": "3600",
+    "type": "TXT",
+    "values": [
+      "",
+      "google-site-verification=d6OF_MNExYL_WnGdQsKPNItjuduZOmbMmqv5a7TIZsI",
+      ""
+    ]
+  },
+  {
+    "ttl": "3600",
+    "type": "TXT",
+    "values": [
+      "",
+      "v=spf1 include:_spf.webador.com ~all",
+      ""
+    ]
+  },
+  {
+    "ttl": "3600",
+    "type": "MX",
+    "values": [
+      "",
+      "mail.webador.com",
+      "0"
+    ]
+  },
+  {
+    "ttl": "900",
+    "type": "A",
+    "values": [
+      "",
+      "216.150.1.1",
+      ""
+    ]
+  },
+  {
+    "ttl": "900",
+    "type": "A",
+    "values": [
+      "",
+      "216.150.16.1",
+      ""
+    ]
+  }
+]

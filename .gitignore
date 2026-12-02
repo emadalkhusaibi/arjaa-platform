@@ -1,0 +1,44 @@
+# dependencies & builds
+node_modules/
+dist/
+build/
+out/
+output/
+.vercel/
+.wrangler/
+.vinext/
+.sites-runtime/
+.next/
+.openai/
+# secrets
+.env
+.env.*
+# heavy 3D / media assets (kept out of git; see README for previews)
+*.glb
+*.gltf
+*.obj
+*.fbx
+*.blend
+*.blend1
+*.hdr
+*.exr
+*.bin
+*.zip
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.psd
+**/vendor_dl/
+**/bake/
+**/polyhaven/
+public/**/*.png
+public/**/*.webp
+public/**/*.jpg
+film/
+.playwright-cli/
+.claude/
+AGENTS.md
+lib/atlas-media.json
+.font-swap-backup/
+.perf-backup/

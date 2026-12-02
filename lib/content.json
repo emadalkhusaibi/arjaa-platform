@@ -1,0 +1,2591 @@
+{
+  "programmes": [
+    {
+      "slug": "high-school-scholarship-mentoring",
+      "title": {
+        "en": "High School Scholarship Mentoring",
+        "ar": "إرشاد المنح للمرحلة الثانوية"
+      },
+      "audience": {
+        "en": "For High School Students",
+        "ar": "لطلاب المرحلة الثانوية"
+      },
+      "description": {
+        "en": "Expert advice and strategic guidance for high school students striving to secure prestigious government scholarships. Our mentors have been through the exact same process.",
+        "ar": "نصائح متخصصة وتوجيه استراتيجي لطلاب المرحلة الثانوية الساعين للحصول على منح حكومية مرموقة."
+      },
+      "benefits": [
+        {
+          "en": "Personalised scholarship strategy and university selection",
+          "ar": "خطة مخصصة للمنح الدراسية واختيار الجامعة المناسبة"
+        },
+        {
+          "en": "Personal statement and essay coaching from award recipients",
+          "ar": "إرشاد لكتابة البيان الشخصي ومقالات التقديم من حاصلين على منح دراسية"
+        },
+        {
+          "en": "Interview preparation and confidence building",
+          "ar": "الإعداد للمقابلات وبناء الثقة بالنفس"
+        },
+        {
+          "en": "Full application timeline and deadline management",
+          "ar": "تنظيم خطوات التقديم ومتابعة المواعيد النهائية"
+        }
+      ],
+      "image": "/assets/programmes-editorial/mentoring-photo.webp"
+    },
+    {
+      "slug": "takatuf-scholars-programme",
+      "title": {
+        "en": "Takatuf Scholars' Programme",
+        "ar": "برنامج رواد تكاتف"
+      },
+      "audience": {
+        "en": "Grade 11 Takatuf & Scholars Oman",
+        "ar": "لطلاب الصف الحادي عشر · رواد تكاتف ورواد عُمان"
+      },
+      "description": {
+        "en": "A dedicated course for Grade 11 students preparing to become elite candidates for Takatuf Oman or Scholars Oman. We know the selection criteria inside out and build your profile around it.",
+        "ar": "دورة متخصصة لطلاب الصف الحادي عشر للاستعداد للتقديم إلى برنامج رواد تكاتف أو رواد عُمان."
+      },
+      "benefits": [
+        {
+          "en": "Deep dive into Takatuf and Scholars Oman selection criteria",
+          "ar": "فهم معايير الاختيار في رواد تكاتف ورواد عُمان"
+        },
+        {
+          "en": "Academic preparation and subject-specific tutoring",
+          "ar": "التحضير الأكاديمي والدعم في المواد الدراسية"
+        },
+        {
+          "en": "Extracurricular and leadership profile development",
+          "ar": "تطوير الخبرات القيادية والأنشطة اللاصفية"
+        },
+        {
+          "en": "Mentorship from current Takatuf scholars at top universities",
+          "ar": "إرشاد من رواد تكاتف الدارسين حالياً في جامعات رائدة"
+        }
+      ],
+      "image": "/assets/programmes-editorial/scholars-photo.webp"
+    },
+    {
+      "slug": "life-abroad-scholarship-guidance",
+      "title": {
+        "en": "Life Abroad Scholarship Guidance",
+        "ar": "الإرشاد للدراسة والحياة في الخارج"
+      },
+      "audience": {
+        "en": "For Scholarship Recipients",
+        "ar": "للمبتعثين"
+      },
+      "description": {
+        "en": "Comprehensive guidance for scholarship recipients preparing for life and study abroad. From finding accommodation to managing finances and cultural adjustment we cover everything.",
+        "ar": "توجيه شامل للمبتعثين الذين يستعدون للحياة والدراسة في الخارج."
+      },
+      "benefits": [
+        {
+          "en": "Pre-arrival city and university orientation",
+          "ar": "التعرّف على الجامعة والمدينة قبل الوصول"
+        },
+        {
+          "en": "Accommodation search support and rental advice",
+          "ar": "المساعدة في البحث عن السكن وفهم ترتيبات الإيجار"
+        },
+        {
+          "en": "Financial planning, budgeting and scholarship management",
+          "ar": "التخطيط المالي وإدارة المنحة والميزانية"
+        },
+        {
+          "en": "Community connection with Arjaa scholars in your city",
+          "ar": "التواصل مع طلاب أرجاء في مدينتك"
+        }
+      ],
+      "image": "/assets/programmes-editorial/life-abroad-photo.webp"
+    }
+  ],
+  "process": [
+    {
+      "title": {
+        "en": "Free Consultation",
+        "ar": "استشارة مجانية"
+      },
+      "description": {
+        "en": "Tell us about your goals and which programme interests you. No commitment just an honest conversation.",
+        "ar": "أخبرنا بأهدافك والبرنامج الذي يهمك. حوار أول بلا أي التزام."
+      }
+    },
+    {
+      "title": {
+        "en": "Tailored Strategy",
+        "ar": "خطة تناسبك"
+      },
+      "description": {
+        "en": "We build a personalised roadmap your target universities, scholarship timeline, and mentor match.",
+        "ar": "نضع معك خطة تشمل الجامعات المستهدفة ومواعيد التقديم للمنح والإرشاد المناسب لك."
+      }
+    },
+    {
+      "title": {
+        "en": "Ongoing Mentoring",
+        "ar": "إرشاد مستمر"
+      },
+      "description": {
+        "en": "Regular sessions with your dedicated mentor essays, interviews, deadlines, and everything in between.",
+        "ar": "جلسات منتظمة مع مرشدك لمراجعة مقالات التقديم والاستعداد للمقابلات ومتابعة المواعيد النهائية."
+      }
+    },
+    {
+      "title": {
+        "en": "Arrival & Beyond",
+        "ar": "الوصول وما بعده"
+      },
+      "description": {
+        "en": "We support your transition accommodation, finances, city orientation, and our scholar community.",
+        "ar": "نساندك في الاستقرار، من ترتيبات السكن والميزانية إلى التعرّف على المدينة والتواصل مع المجتمع الطلابي."
+      }
+    }
+  ],
+  "scholars": [
+    {
+      "name": {
+        "en": "Shihab Al Kindi",
+        "ar": "شهاب الكندي"
+      },
+      "role": {
+        "en": "Scholar United States",
+        "ar": "مبتعث في الولايات المتحدة"
+      },
+      "university": {
+        "en": "UWC-USA · Aspiring Hydrogen Engineer · UK-bound",
+        "ar": "UWC-USA · يطمح لدراسة هندسة الهيدروجين"
+      },
+      "description": {
+        "en": "Shihab is an Omani scholar studying at UWC-USA in Grade 11, aspiring to pursue Hydrogen Engineering in the UK. One of Arjaa's most distinguished ambassadors, he represents the organisation through impactful leadership and a strong social media presence.",
+        "ar": "شهاب طالب عماني مبتعث يدرس في UWC-USA في الصف الحادي عشر، يطمح إلى دراسة هندسة الهيدروجين في المملكة المتحدة."
+      },
+      "quote": {
+        "en": "\"The best investment you can make is in yourself and studying abroad is the biggest step you can take.\"",
+        "ar": "\"أفضل استثمار يمكنك القيام به هو في نفسك والدراسة في الخارج هي أكبر خطوة يمكنك اتخاذها.\""
+      },
+      "country": {
+        "en": "USA",
+        "ar": "الولايات المتحدة"
+      },
+      "image": "/assets/8497cdfdeb42.jpg"
+    },
+    {
+      "name": {
+        "en": "Rawan Al Sidairi",
+        "ar": "روان السيدري"
+      },
+      "role": {
+        "en": "Scholar New Zealand",
+        "ar": "مبتعثة في نيوزيلندا"
+      },
+      "university": {
+        "en": "Practical Guidance · Admissions Specialist",
+        "ar": "توجيه عملي · متخصصة في القبول الجامعي"
+      },
+      "description": {
+        "en": "Rawan is an Omani student majoring in Mathematics Education at the University of Auckland. As an ambassador for arjaa, she shares her personal scholarship journey from the other side of the world through social media, aiming to inspire students who aspire to study abroad, and she is dedicated to representing Omani students with excellence while encouraging others to confidently pursue their academic goals.",
+        "ar": "تقدم روان نصائح عملية قابلة للتطبيق في كل مرحلة من مراحل رحلة الدراسة في الخارج."
+      },
+      "quote": {
+        "en": "\"Don't wait until you feel ready the preparation is the process.\"",
+        "ar": "\"لا تنتظر حتى تشعر أنك مستعد فالتحضير هو الطريق نفسه.\""
+      },
+      "country": {
+        "en": "New Zealand",
+        "ar": "نيوزيلندا"
+      },
+      "image": "/assets/815b1cbcc9ae.jpg"
+    },
+    {
+      "name": {
+        "en": "Tariq Al Quri",
+        "ar": "طارق القري"
+      },
+      "role": {
+        "en": "Scholar Scotland, UK",
+        "ar": "مبتعث في اسكتلندا"
+      },
+      "university": {
+        "en": "Glasgow University · 2nd Year Medicine",
+        "ar": "جامعة غلاسكو · السنة الثانية في الطب"
+      },
+      "description": {
+        "en": "Tariq is one of Arjaa's most prominent ambassadors, currently in his second year of Medicine at Glasgow University. Through his social media platforms he has educated thousands of Omani students about life abroad.",
+        "ar": "طارق أحد أبرز سفراء أرجاء، يدرس حالياً في السنة الثانية من دراسة الطب في جامعة غلاسكو."
+      },
+      "quote": {
+        "en": "\"Life abroad teaches you things no classroom can and I am here to make sure you are ready for every part of it.\"",
+        "ar": "\"الحياة في الخارج تعلمك أشياء لا يمكن لأي فصل دراسي أن يعلمها.\""
+      },
+      "country": {
+        "en": "Scotland",
+        "ar": "اسكتلندا"
+      },
+      "image": "/assets/ef30a197b69f.jpg"
+    }
+  ],
+  "team": [
+    {
+      "name": "Emad Al Khusaibi",
+      "role": "Founder",
+      "description": "Emad is the visionary founder behind this initiative, dedicated to connecting Omani students with the world's leading universities and opportunities.",
+      "image": "/assets/emad-al-khusaibi-portrait.png"
+    },
+    {
+      "name": "Fajer Al Balushi",
+      "role": "Scotland Lead Ambassador",
+      "description": "Fajer leads our Scottish chapter, supporting Omani students across Scotland's prestigious universities with guidance, community, and mentorship.",
+      "image": "/assets/5e2c0b690515.jpg"
+    },
+    {
+      "name": "Ahmed Al Hinai",
+      "role": "Liverpool Lead Ambassador",
+      "description": "Ahmed represents our Liverpool chapter, building a strong community for Omani students at the University of Liverpool and surrounding institutions.",
+      "image": "/assets/7de700677df1.jpg"
+    },
+    {
+      "name": "Qaisar Al Hosni",
+      "role": "Liverpool Lead Ambassador",
+      "description": "Qaisar co-leads the Liverpool chapter, ensuring Omani students feel welcomed and supported throughout their academic journey in the city.",
+      "image": "/assets/cd2278dd01f2.jpg"
+    },
+    {
+      "name": "Shihab Al Kindi",
+      "role": "USA Lead Ambassador",
+      "description": "Shihab leads our American chapter, guiding Omani students navigating the US university landscape and helping them thrive far from home.",
+      "image": "/assets/86292a1cee87.jpg"
+    },
+    {
+      "name": "Rawan Al Sidiriya",
+      "role": "New Zealand Lead Ambassador",
+      "description": "Rawan leads our New Zealand chapter, supporting Omani students across Auckland and Wellington with community events and academic guidance.",
+      "image": "/assets/815b1cbcc9ae.jpg"
+    },
+    {
+      "name": "Amal Al Ghafri",
+      "role": "Germany Lead Ambassador",
+      "description": "Amal heads our German chapter, fostering connections between Omani students across Germany's world-renowned universities and research institutions.",
+      "image": "/assets/9943c0278aaa.jpg"
+    },
+    {
+      "name": "Thabat Al Fakhri",
+      "role": "France Lead Ambassador",
+      "description": "Thabaat leads our French chapter, connecting Omani students in Paris and beyond with resources, events, and a strong sense of community.",
+      "image": "/assets/59198d144749.jpg"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is \"Arjaa\" and who is it for?",
+      "answer": "This company is Oman's premier study abroad consultancy, built specifically for Omani students at every stage. We were founded by Omanis who have lived the international education experience firsthand, and everything we do is tailored to the unique needs, scholarship pathways, and expectations of Omani students.",
+      "category": "about"
+    },
+    {
+      "question": "Why is Arjaa different from other consultancies?",
+      "answer": "Most consultancies are generic. Arjaa is different: we are Omani, we understand the scholarship systems (Takatuf, government-sponsored, self-funded), family dynamics, cultural expectations, and the specific challenges Omani students face abroad. Our ambassador network is made up of real Omani students at your target universities.",
+      "category": "about"
+    },
+    {
+      "question": "Is this company located in oman?",
+      "answer": "\"Arjaa\" operates across both Oman and the UK, giving us a unique dual presence. You can reach us via WhatsApp, phone (+968 72665405 / +44 7879050672) , or email at info@arjaaom.com . We work across time zones to ensure Omani families always have someone available.",
+      "category": "about"
+    },
+    {
+      "question": "What services does Arjaa provide?",
+      "answer": "We offer four core services: University and Country Guidance ; Mentoring and Application Support including personal statements, interview prep, deadline management; Scholar Insights and Community ; and the Ambassador Programme for students already abroad who want to give back.",
+      "category": "services"
+    },
+    {
+      "question": "Can Arjaa help me with my personal statement?",
+      "answer": "Yes this is one of our most valued services. Our mentors work with you one-on-one through every draft, helping you find your authentic voice, structure your story compellingly, and ensure the final document genuinely reflects your potential.",
+      "category": "services"
+    },
+    {
+      "question": "Do you help with interview preparation?",
+      "answer": "Absolutely. We run mock interviews tailored to your target universities and programmes, coaching you on how to present your motivations, handle challenging questions, and carry yourself with confidence. Our mentors have direct experience with Oxbridge, Russell Group, and US university admissions processes.",
+      "category": "services"
+    },
+    {
+      "question": "How does the Arjaa Ambassador Network work?",
+      "answer": "Our ambassador network consists of verified Omani students currently studying at universities around the world. When you are seriously considering a particular university, we connect you directly with an Omani student already there giving you honest, unfiltered insights into academic life, social experience, city costs, and cultural adjustment.",
+      "category": "services"
+    },
+    {
+      "question": "Can Arjaa help me with the Takatuf scholarship?",
+      "answer": "Yes. The Takatuf Oman scholarship programme has specific requirements and a competitive process that generic consultancies often misunderstand. We have in-depth expertise navigating Takatuf from identifying eligible universities and programmes to preparing the documentation, personal statements, and interview responses the programme demands.",
+      "category": "scholarships"
+    },
+    {
+      "question": "Do you work with self-funded students too?",
+      "answer": "Arjaa works with all Omani students regardless of funding pathway Takatuf, government-sponsored, or self-funded. For self-funded students, we provide additional support around identifying affordable quality programmes, financial planning, and maximising merit-based scholarships available at universities.",
+      "category": "scholarships"
+    },
+    {
+      "question": "Which countries and universities do you specialise in?",
+      "answer": "We have deep expertise in the UK (including Oxbridge, Russell Group, and specialist institutions), the USA , and a growing network across Europe, Australia, and Canada. We focus on destinations that have proven most compatible with Omani students' academic goals and cultural comfort.",
+      "category": "scholarships"
+    },
+    {
+      "question": "How do I get started with Arjaa?",
+      "answer": "Simply reach out to us via WhatsApp, our contact form, Instagram DM, or email. We will schedule an initial consultation to understand your academic background, goals, and timeline. From there, we build a personalised plan together. There is no obligation and no pressure.",
+      "category": "process"
+    },
+    {
+      "question": "When should I start working with Arjaa?",
+      "answer": "The earlier the better but it is never too late. Ideally, students begin working with us 12 to 18 months before their intended start date. This allows ample time to research programmes, prepare compelling applications, and navigate scholarship processes without rushing.",
+      "category": "process"
+    },
+    {
+      "question": "Will Arjaa stay with me after I receive my offer?",
+      "answer": "Yes. Our commitment does not end when you receive an offer. We support you through the pre-departure process including accommodation, visa, packing, and cultural expectations and through your first weeks on campus. Many of our students stay connected as community members long after they have settled in.",
+      "category": "process"
+    },
+    {
+      "question": "How do Omani students typically find life abroad?",
+      "answer": "Most Omani students find the transition deeply rewarding academically, personally, and culturally. There is an adjustment period, but with the right preparation and community around you, it becomes one of the most formative experiences of your life. Our ambassador network ensures you do not face that adjustment alone.",
+      "category": "student"
+    },
+    {
+      "question": "Is it difficult to find halal food and practise Islam abroad?",
+      "answer": "In most of our recommended destinations particularly UK cities like London, Manchester, Edinburgh, and Birmingham halal food is widely available and Muslim communities are well-established. Prayer rooms and Muslim societies exist at virtually every major university. We factor religious and cultural comfort into all our recommendations.",
+      "category": "student"
+    },
+    {
+      "question": "Can my family be involved in the process?",
+      "answer": "Absolutely and we actively encourage it. We understand that in Omani families, this is a collective decision. We hold family consultations, answer parents' concerns directly, and make sure everyone feels informed and comfortable before and after the student departs.",
+      "category": "student"
+    },
+    {
+      "question": "How much does Arjaa's service cost?",
+      "answer": "Our fees are transparent and structured around the level of support you need. We offer flexible packages from initial consultation through to full end-to-end application management. Contact us directly at info@arjaaom.com or via WhatsApp for a clear breakdown no hidden fees, no surprises.",
+      "category": "cost"
+    },
+    {
+      "question": "What are the typical costs of studying abroad?",
+      "answer": "Costs vary significantly by country and lifestyle. In the UK, international tuition typically ranges from £15,000 to £30,000 per year , with living costs adding £12,000 to £18,000 annually . We walk every student through realistic cost projections for their specific shortlist and identify all scholarship and bursary opportunities that could offset these costs.",
+      "category": "cost"
+    },
+    {
+      "question": "Is the initial consultation free?",
+      "answer": "Yes. Your first conversation with Arjaa is always complimentary. We want to understand your situation, answer your initial questions, and make sure we are a good fit for each other before any commitment is made on either side.",
+      "category": "cost"
+    }
+  ],
+  "destinations": [
+    {
+      "slug": "usa",
+      "name": "United States",
+      "description": "",
+      "image": "/assets/maps-paper/usa.png",
+      "universities": [
+        {
+          "name": "University of Pennsylvania",
+          "location": "Philadelphia, USA",
+          "description": "An Ivy League institution with world-renowned programmes in business, medicine, and law. Wharton School is a top draw for government-sponsored Omani scholars, with strong international student support on campus.",
+          "image": "/assets/795e679214d1.png",
+          "url": "https://www.upenn.edu",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#15"
+            },
+            {
+              "label": "Students",
+              "value": "28,000+"
+            }
+          ]
+        },
+        {
+          "name": "University of Toledo",
+          "location": "Toledo, USA",
+          "description": "A great-value choice for Omani students in engineering, pharmacy, or business. Popular with Gulf students for its affordable tuition, welcoming international community, and Halal dining options on campus.",
+          "image": "/assets/eb6daa23f1c9.png",
+          "url": "https://www.utoledo.edu",
+          "facts": [
+            {
+              "label": "Est.",
+              "value": "1872"
+            },
+            {
+              "label": "Students",
+              "value": "14,000+"
+            }
+          ]
+        },
+        {
+          "name": "Temple University",
+          "location": "Philadelphia, USA",
+          "description": "Highly regarded for law, business, and medicine — fields popular with Omani scholarship holders. Philadelphia's proximity to major hospitals and firms offers outstanding internship opportunities, with strong international student support on campus.",
+          "image": "/assets/be2a29e0b214.png",
+          "url": "https://www.temple.edu",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#721"
+            },
+            {
+              "label": "Students",
+              "value": "40,000+"
+            }
+          ]
+        },
+        {
+          "name": "Univ. of Wisconsin-Madison",
+          "location": "Madison, USA",
+          "description": "A world-class public research university ideal for Omani students in STEM, business, or public policy. Home to a thriving Muslim Students Association and strong post-graduation employment outcomes — a top choice for government-sponsored scholars.",
+          "image": "/assets/bf3dd97fd071.png",
+          "url": "https://www.wisc.edu",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#110"
+            },
+            {
+              "label": "Students",
+              "value": "48,000+"
+            }
+          ]
+        },
+        {
+          "name": "NC State University",
+          "location": "Raleigh, USA",
+          "description": "Situated in Raleigh's Research Triangle, NC State excels in engineering, computer science, and agriculture. Strong industry connections and a lower cost of living make it a smart, career-focused choice for Omani students.",
+          "image": "/assets/401aaea15869.png",
+          "url": "https://www.ncsu.edu",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#272"
+            },
+            {
+              "label": "Students",
+              "value": "36,000+"
+            }
+          ]
+        },
+        {
+          "name": "Ohio State University",
+          "location": "Columbus, USA",
+          "description": "The most popular US destination among Omani students, with one of the largest Muslim student communities in America. An outstanding breadth of programmes, affordable city life, and a proven track record with Omani government scholars.",
+          "image": "/assets/ohio-state-logo.png",
+          "url": "https://www.osu.edu",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#190"
+            },
+            {
+              "label": "Students",
+              "value": "61,000+"
+            }
+          ]
+        },
+        {
+          "name": "University of Delaware",
+          "location": "Newark, USA",
+          "description": "A hidden gem between Philadelphia and Washington D.C., ideal for Omani students in chemical engineering, marine science, and international business. The university's English Language Institute offers vital pre-sessional support for Arabic-medium school leavers.",
+          "image": "/assets/b9a4c0c8302e.png",
+          "url": "https://www.udel.edu",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#553"
+            },
+            {
+              "label": "Students",
+              "value": "23,000+"
+            }
+          ]
+        },
+        {
+          "name": "Iowa State University",
+          "location": "Ames, USA",
+          "description": "Perfectly aligned with Oman Vision 2040, Iowa State excels in engineering, architecture, and agricultural technology. One of the most affordable major US universities — ideal for self-funded Omani students or those on partial scholarships.",
+          "image": "/assets/24e2b64248af.png",
+          "url": "https://www.iastate.edu",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#449"
+            },
+            {
+              "label": "Students",
+              "value": "30,000+"
+            }
+          ]
+        },
+        {
+          "name": "Drexel University",
+          "location": "Philadelphia, USA",
+          "description": "Drexel's co-op programme gives students up to 18 months of paid work experience before graduation — a major edge for Omani students building international careers. Strong in engineering, business, and health sciences, with Halal food widely available across Philadelphia.",
+          "image": "/assets/f37e242fc75b.png",
+          "url": "https://www.drexel.edu",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#711"
+            },
+            {
+              "label": "Students",
+              "value": "24,000+"
+            }
+          ]
+        },
+        {
+          "name": "UWC USA",
+          "location": "Montezuma, New Mexico",
+          "description": "Part of the global United World Colleges network, UWC USA offers the IB Diploma to students from 150+ countries. An outstanding choice for Omani students seeking a truly international pre-university experience with generous need-based scholarships available.",
+          "image": "/assets/a47275e83791.png",
+          "url": "https://www.uwc-usa.org",
+          "facts": [
+            {
+              "label": "Programme",
+              "value": "IB Diploma"
+            },
+            {
+              "label": "Students",
+              "value": "200+"
+            }
+          ]
+        },
+        {
+          "name": "Frederick Gunn School",
+          "location": "Washington, Connecticut",
+          "description": "One of America's oldest boarding schools, founded in 1845. Frederick Gunn offers a rigorous college-preparatory curriculum in a close-knit community setting — ideal for Omani students preparing for top US and UK universities, with a strong track record of Ivy League placements.",
+          "image": "/assets/accd15d5ea78.png",
+          "url": "https://www.frederickgunn.org",
+          "facts": [
+            {
+              "label": "Programme",
+              "value": "AP + Honors"
+            },
+            {
+              "label": "Students",
+              "value": "~320"
+            }
+          ]
+        },
+        {
+          "name": "Tabor Academy",
+          "location": "Marion, Massachusetts",
+          "description": "A prestigious New England boarding school founded in 1876, set on the shores of Sippican Harbour. Tabor offers an exceptional college-preparatory programme with strong STEM, sailing, and arts traditions. Its diverse international community and dedicated university counselling make it a strong fit for Omani families seeking top US university placement.",
+          "image": "/assets/3232e19d60b6.png",
+          "url": "https://www.taboracademy.org",
+          "facts": [
+            {
+              "label": "Programme",
+              "value": "Honors + AT"
+            },
+            {
+              "label": "Students",
+              "value": "~500"
+            }
+          ]
+        }
+      ],
+      "studentCount": "~1,200 Omani students"
+    },
+    {
+      "slug": "uk",
+      "name": "United Kingdom",
+      "description": "The United Kingdom is home to some of the world's most prestigious universities, offering Omani students an unparalleled academic experience rooted in centuries of scholarly tradition. From the research-intensive Russell Group to specialist institutions, a UK degree opens doors globally, and Arjaa is here to guide every step of the journey.",
+      "image": "/assets/maps-paper/uk.png",
+      "universities": [
+        {
+          "name": "University College London",
+          "location": "London, United Kingdom",
+          "description": "Founded in 1826 — the first in England to admit students regardless of race, class, or religion.",
+          "image": "/assets/7cbfb0de5516.png",
+          "url": "https://www.ucl.ac.uk",
+          "facts": [
+            {
+              "label": "Founded",
+              "value": "1826"
+            },
+            {
+              "label": "QS 2026",
+              "value": "#9"
+            },
+            {
+              "label": "Group",
+              "value": "Russell"
+            },
+            {
+              "label": "City",
+              "value": "London"
+            }
+          ]
+        },
+        {
+          "name": "University of Edinburgh",
+          "location": "Edinburgh, United Kingdom",
+          "description": "One of Scotland's ancient universities, founded in 1583. Renowned for world-class research, innovation, and its vibrant historic city campus.",
+          "image": "/assets/b30554691a7b.png",
+          "url": "https://www.ed.ac.uk",
+          "facts": [
+            {
+              "label": "Founded",
+              "value": "1583"
+            },
+            {
+              "label": "QS 2026",
+              "value": "#34"
+            },
+            {
+              "label": "Group",
+              "value": "Russell"
+            },
+            {
+              "label": "City",
+              "value": "Edinburgh"
+            }
+          ]
+        },
+        {
+          "name": "University of Sheffield",
+          "location": "Sheffield, United Kingdom",
+          "description": "A Russell Group university renowned for research excellence and ranked the #1 student experience university in the UK.",
+          "image": "/assets/19a4152984cd.png",
+          "url": "https://www.sheffield.ac.uk",
+          "facts": [
+            {
+              "label": "Founded",
+              "value": "1905"
+            },
+            {
+              "label": "QS 2026",
+              "value": "#92"
+            },
+            {
+              "label": "Group",
+              "value": "Russell"
+            },
+            {
+              "label": "City",
+              "value": "Sheffield"
+            }
+          ]
+        },
+        {
+          "name": "University of Liverpool",
+          "location": "Liverpool, United Kingdom",
+          "description": "One of the original six red brick universities, founded in 1881 and a proud Russell Group member.",
+          "image": "/assets/51c09660e9fc.png",
+          "url": "https://www.liverpool.ac.uk",
+          "facts": [
+            {
+              "label": "Founded",
+              "value": "1881"
+            },
+            {
+              "label": "Type",
+              "value": "Red Brick"
+            },
+            {
+              "label": "Group",
+              "value": "Russell"
+            },
+            {
+              "label": "City",
+              "value": "Liverpool"
+            }
+          ]
+        },
+        {
+          "name": "University of Manchester",
+          "location": "Manchester, United Kingdom",
+          "description": "Founded in 1824 with 25 Nobel Prize winners — a founding member of the Russell Group.",
+          "image": "/assets/08550cf7c958.png",
+          "url": "https://www.manchester.ac.uk",
+          "facts": [
+            {
+              "label": "Founded",
+              "value": "1824"
+            },
+            {
+              "label": "QS 2026",
+              "value": "#35"
+            },
+            {
+              "label": "Group",
+              "value": "Russell"
+            },
+            {
+              "label": "City",
+              "value": "Manchester"
+            }
+          ]
+        },
+        {
+          "name": "University of Glasgow",
+          "location": "Glasgow, United Kingdom",
+          "description": "One of the oldest in the English-speaking world, founded in 1451. A Russell Group member renowned for research excellence.",
+          "image": "/assets/9d76a1666205.png",
+          "url": "https://www.gla.ac.uk",
+          "facts": [
+            {
+              "label": "Founded",
+              "value": "1451"
+            },
+            {
+              "label": "Type",
+              "value": "Ancient"
+            },
+            {
+              "label": "Group",
+              "value": "Russell"
+            },
+            {
+              "label": "City",
+              "value": "Glasgow"
+            }
+          ]
+        },
+        {
+          "name": "University of Strathclyde",
+          "location": "Glasgow, United Kingdom",
+          "description": "Founded in 1796, the UK's first technological university. Rose 30 places in QS 2026 — the biggest jump of any UK university in the top 300.",
+          "image": "/assets/d35490dfb107.png",
+          "url": "https://www.strath.ac.uk",
+          "facts": [
+            {
+              "label": "Founded",
+              "value": "1796"
+            },
+            {
+              "label": "QS 2026",
+              "value": "#251"
+            },
+            {
+              "label": "Type",
+              "value": "Tech Uni"
+            },
+            {
+              "label": "City",
+              "value": "Glasgow"
+            }
+          ]
+        },
+        {
+          "name": "Nottingham Trent University",
+          "location": "Nottingham, United Kingdom",
+          "description": "Founded in 1843, NTU is acclaimed for teaching excellence, graduate employability and was named UK University of the Year multiple times.",
+          "image": "/assets/3deab5c725b6.png",
+          "url": "https://www.ntu.ac.uk",
+          "facts": [
+            {
+              "label": "Founded",
+              "value": "1843"
+            },
+            {
+              "label": "QS 2026",
+              "value": "#609"
+            },
+            {
+              "label": "TEF",
+              "value": "Gold"
+            },
+            {
+              "label": "City",
+              "value": "Nottingham"
+            }
+          ]
+        },
+        {
+          "name": "University of Portsmouth",
+          "location": "Portsmouth, United Kingdom",
+          "description": "Gold-rated for teaching excellence, ranked #1 in the UK for boosting graduate salaries, and third of all modern universities for research power.",
+          "image": "/assets/0900868f8a09.png",
+          "url": "https://www.port.ac.uk",
+          "facts": [
+            {
+              "label": "Founded",
+              "value": "1992"
+            },
+            {
+              "label": "QS 2026",
+              "value": "#635"
+            },
+            {
+              "label": "TEF",
+              "value": "Gold"
+            },
+            {
+              "label": "City",
+              "value": "Portsmouth"
+            }
+          ]
+        },
+        {
+          "name": "University of Gloucestershire",
+          "location": "Cheltenham, United Kingdom",
+          "description": "Founded in 1847, based across beautiful campuses in Cheltenham and Gloucester.",
+          "image": "/assets/87cf59f60129.png",
+          "url": "https://www.glos.ac.uk",
+          "facts": [
+            {
+              "label": "Founded",
+              "value": "1847"
+            },
+            {
+              "label": "QS 2026",
+              "value": "Unranked"
+            },
+            {
+              "label": "TEF",
+              "value": "Silver"
+            },
+            {
+              "label": "City",
+              "value": "Cheltenham"
+            }
+          ]
+        }
+      ],
+      "studentCount": "~1,800 Omani students"
+    },
+    {
+      "slug": "canada",
+      "name": "Canada",
+      "description": "",
+      "image": "/assets/maps-paper/canada.png",
+      "universities": [
+        {
+          "name": "University of Toronto",
+          "location": "Toronto, Canada",
+          "description": "Canada's top university and one of the world's finest, ranked #29 globally by QS. With over 97,000 students across three campuses, U of T offers world-class programmes in Medicine, Engineering, Law, and Computer Science. A thriving Muslim Student Association and abundant halal dining make it welcoming for Omani students — and Toronto's multicultural energy is second to none.",
+          "image": "/assets/be2e3e9c6dd9.png",
+          "url": "https://www.utoronto.ca",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#29"
+            },
+            {
+              "label": "Students",
+              "value": "97,000+"
+            }
+          ]
+        },
+        {
+          "name": "Univ. of British Columbia",
+          "location": "Vancouver, Canada",
+          "description": "Set between the Pacific Ocean and the Coastal Mountains, UBC is one of the world's most breathtaking campuses and most prestigious universities, ranked #40 globally by QS. With 72,000+ students from 155 countries, it excels in Engineering, Science, Business, and Medicine. Vancouver's large Arab community and mild climate make it especially comfortable for Omani students transitioning to life abroad.",
+          "image": "/assets/09705017c053.png",
+          "url": "https://www.ubc.ca",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#40"
+            },
+            {
+              "label": "Students",
+              "value": "72,000+"
+            }
+          ]
+        },
+        {
+          "name": "St. Michaels University School",
+          "location": "Victoria, British Columbia",
+          "description": "A day and boarding school in Victoria, British Columbia. Its senior-school curriculum includes Advanced Placement courses, with academic advising to help students shape their path towards university.",
+          "image": "/assets/8e0640c5bcf1.png",
+          "url": "https://www.smus.ca",
+          "facts": [
+            {
+              "label": "Programme",
+              "value": "Advanced Placement (AP)"
+            },
+            {
+              "label": "Students",
+              "value": "~1,000"
+            }
+          ]
+        },
+        {
+          "name": "Appleby College",
+          "location": "Oakville, Ontario",
+          "description": "A leading Canadian boarding school located in Oakville, just 30 minutes from Toronto. Appleby offers an outstanding college-preparatory programme with a consistent record of Ivy League and Russell Group placements. Its world-class facilities, dedicated university counselling, and diverse international student body — including a growing number of Gulf students — make it one of the top choices for Omani families seeking elite Canadian boarding education.",
+          "image": "/assets/0c6316580e03.png",
+          "url": "https://www.applebycollege.ca",
+          "facts": [
+            {
+              "label": "Programme",
+              "value": "AP + Honors"
+            },
+            {
+              "label": "Students",
+              "value": "~780"
+            }
+          ]
+        }
+      ],
+      "studentCount": "~500 Omani students"
+    },
+    {
+      "slug": "ireland",
+      "name": "Ireland",
+      "description": "",
+      "image": "/assets/maps-paper/ireland.png",
+      "universities": [
+        {
+          "name": "RCSI University of Medicine and Health Sciences",
+          "location": "Dublin, Ireland",
+          "description": "Ireland's only specialist health sciences university, ranked #1 in the world for SDG3 Good Health by THE Impact Rankings 2025. Founded in 1784 and set on Dublin's iconic St Stephen's Green, RCSI is a top destination for Omani students pursuing Medicine, Pharmacy, and Physiotherapy. With campuses in Dublin and Bahrain, RCSI has deep roots in the Middle East.",
+          "image": "/assets/8862a717935b.png",
+          "url": "https://www.rcsi.com",
+          "facts": [
+            {
+              "label": "THE Impact",
+              "value": "#1 World"
+            },
+            {
+              "label": "Founded",
+              "value": "1784"
+            }
+          ]
+        }
+      ],
+      "studentCount": "~200 Omani students"
+    },
+    {
+      "slug": "germany",
+      "name": "Germany",
+      "description": "",
+      "image": "/assets/maps-paper/germany.png",
+      "universities": [
+        {
+          "name": "Hochschule RheinMain",
+          "location": "Wiesbaden, Germany",
+          "description": "A leading German university of applied sciences with 12,000+ students across Wiesbaden and Rüsselsheim, set in the Frankfurt Rhine-Main financial hub. HSRM excels in Engineering, Business, Architecture, and Media with strong industry ties, mandatory internships, and several English-taught programmes including International Business Administration — an ideal fit for Omani students seeking hands-on, career-focused German education.",
+          "image": "/assets/b627bfda9e86.png",
+          "url": "https://www.hs-rm.de/en",
+          "facts": [
+            {
+              "label": "Students",
+              "value": "12,000+"
+            },
+            {
+              "label": "Founded",
+              "value": "1971"
+            }
+          ]
+        },
+        {
+          "name": "Technische Hochschule Mittelhessen",
+          "location": "Giessen, Germany",
+          "description": "One of Germany's largest and highest-rated universities of applied sciences, ranked #1 in Hesse by students and #24 nationally on StudyCheck 2024. THM's 15,000+ students study across campuses in Giessen, Friedberg, and Wetzlar, with 100+ programmes in Engineering, Computer Science, Life Sciences, and Business.",
+          "image": "/assets/5968bcf7e8cc.png",
+          "url": "https://www.thm.de/site/en/",
+          "facts": [
+            {
+              "label": "Students",
+              "value": "15,000+"
+            },
+            {
+              "label": "Hesse Rank",
+              "value": "#1"
+            }
+          ]
+        },
+        {
+          "name": "THM Giessen Campus",
+          "location": "Giessen, Germany",
+          "description": "THM's Giessen campus is home to the Life Science Engineering faculty — one of Germany's most distinctive programmes combining Biology, Chemistry, and Engineering in a single applied science degree. It is an exceptional route for Omani students with an interest in pharmaceutical, biomedical, or environmental engineering.",
+          "image": "/assets/4f80aebced6e.png",
+          "url": "https://www.thm.de/lse",
+          "facts": [
+            {
+              "label": "Focus",
+              "value": "Life Sciences"
+            },
+            {
+              "label": "City",
+              "value": "Giessen"
+            }
+          ]
+        }
+      ],
+      "studentCount": "~350 Omani students"
+    },
+    {
+      "slug": "netherlands",
+      "name": "Netherlands",
+      "description": "",
+      "image": "/assets/maps-paper/netherlands.png",
+      "universities": [
+        {
+          "name": "UWC Maastricht",
+          "location": "Maastricht, Netherlands",
+          "description": "Part of the global United World Colleges network, UWC Maastricht brings together 200 residential students from 100+ countries on a leafy campus near the Belgian and German border. It is the only UWC that operates within a national public school system, subsidised by the Dutch government. Students graduate with the IB Diploma or IB Career-related Programme — an outstanding pre-university pathway for ambitious Omani students with Arabic offered as a full IB subject.",
+          "image": "/assets/1493d0973d9f.png",
+          "url": "https://www.uwcmaastricht.nl",
+          "facts": [
+            {
+              "label": "Programme",
+              "value": "IB Diploma"
+            },
+            {
+              "label": "Boarders",
+              "value": "200"
+            }
+          ]
+        }
+      ],
+      "studentCount": "~150 Omani students"
+    },
+    {
+      "slug": "australia",
+      "name": "Australia",
+      "description": "",
+      "image": "/assets/maps-paper/australia.png",
+      "universities": [
+        {
+          "name": "University of Melbourne",
+          "location": "Melbourne, Australia",
+          "description": "Australia's highest-ranked university at QS #13 globally and consistently among the world's top 20. Located in the heart of Melbourne — one of the world's most liveable cities — it is the premier destination for Omani students seeking top-tier Medicine, Law, Engineering, or Business. A large Muslim student community, proximity to halal food, and strong post-graduation employment outcomes make it the gold standard for Omani students choosing Australia.",
+          "image": "/assets/5c7b2b27fc21.png",
+          "url": "https://www.unimelb.edu.au",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#13"
+            },
+            {
+              "label": "Students",
+              "value": "65,000+"
+            }
+          ]
+        },
+        {
+          "name": "UNSW Sydney",
+          "location": "Sydney, Australia",
+          "description": "Ranked QS #20 globally, UNSW is Australia's leading university for graduate employment — its students enjoy the highest salaries among Sydney universities. It excels in Engineering, Technology, Architecture, Law, and Business. For Omani students, UNSW's Kensington campus in Sydney offers a vibrant, diverse city experience with world-class facilities and one of Australia's strongest track records for international student career outcomes.",
+          "image": "/assets/1ef843db4dab.png",
+          "url": "https://www.unsw.edu.au",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#20"
+            },
+            {
+              "label": "Students",
+              "value": "60,000+"
+            }
+          ]
+        },
+        {
+          "name": "Monash University",
+          "location": "Melbourne, Australia",
+          "description": "Australia's largest university and most popular among Omani students, ranked QS #36 globally. A member of the prestigious Group of Eight, Monash is the go-to for Medicine, Pharmacy, Engineering, and Law. Its Pharmacy programme ranks #4 in the world. The Clayton campus hosts one of Australia's most established Muslim communities with halal dining, prayer facilities, and a strong Omani alumni network that actively supports new arrivals.",
+          "image": "/assets/00d25dc4c085.png",
+          "url": "https://www.monash.edu",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#36"
+            },
+            {
+              "label": "Students",
+              "value": "80,000+"
+            }
+          ]
+        }
+      ],
+      "studentCount": "~650 Omani students"
+    },
+    {
+      "slug": "france",
+      "name": "France",
+      "description": "",
+      "image": "/assets/maps-paper/france.png",
+      "universities": [
+        {
+          "name": "Université de Rouen Normandie",
+          "location": "Rouen, France",
+          "description": "A comprehensive public university in the heart of Normandy with 30,000+ students, ranked #24 in France and #789 globally. Rouen excels in Medicine, Life Sciences, Chemistry, and Law, with strong research output and affordable tuition fees compared to Paris. For Omani students, Rouen offers a rich French academic experience in one of France's most historically significant cities, just 1 hour from Paris by train.",
+          "image": "/assets/c57d3ee59e7b.png",
+          "url": "https://www.univ-rouen.fr",
+          "facts": [
+            {
+              "label": "France Rank",
+              "value": "#24"
+            },
+            {
+              "label": "Students",
+              "value": "30,000+"
+            }
+          ]
+        }
+      ],
+      "studentCount": "~150 Omani students"
+    },
+    {
+      "slug": "new-zealand",
+      "name": "New Zealand",
+      "description": "",
+      "image": "/assets/maps-paper/new-zealand.png",
+      "universities": [
+        {
+          "name": "University of Auckland",
+          "location": "Auckland, New Zealand",
+          "description": "New Zealand's highest-ranked and largest university, home to over 40,000 students from 100+ countries. Its Engineering, Medicine, Law, and Business programmes are particularly well-suited to Omani government scholars, with a strong Muslim student community and easy access to halal dining across Auckland city.",
+          "image": "/assets/auckland-logo.png",
+          "url": "https://www.auckland.ac.nz",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#65"
+            },
+            {
+              "label": "Students",
+              "value": "40,000+"
+            }
+          ]
+        },
+        {
+          "name": "University of Otago",
+          "location": "Dunedin, New Zealand",
+          "description": "New Zealand's oldest university and its most celebrated campus experience. Otago is world-renowned for Medicine, Dentistry, and Health Sciences — top draws for Omani students, particularly Takatuf scholars. Dunedin's vibrant student culture, affordable living costs, and tight-knit international community make it one of the most memorable places to study in the world.",
+          "image": "/assets/5b2e2c29f7e7.png",
+          "url": "https://www.otago.ac.nz",
+          "facts": [
+            {
+              "label": "QS Rank",
+              "value": "#197"
+            },
+            {
+              "label": "Students",
+              "value": "20,000+"
+            }
+          ]
+        }
+      ],
+      "studentCount": "~150 Omani students"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Elite Academic Tutors",
+      "description": "One-on-one tutoring in Maths, Science & English tailored to the Omani and international curricula.",
+      "type": "Grades 5–12 • All Subjects",
+      "category": "K–12 Tutoring",
+      "status": "Coming soon",
+      "image": "/assets/0ed1cad1d662.jpg"
+    },
+    {
+      "name": "IGCSE & A-Level Hub",
+      "description": "Focused exam preparation for IGCSE and A-Level with certified examiners and past-paper coaching.",
+      "type": "Grades 9–12 • Cambridge",
+      "category": "K–12 Tutoring",
+      "status": "Coming soon",
+      "image": "/assets/b46e3d2638a5.jpg"
+    },
+    {
+      "name": "MathMinds Academy",
+      "description": "Advanced mathematics and science coaching for high-achievers targeting Oxbridge and Ivy League entry.",
+      "type": "Grades 7–12 • STEM",
+      "category": "K–12 Tutoring",
+      "status": "Coming soon",
+      "image": "/assets/97f36795bba0.jpg"
+    },
+    {
+      "name": "Scholars Prep Centre",
+      "description": "Holistic academic support covering Arabic, English, Sciences and Humanities across all grade levels.",
+      "type": "Grades 5–12 • All Subjects",
+      "category": "K–12 Tutoring",
+      "status": "Coming soon",
+      "image": "/assets/a14207a6643b.jpg"
+    },
+    {
+      "name": "BrightPath Online",
+      "description": "Live online tutoring platform with Omani-speaking tutors available 7 days a week for any subject.",
+      "type": "Grades 6–12 • Online",
+      "category": "K–12 Tutoring",
+      "status": "Coming soon",
+      "image": "/assets/aa10c7066289.jpg"
+    },
+    {
+      "name": "SAT & ACT Mastery",
+      "description": "Intensive SAT, ACT and AP exam preparation designed for Omani students targeting US universities.",
+      "type": "Grades 10–12 • US Exams",
+      "category": "K–12 Tutoring",
+      "status": "Coming soon",
+      "image": "/assets/aa9b7367eb65.jpg"
+    },
+    {
+      "name": "UniAssist Pro",
+      "description": "Guided academic support for university essays, reports and dissertations, fully compliant with academic integrity standards.",
+      "type": "Assignments • UK & US",
+      "category": "Abroad Support",
+      "status": "Coming soon",
+      "image": "/assets/dde07d4ec046.jpg"
+    },
+    {
+      "name": "Global Campus Tutors",
+      "description": "Matched one-on-one online tutors aligned to the exact module and university curriculum our students are studying.",
+      "type": "Online Tutoring • Worldwide",
+      "category": "Abroad Support",
+      "status": "Coming soon",
+      "image": "/assets/dcde1dad5ef0.jpg"
+    },
+    {
+      "name": "AcademicEdge",
+      "description": "Expert coaching for research papers, literature reviews and final-year projects across all disciplines.",
+      "type": "Research & Essays • Global",
+      "category": "Abroad Support",
+      "status": "Coming soon",
+      "image": "/assets/6468ef85e2d3.jpg"
+    },
+    {
+      "name": "StudyBuddy Network",
+      "description": "Connects Omani students abroad with verified peer mentors at their own university who have already passed the same modules.",
+      "type": "Peer Mentoring • UK & Canada",
+      "category": "Abroad Support",
+      "status": "Coming soon",
+      "image": "/assets/16e6c9009022.jpg"
+    },
+    {
+      "name": "ProsePoint Academic",
+      "description": "Intensive academic English writing coaching to help non-native speakers excel in written assessments abroad.",
+      "type": "Academic Writing • Global",
+      "category": "Abroad Support",
+      "status": "Coming soon",
+      "image": "/assets/c2faad0f3c70.jpg"
+    },
+    {
+      "name": "CodeMentor Campus",
+      "description": "Programming and data science tutoring for CS and engineering students at universities in the UK, US and beyond.",
+      "type": "Tech & Coding • Global",
+      "category": "Abroad Support",
+      "status": "Coming soon",
+      "image": "/assets/7fc3e1ca564e.jpg"
+    },
+    {
+      "name": "IELTSMaster Oman",
+      "description": "Structured IELTS and TOEFL preparation with mock exams, speaking coaches and a proven band-score improvement framework.",
+      "type": "IELTS & TOEFL • Oman",
+      "category": "Language & Test Prep",
+      "status": "Coming soon",
+      "image": "/assets/64e51d217c41.jpg"
+    },
+    {
+      "name": "LinguaGlobal Schools",
+      "description": "English language immersion programmes across London, Dublin and Edinburgh, with pre-departure preparation included.",
+      "type": "English Immersion • UK & Ireland",
+      "category": "Language & Test Prep",
+      "status": "Coming soon",
+      "image": "/assets/0a4fb7dd7e1b.jpg"
+    },
+    {
+      "name": "DeutschReady",
+      "description": "A1–C1 German language courses specifically designed for Omani students targeting German universities.",
+      "type": "German Language • Oman & Online",
+      "category": "Language & Test Prep",
+      "status": "Coming soon",
+      "image": "/assets/2e4de72e7ecb.jpg"
+    },
+    {
+      "name": "Alliance Française Link",
+      "description": "Online DELF/DALF preparation and French conversation coaching for students targeting French-speaking institutions.",
+      "type": "French Language • Online",
+      "category": "Language & Test Prep",
+      "status": "Coming soon",
+      "image": "/assets/1fb49a8c088b.jpg"
+    },
+    {
+      "name": "HomeAway Student Living",
+      "description": "Verified student homes and apartments across London, Manchester, Birmingham and Edinburgh.",
+      "type": "Accommodation • UK",
+      "category": "Accommodation",
+      "status": "Coming soon",
+      "image": "/assets/d7d739f4349f.jpg"
+    },
+    {
+      "name": "CampusNest Group",
+      "description": "Premium purpose-built student accommodation across Australia, Ireland and Germany with bilingual support staff.",
+      "type": "Purpose-Built • Europe & AU",
+      "category": "Accommodation",
+      "status": "Coming soon",
+      "image": "/assets/6cc57be9fc87.jpg"
+    },
+    {
+      "name": "HostHome Network",
+      "description": "Carefully vetted host-family placements giving Omani students a warm cultural immersion alongside their studies.",
+      "type": "Homestay • UK & Canada",
+      "category": "Accommodation",
+      "status": "Coming soon",
+      "image": "/assets/25e4466140ef.jpg"
+    },
+    {
+      "name": "VisaPath Solutions",
+      "description": "Comprehensive student visa processing for UK, US, Canada, Australia, Germany and Ireland with a 98% success rate.",
+      "type": "Visa Processing • Global",
+      "category": "Visa & Immigration",
+      "status": "Coming soon",
+      "image": "/assets/63545ba86c20.jpg"
+    },
+    {
+      "name": "ClearBorder Legal",
+      "description": "Immigration lawyers specialising in Tier 4 / Student Route visas, dependent visas and post-study work permits.",
+      "type": "Immigration Law • UK & EU",
+      "category": "Visa & Immigration",
+      "status": "Coming soon",
+      "image": "/assets/61de0bb842dd.jpg"
+    },
+    {
+      "name": "ScholarFin",
+      "description": "Flexible student loan and instalment plans designed for Omani families funding overseas education across all budgets.",
+      "type": "Student Loans • Oman",
+      "category": "Finance",
+      "status": "Coming soon",
+      "image": "/assets/8355960074bb.jpg"
+    },
+    {
+      "name": "FundMyFuture Platform",
+      "description": "AI-powered scholarship matching platform connecting Omani students with thousands of grant and award opportunities worldwide.",
+      "type": "Scholarship Matching • Global",
+      "category": "Finance",
+      "status": "Coming soon",
+      "image": "/assets/a18a3895943a.jpg"
+    },
+    {
+      "name": "SafeStudy Insurance",
+      "description": "Comprehensive health, travel and possessions insurance built specifically for international students from the Gulf.",
+      "type": "Student Insurance • Global",
+      "category": "Finance",
+      "status": "Coming soon",
+      "image": "/assets/71d357c81b4b.jpg"
+    },
+    {
+      "name": "MindBridge Wellbeing",
+      "description": "Confidential counselling and wellbeing support for Omani students navigating the challenges of life abroad.",
+      "type": "Mental Wellbeing • Online",
+      "category": "Wellbeing",
+      "status": "Coming soon",
+      "image": "/assets/75ab2704ba95.jpg"
+    },
+    {
+      "name": "CareerBridge Oman",
+      "description": "Connecting Arjaa graduates with top internship placements and graduate roles across the GCC and beyond.",
+      "type": "Careers & Internships • GCC",
+      "category": "Careers",
+      "status": "Coming soon",
+      "image": "/assets/8ad907ec7343.jpg"
+    },
+    {
+      "name": "FirstJob Academy",
+      "description": "Professional CV writing, LinkedIn optimisation and mock interview coaching tailored for Omani graduates entering competitive global markets.",
+      "type": "CV & Interview • Global",
+      "category": "Careers",
+      "status": "Coming soon",
+      "image": "/assets/1e8b2bab3411.jpg"
+    },
+    {
+      "name": "TechPath Talent",
+      "description": "Specialist technology recruitment platform matching Omani STEM graduates with leading tech employers in the UK, US and UAE.",
+      "type": "Tech Careers • UK & US",
+      "category": "Careers",
+      "status": "Coming soon",
+      "image": "https://images.unsplash.com/photo-1504384764586-bb4caa6b424d?w=500&q=75"
+    }
+  ],
+  "partnershipText": "Strategic Partnerships\nBuilding Futures\nTogether\nArjaa partners with the most trusted names in education, accommodation, finance, and student life, bringing Omani students an unrivalled ecosystem of support from home to campus abroad.\nBecome a Partner\nWhatsApp Us\nWhy Partner With Arjaa\nThe Advantages of Partnering With Us\nWe connect our partners directly with the most motivated, high-intent student families in Oman, ready to invest in world-class education services.\nExclusive Student Network\nDirect access to thousands of ambitious Omani students and families actively seeking premium academic and lifestyle services at home and abroad.\nPremium Brand Association\nAlign with Oman's most trusted study-abroad consultancy. Our reputation becomes an endorsement that elevates your brand in the Omani market.\nRevenue-Share Model\nCompetitive referral structures, transparent commissions and co-marketing budgets that make partnership genuinely profitable for both parties.\nMarket Intelligence\nGain anonymised insights into student demand trends, popular destinations and high-demand course categories, invaluable for your product strategy.\nJoint Marketing Campaigns\nCo-branded social campaigns, newsletter features, event showcases and digital placements reaching our entire engaged community of students and parents.\nQuality-First Community\nWe only onboard partners who meet our exacting quality standards. Your brand is always shown alongside the best, never lost in a generic directory.\nLong-Term Relationship\nWe don't do transactional listings. Every partnership is built for longevity with dedicated account support and quarterly performance reviews.\nMulti-Market Reach\nArjaa operates across UK, US, Canada, Australia, Ireland, Germany and beyond, making your service visible across all the destinations our students target.\nPartner Category 01\nK–12 Tutoring Companies\nGrades 5–12 academic support across all subjects & curricula\nSeeking Partners\nComing Soon\nGrades 5–12 • All Subjects\nElite Academic Tutors\nOne-on-one tutoring in Maths, Science & English tailored to the Omani and international curricula.\nK–12 Tutoring\n→\nComing Soon\nGrades 9–12 • Cambridge\nIGCSE & A-Level Hub\nFocused exam preparation for IGCSE and A-Level with certified examiners and past-paper coaching.\nK–12 Tutoring\n→\nComing Soon\nGrades 7–12 • STEM\nMathMinds Academy\nAdvanced mathematics and science coaching for high-achievers targeting Oxbridge and Ivy League entry.\nK–12 Tutoring\n→\nComing Soon\nGrades 5–12 • All Subjects\nScholars Prep Centre\nHolistic academic support covering Arabic, English, Sciences and Humanities across all grade levels.\nK–12 Tutoring\n→\nComing Soon\nGrades 6–12 • Online\nBrightPath Online\nLive online tutoring platform with Omani-speaking tutors available 7 days a week for any subject.\nK–12 Tutoring\n→\nComing Soon\nGrades 10–12 • US Exams\nSAT & ACT Mastery\nIntensive SAT, ACT and AP exam preparation designed for Omani students targeting US universities.\nK–12 Tutoring\n→\nPartner Category 02\nAbroad Student Academic Support\nAssignment help, university tutoring & academic coaching for Omanis studying overseas\nSeeking Partners\nComing Soon\nAssignments • UK & US\nUniAssist Pro\nGuided academic support for university essays, reports and dissertations, fully compliant with academic integrity standards.\nAbroad Support\n→\nComing Soon\nOnline Tutoring • Worldwide\nGlobal Campus Tutors\nMatched one-on-one online tutors aligned to the exact module and university curriculum our students are studying.\nAbroad Support\n→\nComing Soon\nResearch & Essays • Global\nAcademicEdge\nExpert coaching for research papers, literature reviews and final-year projects across all disciplines.\nAbroad Support\n→\nComing Soon\nPeer Mentoring • UK & Canada\nStudyBuddy Network\nConnects Omani students abroad with verified peer mentors at their own university who have already passed the same modules.\nAbroad Support\n→\nComing Soon\nAcademic Writing • Global\nProsePoint Academic\nIntensive academic English writing coaching to help non-native speakers excel in written assessments abroad.\nAbroad Support\n→\nComing Soon\nTech & Coding • Global\nCodeMentor Campus\nProgramming and data science tutoring for CS and engineering students at universities in the UK, US and beyond.\nAbroad Support\n→\nPartner Category 03\nLanguage and Test Preparation\nIELTS, TOEFL, English immersion & language schools worldwide\nSeeking Partners\nComing Soon\nIELTS & TOEFL • Oman\nIELTSMaster Oman\nStructured IELTS and TOEFL preparation with mock exams, speaking coaches and a proven band-score improvement framework.\nLanguage & Test Prep\n→\nComing Soon\nEnglish Immersion • UK & Ireland\nLinguaGlobal Schools\nEnglish language immersion programmes across London, Dublin and Edinburgh, with pre-departure preparation included.\nLanguage & Test Prep\n→\nComing Soon\nGerman Language • Oman & Online\nDeutschReady\nA1–C1 German language courses specifically designed for Omani students targeting German universities.\nLanguage & Test Prep\n→\nComing Soon\nFrench Language • Online\nAlliance Française Link\nOnline DELF/DALF preparation and French conversation coaching for students targeting French-speaking institutions.\nLanguage & Test Prep\n→\nPartner Category 04\nStudent Accommodation\nSafe, verified housing for Omani students across every destination we serve\nSeeking Partners\nComing Soon\nAccommodation • UK\nHomeAway Student Living\nVerified student homes and apartments across London, Manchester, Birmingham and Edinburgh.\nAccommodation\n→\nComing Soon\nPurpose-Built • Europe & AU\nCampusNest Group\nPremium purpose-built student accommodation across Australia, Ireland and Germany with bilingual support staff.\nAccommodation\n→\nComing Soon\nHomestay • UK & Canada\nHostHome Network\nCarefully vetted host-family placements giving Omani students a warm cultural immersion alongside their studies.\nAccommodation\n→\nPartner Category 05\nVisa and Immigration\nEnd-to-end student visa processing, legal support and immigration advisory\nSeeking Partners\nComing Soon\nVisa Processing • Global\nVisaPath Solutions\nComprehensive student visa processing for UK, US, Canada, Australia, Germany and Ireland with a 98% success rate.\nVisa & Immigration\n→\nComing Soon\nImmigration Law • UK & EU\nClearBorder Legal\nImmigration lawyers specialising in Tier 4 / Student Route visas, dependent visas and post-study work permits.\nVisa & Immigration\n→\nPartner Category 06\nStudent Finance and Scholarships\nLoans, payment plans, scholarship matching and financial planning for Omani families\nSeeking Partners\nComing Soon\nStudent Loans • Oman\nScholarFin\nFlexible student loan and instalment plans designed for Omani families funding overseas education across all budgets.\nFinance\n→\nComing Soon\nScholarship Matching • Global\nFundMyFuture Platform\nAI-powered scholarship matching platform connecting Omani students with thousands of grant and award opportunities worldwide.\nFinance\n→\nComing Soon\nStudent Insurance • Global\nSafeStudy Insurance\nComprehensive health, travel and possessions insurance built specifically for international students from the Gulf.\nFinance\n→\nPartner Category 07\nWellbeing and Career Development\nMental health, internships, graduate careers and professional development\nSeeking Partners\nComing Soon\nMental Wellbeing • Online\nMindBridge Wellbeing\nConfidential counselling and wellbeing support for Omani students navigating the challenges of life abroad.\nWellbeing\n→\nComing Soon\nCareers & Internships • GCC\nCareerBridge Oman\nConnecting Arjaa graduates with top internship placements and graduate roles across the GCC and beyond.\nCareers\n→\nComing Soon\nCV & Interview • Global\nFirstJob Academy\nProfessional CV writing, LinkedIn optimisation and mock interview coaching tailored for Omani graduates entering competitive global markets.\nCareers\n→\nComing Soon\nTech Careers • UK & US\nTechPath Talent\nSpecialist technology recruitment platform matching Omani STEM graduates with leading tech employers in the UK, US and UAE.\nCareers\n→\nPartnership Categories\nK–12 Tutoring\nUniversity Support\nAssignment Help\nLanguage Schools\nIELTS & TOEFL\nAccommodation\nVisa Services\nStudent Finance\nScholarships\nMental Wellbeing\nCareer Placement\nStudy Tools\nK–12 Tutoring\nUniversity Support\nAssignment Help\nLanguage Schools\nIELTS & TOEFL\nAccommodation\nVisa Services\nStudent Finance\nScholarships\nMental Wellbeing\nCareer Placement\nStudy Tools\nPartnership Tiers\nChoose Your Partnership Level\nWhether you're a solo tutor or a global brand, we have a partnership structure that fits. All tiers are fully customisable.\nBronze\nStarter Partner\nFor independent tutors & small providers\n✓\nListed on Arjaa Partnerships page\n✓\n1 social media feature per quarter\n✓\nAccess to student referrals\n✓\nMonthly newsletter mention\n✓\nArjaa partner badge for your website\nSilver\nGrowth Partner\nFor established education businesses\n✓\nEverything in Bronze\n✓\nFeatured card with logo & description\n✓\nMonthly social media spotlight\n✓\nCo-branded email to student list\n✓\nQuarterly performance report\n✓\nDedicated Arjaa account manager\nGold Most Popular\nStrategic Partner\nFor companies seeking deep market reach\n✓\nEverything in Silver\n✓\nHomepage feature on arjaaom.com\n✓\nWeekly social content collaboration\n✓\nJoint events and webinars\n✓\nPriority student referral pipeline\n✓\nMarket intelligence reports\n✓\nCustom co-branded landing page\nPlatinum\nExclusive Partner\nFor category-exclusive arrangements\n✓\nEverything in Gold\n✓\nCategory exclusivity in your sector\n✓\nFull co-branding across all Arjaa channels\n✓\nBespoke lead generation campaigns\n✓\nSpeaking slot at Arjaa events\n✓\nBoard-level relationship & strategy sessions\n✓\nFirst access to new Arjaa markets\n“\nThe right partnership doesn't just add value it multiplies it. Together we can reach every Omani student who deserves a world-class education, no matter where in the world that takes them.\nArjaa Partnership Vision\nLet's Build Something Together\nReady to Reach Omani Students?\nWhether you offer tutoring, accommodation, finance, language learning, wellbeing or any education-adjacent service, we want to hear from you. Every partnership starts with a conversation.\nSend Us an Email\nWhatsApp Chat\ninfo@arjaaom.com\n+968 72665405\n+44 7879 050672\nArjaa © 2025\n•\narjaaom.com\n•\nOman’s Premier Study Abroad Consultancy",
+  "sourcePages": [
+    {
+      "path": "/",
+      "url": "https://www.arjaaom.com/",
+      "file": "home.html",
+      "text": "Arjaa\nEN\nعربي\nOman's Premier Study Abroad Consultancy\nUnlock Your Global Future\nExpert, deeply personalised guidance for Omani students pursuing the world's finest universities — from first thought to first day on campus.\nBegin Your Journey\nExplore Programmes\nScroll\n1.5m+\nViews\n70+\nScholars\n4K+\nStudents\n10+\nCountries\nArjaa — Content\nWhat We Offer\nTailored support\nat every step\nA comprehensive range of services built specifically for Omani students — student-centred, practical, and designed to guide you through every stage of your international education journey.\n01\nUniversity & Country Guidance\nNavigate the complexities of choosing the right university and country. Deep insights into academic programmes, cultural fit, career prospects, and scholarship compatibility — from people who've done it themselves.\nDiscover options →\n02\nMentoring & Application Support\nPersonalised mentoring from first draft to final submission — compelling personal statements, interview preparation, deadline management, and everything needed to secure your place.\nLearn more →\n03\nScholar Insights & Community\nConnect directly with current Omani students at your target universities. Real first-hand insights into campus life, city living, and what to genuinely expect — before you ever arrive.\nMeet scholars →\n04\nBecome an Ambassador\nAlready studying abroad? Join our elite network. Share your experience, mentor the next generation of Omani students, and represent Arjaa at your university.\nApply here →\nWhy Choose Arjaa\nWe know what\nOmani students need\nArjaa was built by Omanis who have lived the experience. We understand the unique challenges — scholarship systems, cultural adjustment, family expectations — that generic consultancies simply don't have context for.\nDeep regional expertise\n— we know which universities consistently work best for Omani students and exactly why.\nEnd-to-end presence\n— we stay with you from first conversation through to your first week on campus and beyond.\nScholarship specialists\n— expert navigation for Takatuf, government-sponsored, and self-funded students alike.\nReal ambassador network\n— speak with Omani students already at your target university before you even apply.\n0\nViews\n0\nScholars\n0\nStudents\n0\nCountries\nStudent Voices\nHeard from those\nwho've been there\n\"\nArjaa transformed my dream of studying abroad into reality. Their expert guidance and completely personalised approach made the entire process feel achievable from day one.\nSalim Al Harmali\nArjaa Student · University of Liverpool\n\"\nHaving someone who truly understood the Omani scholarship system made everything less overwhelming. I couldn't have navigated Takatuf without the Arjaa team beside me.\nRawan Al Balushi\nTakatuf Scholar · University of Edinburgh\n\"\nSpeaking to an Arjaa ambassador already at Ohio State gave me the confidence to commit. They think of everything — including the things you didn't know to ask about.\nKhalid Al Siyabi\nArjaa Student · Ohio State University\nReady to Begin?\nYour journey starts here\nTell us where you want to go and what you want to study. We'll handle everything else — with care, expertise, and complete commitment to your success.\nEnquire Now\nExplore Destinations\nGet In Touch\nLet's talk\nabout your future\nWhether you have a question, want to explore options, or are ready to begin our team is here for you every step of the way.\nPhone\n+44 7879 050672\n+968 72665405\nEmail\ninfo@arjaaom.com\narjaaom@gmail.com\nFollow Us\nMuscat, Oman\n200+\nStudents Placed\nArjaa\n©\n2025\n·\narjaaom.com\n·\nOman's Premier Study Abroad Consultancy\nStart Your Journey",
+      "images": [
+        {
+          "src": "/assets/8ab85be0a319.jpg",
+          "alt": "",
+          "class": [
+            "jw-strip__image"
+          ]
+        },
+        {
+          "src": "/assets/4f7954fe9762.jpg",
+          "alt": "University students",
+          "class": [
+            "ac-photo"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "Begin Your Journey",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "Explore Programmes",
+          "href": "https://www.arjaaom.com/our-courses-mentoring"
+        },
+        {
+          "text": "Discover options →",
+          "href": "https://www.arjaaom.com/study-destinations"
+        },
+        {
+          "text": "Learn more →",
+          "href": "https://www.arjaaom.com/our-courses-mentoring"
+        },
+        {
+          "text": "Meet scholars →",
+          "href": "https://www.arjaaom.com/meet-our-scholars"
+        },
+        {
+          "text": "Apply here →",
+          "href": "#"
+        },
+        {
+          "text": "Enquire Now",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "Explore Destinations",
+          "href": "https://www.arjaaom.com/study-destinations"
+        },
+        {
+          "text": "+44 7879 050672",
+          "href": "tel:+447879050672"
+        },
+        {
+          "text": "+968 72665405",
+          "href": "tel:+96872665405"
+        },
+        {
+          "text": "info@arjaaom.com",
+          "href": "mailto:info@arjaaom.com"
+        },
+        {
+          "text": "arjaaom@gmail.com",
+          "href": "mailto:arjaaom@gmail.com"
+        },
+        {
+          "text": "",
+          "href": "https://www.instagram.com/arjaaom"
+        },
+        {
+          "text": "",
+          "href": "https://www.youtube.com/@arjaa"
+        },
+        {
+          "text": "",
+          "href": "https://www.linkedin.com/company/arjaaom"
+        },
+        {
+          "text": "",
+          "href": "https://wa.me/96872665405"
+        },
+        {
+          "text": "Start Your Journey",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        }
+      ]
+    },
+    {
+      "path": "/our-courses-mentoring",
+      "url": "https://www.arjaaom.com/our-courses-mentoring",
+      "file": "our-courses-mentoring.html",
+      "text": "Arjaa Courses & Mentoring\nProgrammes & Mentoring\nالبرامج والإرشاد الأكاديمي\nYour pathway to\nglobal education\nمسارك نحو\nالتعليم العالمي\nBespoke courses and mentoring programmes designed specifically for Omani students from securing prestigious scholarships to thriving once you arrive.\nبرامج إرشاد ودورات مخصصة للطلاب العُمانيين من الحصول على المنح المرموقة إلى الازدهار عند وصولك.\nBegin Your Journey\nابدأ رحلتك\nMeet Our Scholars\nتعرّف على طلابنا\nScroll\nانتقل\n0+\nScholars Mentored\nطالب مرشد\n0K+\nStudents Reached\nطالب مستفيد\n0+\nCountries\nدولة\n0\nSpecialist Programmes\nبرنامج متخصص\nOur Tailored Programmes\nبرامجنا المخصصة\nThree paths,\none destination\nثلاثة مسارات،\nوجهة واحدة\nEach programme is crafted for where you are in your journey whether you're in school, preparing for Takatuf, or about to start life abroad\n.\nكل برنامج مصمم لمرحلتك سواء كنت في المدرسة أو تستعد لتكاتف أو على وشك\nبدء حياتك في الخارج\n.\n01\nHigh School Students\nطلاب المرحلة الثانوية\nFor High School Students\nلطلاب المرحلة الثانوية\nHigh School Scholarship Mentoring\nإرشاد المنح للمرحلة الثانوية\nExpert advice and strategic guidance for high school students striving to secure prestigious government scholarships. Our mentors have been through the exact same process.\nنصائح متخصصة وتوجيه استراتيجي لطلاب المرحلة الثانوية الساعين للحصول على منح حكومية مرموقة.\nPersonalised scholarship strategy and university selection\nاستراتيجية منح شخصية واختيار الجامعة المناسبة\nPersonal statement and essay coaching from award recipients\nتدريب على كتابة البيانات الشخصية من خريجي المنح\nInterview preparation and confidence building\nالإعداد للمقابلات وبناء الثقة بالنفس\nFull application timeline and deadline management\nإدارة كاملة للجداول الزمنية ومواعيد التقديم\nEnquire about this programme\nاستفسر عن هذا البرنامج\n02\nGrade 11 Takatuf & Scholars Oman\nالصف 11 تكاتف وعلماء عُمان\nGrade 11 Takatuf & Scholars Oman\nالصف 11 تكاتف وعلماء عُمان\nTakatuf Scholars' Programme\nبرنامج تكاتف للعلماء\nA dedicated course for Grade 11 students preparing to become elite candidates for Takatuf Oman or Scholars Oman. We know the selection criteria inside out and build your profile around it.\nدورة متخصصة لطلاب الصف الحادي عشر الساعين لأن يكونوا مرشحين متميزين لتكاتف عُمان أو علماء عُمان.\nDeep dive into Takatuf and Scholars Oman selection criteria\nدراسة معمّقة لمعايير اختيار تكاتف وعلماء عُمان\nAcademic preparation and subject-specific tutoring\nالتحضير الأكاديمي والتدريس المتخصص في المواد\nExtracurricular and leadership profile development\nتطوير الملف القيادي والأنشطة اللاصفية\nMentorship from current Takatuf scholars at top universities\nإرشاد من طلاب تكاتف الحاليين في أفضل الجامعات\nEnquire about this programme\nاستفسر عن هذا البرنامج\n03\nScholarship Recipients\nالمبتعثون\nFor Scholarship Recipients\nللمبتعثين\nLife Abroad Scholarship Guidance\nالتوجيه للحياة والابتعاث في الخارج\nComprehensive guidance for scholarship recipients preparing for life and study abroad. From finding accommodation to managing finances and cultural adjustment we cover everything.\nتوجيه شامل للمبتعثين الذين يستعدون للحياة والدراسة في الخارج.\nPre-arrival city and university orientation\nالتوجيه المسبق للمدينة والجامعة قبل الوصول\nAccommodation search support and rental advice\nدعم البحث عن السكن ونصائح الإيجار\nFinancial planning, budgeting and scholarship management\nالتخطيط المالي وإدارة المنحة والميزانية\nCommunity connection with Arjaa scholars in your city\nالتواصل مع طلاب أرجاء في مدينتك\nEnquire about this programme\nاستفسر عن هذا البرنامج\nWhat Makes Us Different\nما يميّزنا\nMentors who've\nlived it themselves\nمرشدون عاشوا\nالتجربة بأنفسهم\nEvery Arjaa mentor is an accomplished scholarship recipient with first-hand experience of the exact programmes they teach. This isn't generic consultancy it's the real thing.\nكل مرشد في أرجاء هو حامل منحة متميز لديه تجربة مباشرة في البرامج التي يُدرّسها.\nAmbassador-led mentoring\nإرشاد بقيادة السفراء\nyour mentor secured the same scholarship you're applying for.\nمرشدك حصل على نفس المنحة التي تتقدم إليها.\nOmani-specific expertise\nخبرة خاصة بالسياق العُماني\nwe understand the cultural, academic, and financial context.\nنفهم السياق الثقافي والأكاديمي والمالي.\nEnd-to-end commitment\nالتزام شامل\nfirst enquiry through to your first semester on campus.\nمن الاستفسار الأول حتى فصلك الدراسي الأول.\nReal results\nنتائج حقيقية\nstudents consistently report increased clarity, confidence, and success.\nيُفيد طلابنا باستمرار بتحسّن الوضوح والثقة والنجاح.\n\"\nArjaa transformed my dream of studying abroad into reality. Their expert guidance and completely personalised approach made the entire process feel achievable from day one.\nحوّلت أرجاء حلمي بالدراسة في الخارج إلى واقع. جعل توجيههم المتخصص ونهجهم الشخصي الكامل عملية التقديم تبدو ممكنة من اليوم الأول.\nSalim Al Harmali\nArjaa Student University of Liverpool\nطالب أرجاء جامعة ليفربول\nHow It Works\nكيف يعمل\nFrom first contact\nto first day on campus\nمن أول تواصل\nإلى أول يوم في الحرم الجامعي\n01\nFree Consultation\nاستشارة مجانية\nTell us about your goals and which programme interests you. No commitment just an honest conversation.\nأخبرنا عن أهدافك والبرنامج الذي يناسبك. لا التزام مجرد محادثة صادقة.\n02\nTailored Strategy\nاستراتيجية مخصصة\nWe build a personalised roadmap your target universities, scholarship timeline, and mentor match.\nنضع خارطة طريق شخصية جامعاتك المستهدفة والجدول الزمني للمنحة.\n03\nOngoing Mentoring\nإرشاد مستمر\nRegular sessions with your dedicated mentor essays, interviews, deadlines, and everything in between.\nجلسات منتظمة مع مرشدك المخصص المقالات والمقابلات والمواعيد النهائية.\n04\nArrival & Beyond\nالوصول وما بعده\nWe support your transition accommodation, finances, city orientation, and our scholar community.\nندعم انتقالك السكن والمالية والتوجيه في المدينة ومجتمع الطلاب.\nReady to Start?\nهل أنت مستعد؟\nUnlock your global potential\nأطلق إمكاناتك\nالعالمية\nGet a free consultation with the Arjaa team no pressure, no commitment, just expert guidance on what's possible for you.\nاحصل على استشارة مجانية مع فريق أرجاء بلا ضغط ولا التزام.\nGet a Free Consultation\nاحصل على استشارة مجانية\nMeet Our Scholars\nتعرّف على طلابنا",
+      "images": [
+        {
+          "src": "/assets/13b16d85b3e1.jpg",
+          "alt": "High school students",
+          "class": []
+        },
+        {
+          "src": "/assets/723fca7e6cf6.jpg",
+          "alt": "Takatuf scholars",
+          "class": []
+        },
+        {
+          "src": "/assets/753e789cd7e2.jpg",
+          "alt": "Students studying abroad",
+          "class": []
+        }
+      ],
+      "links": [
+        {
+          "text": "Begin Your Journey ابدأ رحلتك",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "Meet Our Scholars تعرّف على طلابنا",
+          "href": "https://www.arjaaom.com/meet-our-scholars"
+        },
+        {
+          "text": "Enquire about this programme استفسر عن هذا البرنامج",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "Enquire about this programme استفسر عن هذا البرنامج",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "Enquire about this programme استفسر عن هذا البرنامج",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "Get a Free Consultation احصل على استشارة مجانية",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "Meet Our Scholars تعرّف على طلابنا",
+          "href": "https://www.arjaaom.com/meet-our-scholars"
+        }
+      ]
+    },
+    {
+      "path": "/frequently-asked-questions",
+      "url": "https://www.arjaaom.com/frequently-asked-questions",
+      "file": "frequently-asked-questions.html",
+      "text": "FAQ | Arjaa\nArjaa · Knowledge Centre\nFrequently Asked Questions\nEverything you need to know about studying abroad with Arjaa answered clearly, honestly, and in full.\nScroll\nAll Questions\nAbout Arjaa\nOur Services\nScholarships\nThe Process\nStudent Life\nCosts and Fees\n01\nAbout Arjaa\nWhat is \"Arjaa\" and who is it for?\nThis company is Oman's premier study abroad consultancy, built specifically for Omani students at every stage. We were founded by Omanis who have lived the international education experience firsthand, and everything we do is tailored to the unique needs, scholarship pathways, and expectations of Omani students.\nWhy is Arjaa different from other consultancies?\nMost consultancies are generic. Arjaa is different: we are Omani, we understand the scholarship systems (Takatuf, government-sponsored, self-funded), family dynamics, cultural expectations, and the specific challenges Omani students face abroad. Our ambassador network is made up of real Omani students at your target universities.\nIs this company located in oman?\n\"Arjaa\" operates across both Oman and the UK, giving us a unique dual presence. You can reach us via WhatsApp, phone\n(+968 72665405 / +44 7879050672)\n, or email at\ninfo@arjaaom.com\n. We work across time zones to ensure Omani families always have someone available.\n02\nOur Services\nWhat services does Arjaa provide?\nWe offer four core services:\nUniversity and Country Guidance\n;\nMentoring and Application Support\nincluding personal statements, interview prep, deadline management;\nScholar Insights and Community\n; and the\nAmbassador Programme\nfor students already abroad who want to give back.\nCan Arjaa help me with my personal statement?\nYes this is one of our most valued services. Our mentors work with you one-on-one through every draft, helping you find your authentic voice, structure your story compellingly, and ensure the final document genuinely reflects your potential.\nDo you help with interview preparation?\nAbsolutely. We run mock interviews tailored to your target universities and programmes, coaching you on how to present your motivations, handle challenging questions, and carry yourself with confidence. Our mentors have direct experience with Oxbridge, Russell Group, and US university admissions processes.\nHow does the Arjaa Ambassador Network work?\nOur ambassador network consists of verified Omani students currently studying at universities around the world. When you are seriously considering a particular university, we connect you directly with an Omani student already there giving you honest, unfiltered insights into academic life, social experience, city costs, and cultural adjustment.\n03\nScholarships\nCan Arjaa help me with the Takatuf scholarship?\nYes. The Takatuf Oman scholarship programme has specific requirements and a competitive process that generic consultancies often misunderstand. We have in-depth expertise navigating Takatuf from identifying eligible universities and programmes to preparing the documentation, personal statements, and interview responses the programme demands.\nDo you work with self-funded students too?\nArjaa works with all Omani students regardless of funding pathway Takatuf, government-sponsored, or self-funded. For self-funded students, we provide additional support around identifying affordable quality programmes, financial planning, and maximising merit-based scholarships available at universities.\nWhich countries and universities do you specialise in?\nWe have deep expertise in the\nUK\n(including Oxbridge, Russell Group, and specialist institutions), the\nUSA\n, and a growing network across Europe, Australia, and Canada. We focus on destinations that have proven most compatible with Omani students' academic goals and cultural comfort.\n04\nThe Process\nHow do I get started with Arjaa?\nSimply reach out to us via WhatsApp, our contact form, Instagram DM, or email. We will schedule an initial consultation to understand your academic background, goals, and timeline. From there, we build a personalised plan together. There is no obligation and no pressure.\nWhen should I start working with Arjaa?\nThe earlier the better but it is never too late. Ideally, students begin working with us\n12 to 18 months\nbefore their intended start date. This allows ample time to research programmes, prepare compelling applications, and navigate scholarship processes without rushing.\nWill Arjaa stay with me after I receive my offer?\nYes. Our commitment does not end when you receive an offer. We support you through the pre-departure process including accommodation, visa, packing, and cultural expectations and through your first weeks on campus. Many of our students stay connected as community members long after they have settled in.\n05\nStudent Life\nHow do Omani students typically find life abroad?\nMost Omani students find the transition deeply rewarding academically, personally, and culturally. There is an adjustment period, but with the right preparation and community around you, it becomes one of the most formative experiences of your life. Our ambassador network ensures you do not face that adjustment alone.\nIs it difficult to find halal food and practise Islam abroad?\nIn most of our recommended destinations particularly UK cities like London, Manchester, Edinburgh, and Birmingham halal food is widely available and Muslim communities are well-established. Prayer rooms and Muslim societies exist at virtually every major university. We factor religious and cultural comfort into all our recommendations.\nCan my family be involved in the process?\nAbsolutely and we actively encourage it. We understand that in Omani families, this is a collective decision. We hold family consultations, answer parents' concerns directly, and make sure everyone feels informed and comfortable before and after the student departs.\n06\nCosts and Fees\nHow much does Arjaa's service cost?\nOur fees are transparent and structured around the level of support you need. We offer flexible packages from initial consultation through to full end-to-end application management. Contact us directly at\ninfo@arjaaom.com\nor via WhatsApp for a clear breakdown no hidden fees, no surprises.\nWhat are the typical costs of studying abroad?\nCosts vary significantly by country and lifestyle. In the UK, international tuition typically ranges from\n£15,000 to £30,000 per year\n, with living costs adding\n£12,000 to £18,000 annually\n. We walk every student through realistic cost projections for their specific shortlist and identify all scholarship and bursary opportunities that could offset these costs.\nIs the initial consultation free?\nYes. Your first conversation with Arjaa is always complimentary. We want to understand your situation, answer your initial questions, and make sure we are a good fit for each other before any commitment is made on either side.\nStill have\nquestions?\nOur team is always ready to help reach out directly and we will give you a clear, honest answer.\nWhatsApp Us\nSend an Email",
+      "images": [],
+      "links": [
+        {
+          "text": "info@arjaaom.com",
+          "href": "mailto:info@arjaaom.com"
+        },
+        {
+          "text": "info@arjaaom.com",
+          "href": "mailto:info@arjaaom.com"
+        },
+        {
+          "text": "WhatsApp Us",
+          "href": "https://wa.me/96872665405"
+        },
+        {
+          "text": "Send an Email",
+          "href": "mailto:info@arjaaom.com"
+        }
+      ]
+    },
+    {
+      "path": "/student-success-stories",
+      "url": "https://www.arjaaom.com/student-success-stories",
+      "file": "student-success-stories.html",
+      "text": "Student Success Stories - Arjaa\nStudent Success Stories\nYour success story starts here\nReal Omani students. Real results. Every journey begins with a single conversation and ends with a place at one of the world's finest universities.\nFeatured Story\nA story that speaks for itself\nArjaa Scholar\nOmar Al Kharusi\nArjaa Student · Scholar\n\"\nThe connection I made with Arjaa have been truly meaningful. The other scholars and ambassadors at Arjaa provide amazing insight about life abroad.\nOmar's journey is proof of what personalised guidance achieves. Through Arjaa's mentoring programme he connected with scholars who had already walked the path giving him the clarity, confidence, and direction to turn his ambitions into reality.\nArjaa Scholar\nStudy Abroad\nCommunity\nMentored\nWhat Students Say\nHeard from those\nwho have been there\n★\n★\n★\n★\n★\n\"\nThe connection I made with Arjaa have been truly meaningful. The other scholars and ambassadors at Arjaa provide amazing insight about life abroad.\nOmar Al Kharusi\nArjaa Student\n★\n★\n★\n★\n★\n\"\nArjaa transformed my dream of studying abroad into reality. Their expert guidance and completely personalised approach made the entire process feel achievable from day one.\nSalim Al Harmali\nArjaa Student · University of Liverpool\n★\n★\n★\n★\n★\n\"\nSpeaking to an Arjaa ambassador already at Ohio State gave me the confidence to commit. They think of everything including the things you didn't know to ask about.\nKhalid Al Siyabi\nArjaa Student · Ohio State University\nReady to Begin?\nWrite your own\nsuccess story\nJoin thousands of Omani students who have taken the first step. Tell us your goals and we will show you what is possible.\nStart Your Journey\nMeet Our Scholars",
+      "images": [
+        {
+          "src": "/assets/bd25fc1ac600.jpg",
+          "alt": "Arjaa Scholar",
+          "class": []
+        }
+      ],
+      "links": [
+        {
+          "text": "Start Your Journey",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "Meet Our Scholars",
+          "href": "https://www.arjaaom.com/meet-our-scholars"
+        }
+      ]
+    },
+    {
+      "path": "/meet-our-ambassadors",
+      "url": "https://www.arjaaom.com/meet-our-ambassadors",
+      "file": "meet-our-ambassadors.html",
+      "text": "Meet Our Scholars - Arjaa\nMeet Our Scholars\nتعرف على طلابنا\nYour mentors for\nstudying abroad\nمرشدوك في\nالدراسة في الخارج\nReal Omani students who have earned scholarships to the world's finest universities. They have walked the path and now they guide yours.\nطلاب عمانيون حقيقيون حصلوا على منح دراسية في أرقى جامعات العالم. لقد سلكوا هذا الطريق والآن يرشدونك في مسيرتك.\nOur Ambassadors\nسفراؤنا\nAmbassadors around the world\nطلاب حول\nالعالم\nUSA\nالولايات المتحدة\n01\nShihab Al Kindi\nشهاب الكندي\nScholar United States\nمبتعث الولايات المتحدة\nUWC-USA · Aspiring Hydrogen Engineer · UK-bound\nUWC-USA · مهندس هيدروجين طموح\nShihab is an Omani scholar studying at UWC-USA in Grade 11, aspiring to pursue Hydrogen Engineering in the UK. One of Arjaa's most distinguished ambassadors, he represents the organisation through impactful leadership and a strong social media presence.\nشهاب طالب عماني مبتعث يدرس في UWC-USA في الصف الحادي عشر، يطمح إلى متابعة هندسة الهيدروجين في المملكة المتحدة.\n\"The best investment you can make is in yourself and studying abroad is the biggest step you can take.\"\n\"أفضل استثمار يمكنك القيام به هو في نفسك والدراسة في الخارج هي أكبر خطوة يمكنك اتخاذها.\"\nUSA\nUWC\nEngineering\nهندسة\nAmbassador\nسفير\nNew Zealand\nنيوزيلندا\n02\nRawan Al Sidairi\nروان السيدري\nScholar New Zealand\nمبتعثة نيوزيلندا\nPractical Guidance · Admissions Specialist\nتوجيه عملي · متخصصة في القبول الجامعي\nRawan is an Omani student majoring in Mathematics Education at the University of Auckland. As an ambassador for arjaa, she shares her personal scholarship journey from the other side of the world through social media, aiming to inspire students who aspire to study abroad, and she is dedicated to representing Omani students with excellence while encouraging others to confidently pursue their academic goals.\nتقدم روان نصائح عملية قابلة للتطبيق في كل مرحلة من مراحل رحلة الدراسة في الخارج.\n\"Don't wait until you feel ready the preparation is the process.\"\n\"لا تنتظر حتى تشعر أنك مستعد فالتحضير هو الطريق نفسه.\"\nNew Zealand\nAdmissions\nقبول جامعي\nMentor\nمرشدة\nScotland\nاسكتلندا\n03\nTariq Al Quri\nطارق القري\nScholar Scotland, UK\nمبتعث اسكتلندا\nGlasgow University · 2nd Year Medicine\nجامعة غلاسكو · السنة الثانية طب\nTariq is one of Arjaa's most prominent ambassadors, currently in his second year of Medicine at Glasgow University. Through his social media platforms he has educated thousands of Omani students about life abroad.\nطارق أحد أبرز سفراء أرجاء، يدرس حاليا في السنة الثانية طب في جامعة غلاسكو.\n\"Life abroad teaches you things no classroom can and I am here to make sure you are ready for every part of it.\"\n\"الحياة في الخارج تعلمك أشياء لا يمكن لأي فصل دراسي أن يعلمها.\"\nScotland\nGlasgow University\nMedicine\nطب\nAmbassador\nسفير\nJoin the Network\nانضم إلى الشبكة\nBecome an Ambassador\nكن\nسفيرا لأرجاء\nAlready studying abroad on a scholarship? You have something invaluable real experience that can change the trajectory of the next generation of Omani students.\nهل تدرس بالفعل في الخارج بمنحة دراسية؟ لديك شيء لا يقدر بثمن تجربة حقيقية يمكنها تغيير مسار الجيل القادم من الطلاب العمانيين.\n01\nAnswer Questions\nأجب على الأسئلة\nRespond to enquiries from students at your university\nأجب على استفسارات الطلاب في جامعتك\n02\nReview Applications\nراجع الطلبات\nGive honest feedback on personal statements\nقدم ملاحظات صادقة على رسائل الدوافع\n03\nRepresent Arjaa\nمثل أرجاء\nAttend events and share your story\nاحضر الفعاليات وشارك قصتك\n04\nSet Your Pace\nحدد وتيرتك\nFlexible commitment contribute as your studies allow\nالتزام مرن ساهم بقدر ما تسمح به دراستك\nApply to Join\nتقدم للانضمام\nConnect With Us\nتواصل معنا\nTalk to a mentor\nbefore you decide\nتحدث مع طالب\nقبل أن تقرر\nHave a question about a specific university, city, or scholarship? We will connect you with an ambassador who has been there.\nهل لديك سؤال عن جامعة أو مدينة أو منحة دراسية معينة؟ سنوصلك بسفير عاش التجربة بنفسه.\nGet Connected\nتواصل الآن\nOur Programmes\nبرامجنا",
+      "images": [
+        {
+          "src": "/assets/8497cdfdeb42.jpg",
+          "alt": "Shihab Al Kindi",
+          "class": []
+        },
+        {
+          "src": "/assets/815b1cbcc9ae.jpg",
+          "alt": "Rawan Al Sideri",
+          "class": []
+        },
+        {
+          "src": "/assets/ef30a197b69f.jpg",
+          "alt": "Tariq Al Quri",
+          "class": []
+        }
+      ],
+      "links": [
+        {
+          "text": "Apply to Join تقدم للانضمام",
+          "href": "https://forms.gle/2qiQtn7koJQ4ou7M6"
+        },
+        {
+          "text": "Get Connected تواصل الآن",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "Our Programmes برامجنا",
+          "href": "https://www.arjaaom.com/our-courses-mentoring"
+        }
+      ]
+    },
+    {
+      "path": "/study-destinations/uk",
+      "url": "https://www.arjaaom.com/study-destinations/uk",
+      "file": "study-destinations__uk.html",
+      "text": "UK\nUnited Kingdom\nUniversities\nThe United Kingdom is home to some of the world's most prestigious universities, offering Omani students an unparalleled academic experience rooted in centuries of scholarly tradition. From the research-intensive Russell Group to specialist institutions, a UK degree opens doors globally, and Arjaa is here to guide every step of the journey.\n10\nPartner Universities\n~1,800\nOmani Students\n#2\nGlobal Destination\nExplore our partner universities below\nSort\nRank\nOldest\nNewest\nA – Z\nUniversity College London\nLondon · Est. 1826\nLondon, United Kingdom\nUniversity College London\nFounded in 1826 — the first in England to admit students regardless of race, class, or religion.\nFounded\n1826\nQS 2026\n#9\nGroup\nRussell\nCity\nLondon\nucl.ac.uk ↗\ntap to flip\nUniversity of Edinburgh\nEdinburgh · Est. 1583\nEdinburgh, United Kingdom\nUniversity of Edinburgh\nOne of Scotland's ancient universities, founded in 1583. Renowned for world-class research, innovation, and its vibrant historic city campus.\nFounded\n1583\nQS 2026\n#34\nGroup\nRussell\nCity\nEdinburgh\ned.ac.uk ↗\ntap to flip\nUniversity of Sheffield\nSheffield · Est. 1905\nSheffield, United Kingdom\nUniversity of Sheffield\nA Russell Group university renowned for research excellence and ranked the #1 student experience university in the UK.\nFounded\n1905\nQS 2026\n#92\nGroup\nRussell\nCity\nSheffield\nsheffield.ac.uk ↗\ntap to flip\nUniversity of Liverpool\nLiverpool · Est. 1881\nLiverpool, United Kingdom\nUniversity of Liverpool\nOne of the original six red brick universities, founded in 1881 and a proud Russell Group member.\nFounded\n1881\nType\nRed Brick\nGroup\nRussell\nCity\nLiverpool\nliverpool.ac.uk ↗\ntap to flip\nUniversity of Manchester\nManchester · Est. 1824\nManchester, United Kingdom\nUniversity of Manchester\nFounded in 1824 with 25 Nobel Prize winners — a founding member of the Russell Group.\nFounded\n1824\nQS 2026\n#35\nGroup\nRussell\nCity\nManchester\nmanchester.ac.uk ↗\ntap to flip\nUniversity of Glasgow\nGlasgow · Est. 1451\nGlasgow, United Kingdom\nUniversity of Glasgow\nOne of the oldest in the English-speaking world, founded in 1451. A Russell Group member renowned for research excellence.\nFounded\n1451\nType\nAncient\nGroup\nRussell\nCity\nGlasgow\ngla.ac.uk ↗\ntap to flip\nUniversity of Strathclyde\nGlasgow · Est. 1796\nGlasgow, United Kingdom\nUniversity of Strathclyde\nFounded in 1796, the UK's first technological university. Rose 30 places in QS 2026 — the biggest jump of any UK university in the top 300.\nFounded\n1796\nQS 2026\n#251\nType\nTech Uni\nCity\nGlasgow\nstrath.ac.uk ↗\ntap to flip\nNottingham Trent University\nNottingham · Est. 1843\nNottingham, United Kingdom\nNottingham Trent University\nFounded in 1843, NTU is acclaimed for teaching excellence, graduate employability and was named UK University of the Year multiple times.\nFounded\n1843\nQS 2026\n#609\nTEF\nGold\nCity\nNottingham\nntu.ac.uk ↗\ntap to flip\nUniversity of Portsmouth\nPortsmouth · Est. 1992\nPortsmouth, United Kingdom\nUniversity of Portsmouth\nGold-rated for teaching excellence, ranked #1 in the UK for boosting graduate salaries, and third of all modern universities for research power.\nFounded\n1992\nQS 2026\n#635\nTEF\nGold\nCity\nPortsmouth\nport.ac.uk ↗\ntap to flip\nUniversity of Gloucestershire\nCheltenham · Est. 1847\nCheltenham, United Kingdom\nUniversity of Gloucestershire\nFounded in 1847, based across beautiful campuses in Cheltenham and Gloucester.\nFounded\n1847\nQS 2026\nUnranked\nTEF\nSilver\nCity\nCheltenham\nglos.ac.uk ↗\ntap to flip",
+      "images": [
+        {
+          "src": "/assets/7cbfb0de5516.png",
+          "alt": "UCL",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/b30554691a7b.png",
+          "alt": "University of Edinburgh",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/19a4152984cd.png",
+          "alt": "University of Sheffield",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/51c09660e9fc.png",
+          "alt": "University of Liverpool",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/08550cf7c958.png",
+          "alt": "University of Manchester",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/9d76a1666205.png",
+          "alt": "University of Glasgow",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/d35490dfb107.png",
+          "alt": "University of Strathclyde",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/3deab5c725b6.png",
+          "alt": "Nottingham Trent University",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/0900868f8a09.png",
+          "alt": "University of Portsmouth",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/87cf59f60129.png",
+          "alt": "University of Gloucestershire",
+          "class": [
+            "uni-front-logo"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "ucl.ac.uk ↗",
+          "href": "https://www.ucl.ac.uk"
+        },
+        {
+          "text": "ed.ac.uk ↗",
+          "href": "https://www.ed.ac.uk"
+        },
+        {
+          "text": "sheffield.ac.uk ↗",
+          "href": "https://www.sheffield.ac.uk"
+        },
+        {
+          "text": "liverpool.ac.uk ↗",
+          "href": "https://www.liverpool.ac.uk"
+        },
+        {
+          "text": "manchester.ac.uk ↗",
+          "href": "https://www.manchester.ac.uk"
+        },
+        {
+          "text": "gla.ac.uk ↗",
+          "href": "https://www.gla.ac.uk"
+        },
+        {
+          "text": "strath.ac.uk ↗",
+          "href": "https://www.strath.ac.uk"
+        },
+        {
+          "text": "ntu.ac.uk ↗",
+          "href": "https://www.ntu.ac.uk"
+        },
+        {
+          "text": "port.ac.uk ↗",
+          "href": "https://www.port.ac.uk"
+        },
+        {
+          "text": "glos.ac.uk ↗",
+          "href": "https://www.glos.ac.uk"
+        }
+      ]
+    },
+    {
+      "path": "/study-destinations",
+      "url": "https://www.arjaaom.com/study-destinations",
+      "file": "study-destinations.html",
+      "text": "EN\nعربي\nArjaa · Global Destinations\nأرجاء · وجهات عالمية\nStudy\nDestinations\nوجهات\nالدراسة\nOman's brightest minds deserve a world-class stage. Our nine partner destinations are each selected for academic excellence, student quality of life, and strong outcomes for Omani graduates.\nعقول عُمان المضيئة تستحق مسرحاً عالمياً. وجهاتنا التسع مختارة للتميز الأكاديمي وجودة الحياة ونتائج قوية للطلاب العُمانيين.\nStudy Destinations\n09 Countries\n01\nUnited States\n~1,200 Omani students\n02\nUnited Kingdom\n~1,800 Omani students\n03\nCanada\n~500 Omani students\n04\nIreland\n~200 Omani students\n05\nGermany\n~350 Omani students\n06\nNetherlands\n~150 Omani students\n07\nAustralia\n~650 Omani students\n08\nFrance\n~150 Omani students\n09\nNew Zealand\n~150 Omani students\nReady to choose\nyour destination?\nجاهز لاختيار\nوجهتك؟\nWe help you find the right country, the right university, and the right path — entirely personalised for you.\nنساعدك في إيجاد البلد والجامعة والمسار — مخصص لك تماماً.\nTalk to an Advisor\nتحدث مع مستشار\nWhatsApp Us\nراسلنا عبر واتساب",
+      "images": [
+        {
+          "src": "/assets/c165ef2d91ee.png",
+          "alt": "USA",
+          "class": []
+        },
+        {
+          "src": "/assets/df91248ec80d.png",
+          "alt": "UK",
+          "class": []
+        },
+        {
+          "src": "/assets/5f5309293fc5.png",
+          "alt": "Canada",
+          "class": []
+        },
+        {
+          "src": "/assets/dc5e2b746477.png",
+          "alt": "Ireland",
+          "class": []
+        },
+        {
+          "src": "/assets/b145db6bde58.png",
+          "alt": "Germany",
+          "class": []
+        },
+        {
+          "src": "/assets/0c83fae6a7c7.png",
+          "alt": "Netherlands",
+          "class": []
+        },
+        {
+          "src": "/assets/c588d0d742de.png",
+          "alt": "Australia",
+          "class": []
+        },
+        {
+          "src": "/assets/cc2a20c15a84.png",
+          "alt": "France",
+          "class": []
+        },
+        {
+          "src": "/assets/bb8a27a49069.png",
+          "alt": "New Zealand",
+          "class": []
+        }
+      ],
+      "links": [
+        {
+          "text": "01 United States ~1,200 Omani students",
+          "href": "https://www.arjaaom.com/study-destinations/usa"
+        },
+        {
+          "text": "02 United Kingdom ~1,800 Omani students",
+          "href": "https://www.arjaaom.com/study-destinations/uk"
+        },
+        {
+          "text": "03 Canada ~500 Omani students",
+          "href": "https://www.arjaaom.com/study-destinations/canada"
+        },
+        {
+          "text": "04 Ireland ~200 Omani students",
+          "href": "https://www.arjaaom.com/study-destinations/ireland"
+        },
+        {
+          "text": "05 Germany ~350 Omani students",
+          "href": "https://www.arjaaom.com/study-destinations/germany"
+        },
+        {
+          "text": "06 Netherlands ~150 Omani students",
+          "href": "https://www.arjaaom.com/study-destinations/netherlands"
+        },
+        {
+          "text": "07 Australia ~650 Omani students",
+          "href": "https://www.arjaaom.com/study-destinations/australia"
+        },
+        {
+          "text": "08 France ~150 Omani students",
+          "href": "https://www.arjaaom.com/study-destinations/france"
+        },
+        {
+          "text": "09 New Zealand ~150 Omani students",
+          "href": "https://www.arjaaom.com/study-destinations/new-zealand"
+        },
+        {
+          "text": "Talk to an Advisor تحدث مع مستشار",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "WhatsApp Us راسلنا عبر واتساب",
+          "href": "https://wa.me/96872665405"
+        }
+      ]
+    },
+    {
+      "path": "/study-destinations/canada",
+      "url": "https://www.arjaaom.com/study-destinations/canada",
+      "file": "study-destinations__canada.html",
+      "text": "Universities\nBoarding Schools\nSort\nRank\nPopular Among Omanis\nOldest\nNewest\nA – Z\nUniversity of Toronto\nToronto · Est. 1827\nToronto, Canada\nUniversity of Toronto\nCanada's top university and one of the world's finest, ranked #29 globally by QS. With over 97,000 students across three campuses, U of T offers world-class programmes in Medicine, Engineering, Law, and Computer Science. A thriving Muslim Student Association and abundant halal dining make it welcoming for Omani students — and Toronto's multicultural energy is second to none.\nQS Rank\n#29\nStudents\n97,000+\nutoronto.ca ↗\nTap to flip\nUniversity of British Columbia\nVancouver · Est. 1908\nVancouver, Canada\nUniv. of British Columbia\nSet between the Pacific Ocean and the Coastal Mountains, UBC is one of the world's most breathtaking campuses and most prestigious universities, ranked #40 globally by QS. With 72,000+ students from 155 countries, it excels in Engineering, Science, Business, and Medicine. Vancouver's large Arab community and mild climate make it especially comfortable for Omani students transitioning to life abroad.\nQS Rank\n#40\nStudents\n72,000+\nubc.ca ↗\nTap to flip\nSt. Michaels University School\nVictoria, BC · Est. 1906\nVictoria, British Columbia\nSt. Michaels University School\nOne of Canada's most prestigious boarding schools, set on the beautiful Pacific coast of Victoria, BC. SMUS offers the IB Diploma and a rich college-preparatory curriculum, with a strong track record of placements at top Canadian, American, and British universities. Its small class sizes, outstanding pastoral care, and welcoming international community make it an ideal stepping stone for ambitious Omani students.\nProgramme\nIB Diploma\nStudents\n~1,000\nsmus.ca ↗\nTap to flip\nAppleby College\nOakville, ON · Est. 1911\nOakville, Ontario\nAppleby College\nA leading Canadian boarding school located in Oakville, just 30 minutes from Toronto. Appleby offers an outstanding college-preparatory programme with a consistent record of Ivy League and Russell Group placements. Its world-class facilities, dedicated university counselling, and diverse international student body — including a growing number of Gulf students — make it one of the top choices for Omani families seeking elite Canadian boarding education.\nProgramme\nAP + Honors\nStudents\n~780\napplebycollege.ca ↗\nTap to flip",
+      "images": [
+        {
+          "src": "/assets/be2e3e9c6dd9.png",
+          "alt": "University of Toronto",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/09705017c053.png",
+          "alt": "University of British Columbia",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/8e0640c5bcf1.png",
+          "alt": "St. Michaels University School",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/0c6316580e03.png",
+          "alt": "Appleby College",
+          "class": [
+            "uni-front-logo"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "utoronto.ca ↗",
+          "href": "https://www.utoronto.ca"
+        },
+        {
+          "text": "ubc.ca ↗",
+          "href": "https://www.ubc.ca"
+        },
+        {
+          "text": "smus.ca ↗",
+          "href": "https://www.smus.ca"
+        },
+        {
+          "text": "applebycollege.ca ↗",
+          "href": "https://www.applebycollege.ca"
+        }
+      ]
+    },
+    {
+      "path": "/study-destinations/usa",
+      "url": "https://www.arjaaom.com/study-destinations/usa",
+      "file": "study-destinations__usa.html",
+      "text": "United States Universities:\nUniversities\nBoarding Schools\nSort\nRank\nPopular Among Omanis\nOldest\nNewest\nA – Z\nUniversity of Pennsylvania\nPhiladelphia · Est. 1740\nPhiladelphia, USA\nUniversity of Pennsylvania\nAn Ivy League institution with world-renowned programmes in business, medicine, and law. Wharton School is a top draw for government-sponsored Omani scholars, with strong international student support on campus.\nQS Rank\n#15\nStudents\n28,000+\nupenn.edu ↗\nTap to flip\nUniversity of Toledo\nToledo · Est. 1872\nToledo, USA\nUniversity of Toledo\nA great-value choice for Omani students in engineering, pharmacy, or business. Popular with Gulf students for its affordable tuition, welcoming international community, and Halal dining options on campus.\nEst.\n1872\nStudents\n14,000+\nutoledo.edu ↗\nTap to flip\nTemple University\nPhiladelphia · Est. 1884\nPhiladelphia, USA\nTemple University\nHighly regarded for law, business, and medicine — fields popular with Omani scholarship holders. Philadelphia's proximity to major hospitals and firms offers outstanding internship opportunities, with strong international student support on campus.\nQS Rank\n#721\nStudents\n40,000+\ntemple.edu ↗\nTap to flip\nUniv. of Wisconsin-Madison\nMadison · Est. 1848\nMadison, USA\nUniv. of Wisconsin-Madison\nA world-class public research university ideal for Omani students in STEM, business, or public policy. Home to a thriving Muslim Students Association and strong post-graduation employment outcomes — a top choice for government-sponsored scholars.\nQS Rank\n#110\nStudents\n48,000+\nwisc.edu ↗\nTap to flip\nNC State University\nRaleigh · Est. 1887\nRaleigh, USA\nNC State University\nSituated in Raleigh's Research Triangle, NC State excels in engineering, computer science, and agriculture. Strong industry connections and a lower cost of living make it a smart, career-focused choice for Omani students.\nQS Rank\n#272\nStudents\n36,000+\nncsu.edu ↗\nTap to flip\nOhio State University\nColumbus · Est. 1870\nColumbus, USA\nOhio State University\nThe most popular US destination among Omani students, with one of the largest Muslim student communities in America. An outstanding breadth of programmes, affordable city life, and a proven track record with Omani government scholars.\nQS Rank\n#190\nStudents\n61,000+\nosu.edu ↗\nTap to flip\nUniversity of Delaware\nNewark · Est. 1743\nNewark, USA\nUniversity of Delaware\nA hidden gem between Philadelphia and Washington D.C., ideal for Omani students in chemical engineering, marine science, and international business. The university's English Language Institute offers vital pre-sessional support for Arabic-medium school leavers.\nQS Rank\n#553\nStudents\n23,000+\nudel.edu ↗\nTap to flip\nIowa State University\nAmes · Est. 1858\nAmes, USA\nIowa State University\nPerfectly aligned with Oman Vision 2040, Iowa State excels in engineering, architecture, and agricultural technology. One of the most affordable major US universities — ideal for self-funded Omani students or those on partial scholarships.\nQS Rank\n#449\nStudents\n30,000+\niastate.edu ↗\nTap to flip\nDrexel University\nPhiladelphia · Est. 1891\nPhiladelphia, USA\nDrexel University\nDrexel's co-op programme gives students up to 18 months of paid work experience before graduation — a major edge for Omani students building international careers. Strong in engineering, business, and health sciences, with Halal food widely available across Philadelphia.\nQS Rank\n#711\nStudents\n24,000+\ndrexel.edu ↗\nTap to flip\nUWC USA\nNew Mexico · Est. 1982\nMontezuma, New Mexico\nUWC USA\nPart of the global United World Colleges network, UWC USA offers the IB Diploma to students from 150+ countries. An outstanding choice for Omani students seeking a truly international pre-university experience with generous need-based scholarships available.\nProgramme\nIB Diploma\nStudents\n200+\nuwc-usa.org ↗\nTap to flip\nFrederick Gunn School\nConnecticut · Est. 1845\nWashington, Connecticut\nFrederick Gunn School\nOne of America's oldest boarding schools, founded in 1845. Frederick Gunn offers a rigorous college-preparatory curriculum in a close-knit community setting — ideal for Omani students preparing for top US and UK universities, with a strong track record of Ivy League placements.\nProgramme\nAP + Honors\nStudents\n~320\nfrederickgunn.org ↗\nTap to flip\nTabor Academy\nMassachusetts · Est. 1876\nMarion, Massachusetts\nTabor Academy\nA prestigious New England boarding school founded in 1876, set on the shores of Sippican Harbour. Tabor offers an exceptional college-preparatory programme with strong STEM, sailing, and arts traditions. Its diverse international community and dedicated university counselling make it a strong fit for Omani families seeking top US university placement.\nProgramme\nHonors + AT\nStudents\n~500\ntaboracademy.org ↗\nTap to flip",
+      "images": [
+        {
+          "src": "/assets/795e679214d1.png",
+          "alt": "University of Pennsylvania",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/eb6daa23f1c9.png",
+          "alt": "University of Toledo",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/be2a29e0b214.png",
+          "alt": "Temple University",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/bf3dd97fd071.png",
+          "alt": "University of Wisconsin-Madison",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/401aaea15869.png",
+          "alt": "NC State University",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/24e2b64248af.png",
+          "alt": "Ohio State University",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/b9a4c0c8302e.png",
+          "alt": "University of Delaware",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/24e2b64248af.png",
+          "alt": "Iowa State University",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/f37e242fc75b.png",
+          "alt": "Drexel University",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/a47275e83791.png",
+          "alt": "UWC USA",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/accd15d5ea78.png",
+          "alt": "Frederick Gunn School",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/3232e19d60b6.png",
+          "alt": "Tabor Academy",
+          "class": [
+            "uni-front-logo"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "upenn.edu ↗",
+          "href": "https://www.upenn.edu"
+        },
+        {
+          "text": "utoledo.edu ↗",
+          "href": "https://www.utoledo.edu"
+        },
+        {
+          "text": "temple.edu ↗",
+          "href": "https://www.temple.edu"
+        },
+        {
+          "text": "wisc.edu ↗",
+          "href": "https://www.wisc.edu"
+        },
+        {
+          "text": "ncsu.edu ↗",
+          "href": "https://www.ncsu.edu"
+        },
+        {
+          "text": "osu.edu ↗",
+          "href": "https://www.osu.edu"
+        },
+        {
+          "text": "udel.edu ↗",
+          "href": "https://www.udel.edu"
+        },
+        {
+          "text": "iastate.edu ↗",
+          "href": "https://www.iastate.edu"
+        },
+        {
+          "text": "drexel.edu ↗",
+          "href": "https://www.drexel.edu"
+        },
+        {
+          "text": "uwc-usa.org ↗",
+          "href": "https://www.uwc-usa.org"
+        },
+        {
+          "text": "frederickgunn.org ↗",
+          "href": "https://www.frederickgunn.org"
+        },
+        {
+          "text": "taboracademy.org ↗",
+          "href": "https://www.taboracademy.org"
+        }
+      ]
+    },
+    {
+      "path": "/study-destinations/australia",
+      "url": "https://www.arjaaom.com/study-destinations/australia",
+      "file": "study-destinations__australia.html",
+      "text": "Universities\nBoarding Schools\nSort\nRank\nPopular Among Omanis\nOldest\nNewest\nA – Z\nUniversity of Melbourne\nMelbourne · Est. 1853\nMelbourne, Australia\nUniversity of Melbourne\nAustralia's highest-ranked university at QS #13 globally and consistently among the world's top 20. Located in the heart of Melbourne — one of the world's most liveable cities — it is the premier destination for Omani students seeking top-tier Medicine, Law, Engineering, or Business. A large Muslim student community, proximity to halal food, and strong post-graduation employment outcomes make it the gold standard for Omani students choosing Australia.\nQS Rank\n#13\nStudents\n65,000+\nunimelb.edu.au ↗\nTap to flip\nUNSW Sydney\nSydney · Est. 1949\nSydney, Australia\nUNSW Sydney\nRanked QS #20 globally, UNSW is Australia's leading university for graduate employment — its students enjoy the highest salaries among Sydney universities. It excels in Engineering, Technology, Architecture, Law, and Business. For Omani students, UNSW's Kensington campus in Sydney offers a vibrant, diverse city experience with world-class facilities and one of Australia's strongest track records for international student career outcomes.\nQS Rank\n#20\nStudents\n60,000+\nunsw.edu.au ↗\nTap to flip\nMonash University\nMelbourne · Est. 1958\nMelbourne, Australia\nMonash University\nAustralia's largest university and most popular among Omani students, ranked QS #36 globally. A member of the prestigious Group of Eight, Monash is the go-to for Medicine, Pharmacy, Engineering, and Law. Its Pharmacy programme ranks #4 in the world. The Clayton campus hosts one of Australia's most established Muslim communities with halal dining, prayer facilities, and a strong Omani alumni network that actively supports new arrivals.\nQS Rank\n#36\nStudents\n80,000+\nmonash.edu ↗\nTap to flip\nComing Soon",
+      "images": [
+        {
+          "src": "/assets/5c7b2b27fc21.png",
+          "alt": "University of Melbourne",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/1ef843db4dab.png",
+          "alt": "UNSW",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/00d25dc4c085.png",
+          "alt": "Monash University",
+          "class": [
+            "uni-front-logo"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "unimelb.edu.au ↗",
+          "href": "https://www.unimelb.edu.au"
+        },
+        {
+          "text": "unsw.edu.au ↗",
+          "href": "https://www.unsw.edu.au"
+        },
+        {
+          "text": "monash.edu ↗",
+          "href": "https://www.monash.edu"
+        }
+      ]
+    },
+    {
+      "path": "/study-destinations/germany",
+      "url": "https://www.arjaaom.com/study-destinations/germany",
+      "file": "study-destinations__germany.html",
+      "text": "Universities\nBoarding Schools\nSort\nRank\nPopular Among Omanis\nOldest\nNewest\nA – Z\nHochschule RheinMain\nWiesbaden · Est. 1971\nWiesbaden, Germany\nHochschule RheinMain\nA leading German university of applied sciences with 12,000+ students across Wiesbaden and Rüsselsheim, set in the Frankfurt Rhine-Main financial hub. HSRM excels in Engineering, Business, Architecture, and Media with strong industry ties, mandatory internships, and several English-taught programmes including International Business Administration — an ideal fit for Omani students seeking hands-on, career-focused German education.\nStudents\n12,000+\nFounded\n1971\nhs-rm.de ↗\nTap to flip\nTH Mittelhessen\nGiessen · Est. 1971\nGiessen, Germany\nTechnische Hochschule Mittelhessen\nOne of Germany's largest and highest-rated universities of applied sciences, ranked #1 in Hesse by students and #24 nationally on StudyCheck 2024. THM's 15,000+ students study across campuses in Giessen, Friedberg, and Wetzlar, with 100+ programmes in Engineering, Computer Science, Life Sciences, and Business.\nStudents\n15,000+\nHesse Rank\n#1\nthm.de ↗\nTap to flip\nTHM Giessen Campus\nLife Science · Est. 1971\nGiessen, Germany\nTHM Giessen Campus\nTHM's Giessen campus is home to the Life Science Engineering faculty — one of Germany's most distinctive programmes combining Biology, Chemistry, and Engineering in a single applied science degree. It is an exceptional route for Omani students with an interest in pharmaceutical, biomedical, or environmental engineering.\nFocus\nLife Sciences\nCity\nGiessen\nthm.de/lse ↗\nTap to flip\nComing Soon",
+      "images": [
+        {
+          "src": "/assets/b627bfda9e86.png",
+          "alt": "HSRM",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/5968bcf7e8cc.png",
+          "alt": "THM",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/4f80aebced6e.png",
+          "alt": "THM Giessen",
+          "class": [
+            "uni-front-logo"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "hs-rm.de ↗",
+          "href": "https://www.hs-rm.de/en"
+        },
+        {
+          "text": "thm.de ↗",
+          "href": "https://www.thm.de/site/en/"
+        },
+        {
+          "text": "thm.de/lse ↗",
+          "href": "https://www.thm.de/lse"
+        }
+      ]
+    },
+    {
+      "path": "/study-destinations/ireland",
+      "url": "https://www.arjaaom.com/study-destinations/ireland",
+      "file": "study-destinations__ireland.html",
+      "text": "Universities\nBoarding Schools\nSort\nRank\nPopular Among Omanis\nOldest\nNewest\nA – Z\nRCSI University\nDublin · Est. 1784\nDublin, Ireland\nRCSI University of Medicine and Health Sciences\nIreland's only specialist health sciences university, ranked #1 in the world for SDG3 Good Health by THE Impact Rankings 2025. Founded in 1784 and set on Dublin's iconic St Stephen's Green, RCSI is a top destination for Omani students pursuing Medicine, Pharmacy, and Physiotherapy. With campuses in Dublin and Bahrain, RCSI has deep roots in the Middle East.\nTHE Impact\n#1 World\nFounded\n1784\nrcsi.com ↗\nTap to flip\nComing Soon",
+      "images": [
+        {
+          "src": "/assets/8862a717935b.png",
+          "alt": "RCSI",
+          "class": [
+            "uni-front-logo"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "rcsi.com ↗",
+          "href": "https://www.rcsi.com"
+        }
+      ]
+    },
+    {
+      "path": "/study-destinations/netherlands",
+      "url": "https://www.arjaaom.com/study-destinations/netherlands",
+      "file": "study-destinations__netherlands.html",
+      "text": "Universities\nBoarding Schools\nComing Soon\nUWC Maastricht\nMaastricht · Est. 2009\nMaastricht, Netherlands\nUWC Maastricht\nPart of the global United World Colleges network, UWC Maastricht brings together 200 residential students from 100+ countries on a leafy campus near the Belgian and German border. It is the only UWC that operates within a national public school system, subsidised by the Dutch government. Students graduate with the IB Diploma or IB Career-related Programme — an outstanding pre-university pathway for ambitious Omani students with Arabic offered as a full IB subject.\nProgramme\nIB Diploma\nBoarders\n200\nuwcmaastricht.nl ↗\nTap to flip",
+      "images": [
+        {
+          "src": "/assets/1493d0973d9f.png",
+          "alt": "UWC Maastricht",
+          "class": [
+            "uni-front-logo"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "uwcmaastricht.nl ↗",
+          "href": "https://www.uwcmaastricht.nl"
+        }
+      ]
+    },
+    {
+      "path": "/study-destinations/france",
+      "url": "https://www.arjaaom.com/study-destinations/france",
+      "file": "study-destinations__france.html",
+      "text": "Universities\nBoarding Schools\nSort\nRank\nPopular Among Omanis\nOldest\nNewest\nA – Z\nUniv. Rouen Normandie\nRouen · Est. 1966\nRouen, France\nUniversité de Rouen Normandie\nA comprehensive public university in the heart of Normandy with 30,000+ students, ranked #24 in France and #789 globally. Rouen excels in Medicine, Life Sciences, Chemistry, and Law, with strong research output and affordable tuition fees compared to Paris. For Omani students, Rouen offers a rich French academic experience in one of France's most historically significant cities, just 1 hour from Paris by train.\nFrance Rank\n#24\nStudents\n30,000+\nuniv-rouen.fr ↗\nTap to flip\nComing Soon",
+      "images": [
+        {
+          "src": "/assets/c57d3ee59e7b.png",
+          "alt": "Université de Rouen Normandie",
+          "class": [
+            "uni-front-logo"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "univ-rouen.fr ↗",
+          "href": "https://www.univ-rouen.fr"
+        }
+      ]
+    },
+    {
+      "path": "/meet-the-team",
+      "url": "https://www.arjaaom.com/meet-the-team",
+      "file": "meet-the-team.html",
+      "text": "Meet the Arjaa Team\nWe pride ourselves on our adaptability and commitment to excellence in every aspect of our service. Explore what we have to offer and how we can contribute to your success.\nOur Ambassadors\n08 Members\n01\nFounder\nEmad Al Khusaibi\nTap to flip\n01\nFounder\nEmad Al Khusaibi\nEmad is the visionary founder behind this initiative, dedicated to connecting Omani students with the world's leading universities and opportunities.\nTap to flip back\n02\nScotland Lead\nFajer Al Balushi\nTap to flip\n02\nScotland Lead Ambassador\nFajer Al Balushi\nFajer leads our Scottish chapter, supporting Omani students across Scotland's prestigious universities with guidance, community, and mentorship.\nTap to flip back\n03\nLiverpool Lead\nAhmed Al Hinai\nTap to flip\n03\nLiverpool Lead Ambassador\nAhmed Al Hinai\nAhmed represents our Liverpool chapter, building a strong community for Omani students at the University of Liverpool and surrounding institutions.\nTap to flip back\n04\nLiverpool Lead\nQaisar Al Hosni\nTap to flip\n04\nLiverpool Lead Ambassador\nQaisar Al Hosni\nQaisar co-leads the Liverpool chapter, ensuring Omani students feel welcomed and supported throughout their academic journey in the city.\nTap to flip back\n05\nUSA Lead\nShihab Al Kindi\nTap to flip\n05\nUSA Lead Ambassador\nShihab Al Kindi\nShihab leads our American chapter, guiding Omani students navigating the US university landscape and helping them thrive far from home.\nTap to flip back\n06\nNew Zealand Lead\nRawan Al Sidiriya\nTap to flip\n06\nNew Zealand Lead Ambassador\nRawan Al Sidiriya\nRawan leads our New Zealand chapter, supporting Omani students across Auckland and Wellington with community events and academic guidance.\nTap to flip back\n07\nGermany Lead\nAmal Al Ghafri\nTap to flip\n07\nGermany Lead Ambassador\nAmal Al Ghafri\nAmal heads our German chapter, fostering connections between Omani students across Germany's world-renowned universities and research institutions.\nTap to flip back\n08\nFrance Lead\nThabaat Al Fakhri\nTap to flip\n08\nFrance Lead Ambassador\nThabat Al Fakhri\nThabaat leads our French chapter, connecting Omani students in Paris and beyond with resources, events, and a strong sense of community.\nTap to flip back",
+      "images": [
+        {
+          "src": "/assets/emad-al-khusaibi-portrait.png",
+          "alt": "Emad Al Khusaibi",
+          "class": []
+        },
+        {
+          "src": "/assets/5e2c0b690515.jpg",
+          "alt": "Fajer Al Balushi",
+          "class": []
+        },
+        {
+          "src": "/assets/7de700677df1.jpg",
+          "alt": "Ahmed Al Hinai",
+          "class": []
+        },
+        {
+          "src": "/assets/cd2278dd01f2.jpg",
+          "alt": "Qaisar Al Hosni",
+          "class": []
+        },
+        {
+          "src": "/assets/86292a1cee87.jpg",
+          "alt": "Shihab Al Kindi",
+          "class": []
+        },
+        {
+          "src": "/assets/815b1cbcc9ae.jpg",
+          "alt": "Rawan Al Sidiriya",
+          "class": []
+        },
+        {
+          "src": "/assets/9943c0278aaa.jpg",
+          "alt": "Amal Al Ghafri",
+          "class": []
+        },
+        {
+          "src": "/assets/59198d144749.jpg",
+          "alt": "Thabat Al Fakhri",
+          "class": []
+        }
+      ],
+      "links": []
+    },
+    {
+      "path": "/study-destinations/new-zealand",
+      "url": "https://www.arjaaom.com/study-destinations/new-zealand",
+      "file": "study-destinations__new-zealand.html",
+      "text": "Universities\nBoarding Schools\nSort\nRank\nPopular Among Omanis\nOldest\nNewest\nA – Z\nUniversity of Auckland\nAuckland · Est. 1883\nAuckland, New Zealand\nUniversity of Auckland\nNew Zealand's highest-ranked and largest university, home to over 40,000 students from 100+ countries. Its Engineering, Medicine, Law, and Business programmes are particularly well-suited to Omani government scholars, with a strong Muslim student community and easy access to halal dining across Auckland city.\nQS Rank\n#65\nStudents\n40,000+\nauckland.ac.nz ↗\nTap to flip\nUniversity of Otago\nDunedin · Est. 1869\nDunedin, New Zealand\nUniversity of Otago\nNew Zealand's oldest university and its most celebrated campus experience. Otago is world-renowned for Medicine, Dentistry, and Health Sciences — top draws for Omani students, particularly Takatuf scholars. Dunedin's vibrant student culture, affordable living costs, and tight-knit international community make it one of the most memorable places to study in the world.\nQS Rank\n#197\nStudents\n20,000+\notago.ac.nz ↗\nTap to flip\nComing Soon",
+      "images": [
+        {
+          "src": "/assets/554573f1d130.avif",
+          "alt": "University of Auckland",
+          "class": [
+            "uni-front-logo"
+          ]
+        },
+        {
+          "src": "/assets/5b2e2c29f7e7.png",
+          "alt": "University of Otago",
+          "class": [
+            "uni-front-logo"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "auckland.ac.nz ↗",
+          "href": "https://www.auckland.ac.nz"
+        },
+        {
+          "text": "otago.ac.nz ↗",
+          "href": "https://www.otago.ac.nz"
+        }
+      ]
+    },
+    {
+      "path": "/partnerships",
+      "url": "https://www.arjaaom.com/partnerships",
+      "file": "partnerships.html",
+      "text": "Strategic Partnerships\nBuilding Futures\nTogether\nArjaa partners with the most trusted names in education, accommodation, finance, and student life, bringing Omani students an unrivalled ecosystem of support from home to campus abroad.\nBecome a Partner\nWhatsApp Us\nWhy Partner With Arjaa\nThe Advantages of Partnering With Us\nWe connect our partners directly with the most motivated, high-intent student families in Oman, ready to invest in world-class education services.\nExclusive Student Network\nDirect access to thousands of ambitious Omani students and families actively seeking premium academic and lifestyle services at home and abroad.\nPremium Brand Association\nAlign with Oman's most trusted study-abroad consultancy. Our reputation becomes an endorsement that elevates your brand in the Omani market.\nRevenue-Share Model\nCompetitive referral structures, transparent commissions and co-marketing budgets that make partnership genuinely profitable for both parties.\nMarket Intelligence\nGain anonymised insights into student demand trends, popular destinations and high-demand course categories, invaluable for your product strategy.\nJoint Marketing Campaigns\nCo-branded social campaigns, newsletter features, event showcases and digital placements reaching our entire engaged community of students and parents.\nQuality-First Community\nWe only onboard partners who meet our exacting quality standards. Your brand is always shown alongside the best, never lost in a generic directory.\nLong-Term Relationship\nWe don't do transactional listings. Every partnership is built for longevity with dedicated account support and quarterly performance reviews.\nMulti-Market Reach\nArjaa operates across UK, US, Canada, Australia, Ireland, Germany and beyond, making your service visible across all the destinations our students target.\nPartner Category 01\nK–12 Tutoring Companies\nGrades 5–12 academic support across all subjects & curricula\nSeeking Partners\nComing Soon\nGrades 5–12 • All Subjects\nElite Academic Tutors\nOne-on-one tutoring in Maths, Science & English tailored to the Omani and international curricula.\nK–12 Tutoring\n→\nComing Soon\nGrades 9–12 • Cambridge\nIGCSE & A-Level Hub\nFocused exam preparation for IGCSE and A-Level with certified examiners and past-paper coaching.\nK–12 Tutoring\n→\nComing Soon\nGrades 7–12 • STEM\nMathMinds Academy\nAdvanced mathematics and science coaching for high-achievers targeting Oxbridge and Ivy League entry.\nK–12 Tutoring\n→\nComing Soon\nGrades 5–12 • All Subjects\nScholars Prep Centre\nHolistic academic support covering Arabic, English, Sciences and Humanities across all grade levels.\nK–12 Tutoring\n→\nComing Soon\nGrades 6–12 • Online\nBrightPath Online\nLive online tutoring platform with Omani-speaking tutors available 7 days a week for any subject.\nK–12 Tutoring\n→\nComing Soon\nGrades 10–12 • US Exams\nSAT & ACT Mastery\nIntensive SAT, ACT and AP exam preparation designed for Omani students targeting US universities.\nK–12 Tutoring\n→\nPartner Category 02\nAbroad Student Academic Support\nAssignment help, university tutoring & academic coaching for Omanis studying overseas\nSeeking Partners\nComing Soon\nAssignments • UK & US\nUniAssist Pro\nGuided academic support for university essays, reports and dissertations, fully compliant with academic integrity standards.\nAbroad Support\n→\nComing Soon\nOnline Tutoring • Worldwide\nGlobal Campus Tutors\nMatched one-on-one online tutors aligned to the exact module and university curriculum our students are studying.\nAbroad Support\n→\nComing Soon\nResearch & Essays • Global\nAcademicEdge\nExpert coaching for research papers, literature reviews and final-year projects across all disciplines.\nAbroad Support\n→\nComing Soon\nPeer Mentoring • UK & Canada\nStudyBuddy Network\nConnects Omani students abroad with verified peer mentors at their own university who have already passed the same modules.\nAbroad Support\n→\nComing Soon\nAcademic Writing • Global\nProsePoint Academic\nIntensive academic English writing coaching to help non-native speakers excel in written assessments abroad.\nAbroad Support\n→\nComing Soon\nTech & Coding • Global\nCodeMentor Campus\nProgramming and data science tutoring for CS and engineering students at universities in the UK, US and beyond.\nAbroad Support\n→\nPartner Category 03\nLanguage and Test Preparation\nIELTS, TOEFL, English immersion & language schools worldwide\nSeeking Partners\nComing Soon\nIELTS & TOEFL • Oman\nIELTSMaster Oman\nStructured IELTS and TOEFL preparation with mock exams, speaking coaches and a proven band-score improvement framework.\nLanguage & Test Prep\n→\nComing Soon\nEnglish Immersion • UK & Ireland\nLinguaGlobal Schools\nEnglish language immersion programmes across London, Dublin and Edinburgh, with pre-departure preparation included.\nLanguage & Test Prep\n→\nComing Soon\nGerman Language • Oman & Online\nDeutschReady\nA1–C1 German language courses specifically designed for Omani students targeting German universities.\nLanguage & Test Prep\n→\nComing Soon\nFrench Language • Online\nAlliance Française Link\nOnline DELF/DALF preparation and French conversation coaching for students targeting French-speaking institutions.\nLanguage & Test Prep\n→\nPartner Category 04\nStudent Accommodation\nSafe, verified housing for Omani students across every destination we serve\nSeeking Partners\nComing Soon\nAccommodation • UK\nHomeAway Student Living\nVerified student homes and apartments across London, Manchester, Birmingham and Edinburgh.\nAccommodation\n→\nComing Soon\nPurpose-Built • Europe & AU\nCampusNest Group\nPremium purpose-built student accommodation across Australia, Ireland and Germany with bilingual support staff.\nAccommodation\n→\nComing Soon\nHomestay • UK & Canada\nHostHome Network\nCarefully vetted host-family placements giving Omani students a warm cultural immersion alongside their studies.\nAccommodation\n→\nPartner Category 05\nVisa and Immigration\nEnd-to-end student visa processing, legal support and immigration advisory\nSeeking Partners\nComing Soon\nVisa Processing • Global\nVisaPath Solutions\nComprehensive student visa processing for UK, US, Canada, Australia, Germany and Ireland with a 98% success rate.\nVisa & Immigration\n→\nComing Soon\nImmigration Law • UK & EU\nClearBorder Legal\nImmigration lawyers specialising in Tier 4 / Student Route visas, dependent visas and post-study work permits.\nVisa & Immigration\n→\nPartner Category 06\nStudent Finance and Scholarships\nLoans, payment plans, scholarship matching and financial planning for Omani families\nSeeking Partners\nComing Soon\nStudent Loans • Oman\nScholarFin\nFlexible student loan and instalment plans designed for Omani families funding overseas education across all budgets.\nFinance\n→\nComing Soon\nScholarship Matching • Global\nFundMyFuture Platform\nAI-powered scholarship matching platform connecting Omani students with thousands of grant and award opportunities worldwide.\nFinance\n→\nComing Soon\nStudent Insurance • Global\nSafeStudy Insurance\nComprehensive health, travel and possessions insurance built specifically for international students from the Gulf.\nFinance\n→\nPartner Category 07\nWellbeing and Career Development\nMental health, internships, graduate careers and professional development\nSeeking Partners\nComing Soon\nMental Wellbeing • Online\nMindBridge Wellbeing\nConfidential counselling and wellbeing support for Omani students navigating the challenges of life abroad.\nWellbeing\n→\nComing Soon\nCareers & Internships • GCC\nCareerBridge Oman\nConnecting Arjaa graduates with top internship placements and graduate roles across the GCC and beyond.\nCareers\n→\nComing Soon\nCV & Interview • Global\nFirstJob Academy\nProfessional CV writing, LinkedIn optimisation and mock interview coaching tailored for Omani graduates entering competitive global markets.\nCareers\n→\nComing Soon\nTech Careers • UK & US\nTechPath Talent\nSpecialist technology recruitment platform matching Omani STEM graduates with leading tech employers in the UK, US and UAE.\nCareers\n→\nPartnership Categories\nK–12 Tutoring\nUniversity Support\nAssignment Help\nLanguage Schools\nIELTS & TOEFL\nAccommodation\nVisa Services\nStudent Finance\nScholarships\nMental Wellbeing\nCareer Placement\nStudy Tools\nK–12 Tutoring\nUniversity Support\nAssignment Help\nLanguage Schools\nIELTS & TOEFL\nAccommodation\nVisa Services\nStudent Finance\nScholarships\nMental Wellbeing\nCareer Placement\nStudy Tools\nPartnership Tiers\nChoose Your Partnership Level\nWhether you're a solo tutor or a global brand, we have a partnership structure that fits. All tiers are fully customisable.\nBronze\nStarter Partner\nFor independent tutors & small providers\n✓\nListed on Arjaa Partnerships page\n✓\n1 social media feature per quarter\n✓\nAccess to student referrals\n✓\nMonthly newsletter mention\n✓\nArjaa partner badge for your website\nSilver\nGrowth Partner\nFor established education businesses\n✓\nEverything in Bronze\n✓\nFeatured card with logo & description\n✓\nMonthly social media spotlight\n✓\nCo-branded email to student list\n✓\nQuarterly performance report\n✓\nDedicated Arjaa account manager\nGold Most Popular\nStrategic Partner\nFor companies seeking deep market reach\n✓\nEverything in Silver\n✓\nHomepage feature on arjaaom.com\n✓\nWeekly social content collaboration\n✓\nJoint events and webinars\n✓\nPriority student referral pipeline\n✓\nMarket intelligence reports\n✓\nCustom co-branded landing page\nPlatinum\nExclusive Partner\nFor category-exclusive arrangements\n✓\nEverything in Gold\n✓\nCategory exclusivity in your sector\n✓\nFull co-branding across all Arjaa channels\n✓\nBespoke lead generation campaigns\n✓\nSpeaking slot at Arjaa events\n✓\nBoard-level relationship & strategy sessions\n✓\nFirst access to new Arjaa markets\n“\nThe right partnership doesn't just add value it multiplies it. Together we can reach every Omani student who deserves a world-class education, no matter where in the world that takes them.\nArjaa Partnership Vision\nLet's Build Something Together\nReady to Reach Omani Students?\nWhether you offer tutoring, accommodation, finance, language learning, wellbeing or any education-adjacent service, we want to hear from you. Every partnership starts with a conversation.\nSend Us an Email\nWhatsApp Chat\ninfo@arjaaom.com\n+968 72665405\n+44 7879 050672\nArjaa © 2025\n•\narjaaom.com\n•\nOman’s Premier Study Abroad Consultancy",
+      "images": [
+        {
+          "src": "/assets/0ed1cad1d662.jpg",
+          "alt": "Tutoring",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/b46e3d2638a5.jpg",
+          "alt": "IGCSE",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/97f36795bba0.jpg",
+          "alt": "STEM",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/a14207a6643b.jpg",
+          "alt": "School",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/aa10c7066289.jpg",
+          "alt": "Online Tutoring",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/aa9b7367eb65.jpg",
+          "alt": "SAT ACT",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/dde07d4ec046.jpg",
+          "alt": "Assignment",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/dcde1dad5ef0.jpg",
+          "alt": "Tutor",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/6468ef85e2d3.jpg",
+          "alt": "Research",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/16e6c9009022.jpg",
+          "alt": "Peer",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/c2faad0f3c70.jpg",
+          "alt": "Writing",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/7fc3e1ca564e.jpg",
+          "alt": "Coding",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/64e51d217c41.jpg",
+          "alt": "Language",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/0a4fb7dd7e1b.jpg",
+          "alt": "English School",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/2e4de72e7ecb.jpg",
+          "alt": "German",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/1fb49a8c088b.jpg",
+          "alt": "French",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/d7d739f4349f.jpg",
+          "alt": "Accommodation",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/6cc57be9fc87.jpg",
+          "alt": "Halls",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/25e4466140ef.jpg",
+          "alt": "Home Stay",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/63545ba86c20.jpg",
+          "alt": "Visa",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/61de0bb842dd.jpg",
+          "alt": "Legal",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/8355960074bb.jpg",
+          "alt": "Finance",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/a18a3895943a.jpg",
+          "alt": "Scholarship",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/71d357c81b4b.jpg",
+          "alt": "Insurance",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/75ab2704ba95.jpg",
+          "alt": "Wellbeing",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/8ad907ec7343.jpg",
+          "alt": "Career",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "/assets/1e8b2bab3411.jpg",
+          "alt": "CV",
+          "class": [
+            "pimg"
+          ]
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1504384764586-bb4caa6b424d?w=500&q=75",
+          "alt": "Tech",
+          "class": [
+            "pimg"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "Become a Partner",
+          "href": "mailto:info@arjaaom.com?subject=Partnership%20Enquiry"
+        },
+        {
+          "text": "WhatsApp Us",
+          "href": "https://wa.me/96872665405?text=Hi%20Arjaa,%20I'd%20like%20to%20discuss%20a%20partnership%20opportunity"
+        },
+        {
+          "text": "Send Us an Email",
+          "href": "mailto:info@arjaaom.com?subject=Partnership%20Enquiry"
+        },
+        {
+          "text": "WhatsApp Chat",
+          "href": "https://wa.me/96872665405?text=Hi%20Arjaa,%20I'd%20like%20to%20explore%20a%20partnership%20opportunity"
+        },
+        {
+          "text": "info@arjaaom.com",
+          "href": "mailto:info@arjaaom.com"
+        },
+        {
+          "text": "+968 72665405",
+          "href": "tel:+96872665405"
+        },
+        {
+          "text": "+44 7879 050672",
+          "href": "tel:+447879050672"
+        }
+      ]
+    },
+    {
+      "path": "/enquire-about-a-programme",
+      "url": "https://www.arjaaom.com/enquire-about-a-programme",
+      "file": "enquire-about-a-programme.html",
+      "text": "200+\nStudents Placed\n09\nCountries\n24h\nResponse Time\nEnquire About a Programme\nBegin Your\nJourney with Arjaa\nTell us a little about yourself and what you're looking for — our team will get back to you within 24 hours to discuss your options.\nFull Name\n*\nEmail Address\n*\nWhatsApp Number\nCurrent Academic Year\nProgramme of Interest\n*\n🎓\nHigh School Preparation\nAcademic prep and university entry guidance for secondary students\n🌟\nTakatuf Oman\nTailored guidance for Takatuf scholarship holders\n✈️\nUniversity Abroad Guidance\nEnd-to-end support for studying at international universities\nTell us more\nYour Enquiry\n*\nSend My Enquiry\nWe respond within\n24 hours\n.\nYour details are never shared.\n✦\nEnquiry Received\nThank you for reaching out. A member of the Arjaa team will be in touch within 24 hours to discuss your journey.\nPrefer to chat directly? Message us on WhatsApp at\n+968 72665405\n— available everyday, 9am–8pm.",
+      "images": [],
+      "links": [
+        {
+          "text": "+968 72665405",
+          "href": "https://wa.me/96872665405"
+        }
+      ]
+    },
+    {
+      "path": "/our-podcast",
+      "url": "https://www.arjaaom.com/our-podcast",
+      "file": "our-podcast.html",
+      "text": "Our Podcast | Arjaa\nArjaa · Original Series\nA Scholar's\nVoice\nReal stories from Omani scholars living and studying abroad. First-hand accounts of the cities, the culture, and the journey that changes everything.\nScroll\nYouTube\nInstagram\nWhatsApp\nEmail Us\nAll Episodes\nUnited Kingdom\nUnited States\nEurope\n01\nEpisode One · Now Playing\nLife as a Liverpool Student\nAhmed Al Hanai joins us to give a candid preview of what life is really like in Liverpool as an Omani scholar from the city itself, to the university, to the everyday moments that define the experience.\nAhmed Al Hanai\nUniversity of Liverpool\nUnited Kingdom\nLiverpool\nStudent Life\nUK\n—\nMore Episodes Coming\n02\n🇬🇧\nEdinburgh\nLife in Scotland's capital ancient architecture, vibrant student culture, and what it means to study at one of the world's oldest universities.\nComing Soon\n03\n🇺🇸\nOhio\nAn Omani scholar's perspective on the American campus experience traditions, community, and navigating life in the Midwest.\nComing Soon\n04\n🇳🇱\nAmsterdam\nDiscovering Europe's most international city cycling, canals, and a surprisingly welcoming academic environment for Omani students.\nComing Soon\nNever miss an episode\nGet notified when new episodes drop straight to your inbox.\nNotify Me\nWant to share your story?\nAre you an Omani student studying abroad? We would love to feature you on A Scholar's Voice.\nGet in Touch\nSend an Email",
+      "images": [],
+      "links": [
+        {
+          "text": "YouTube",
+          "href": "https://www.youtube.com/@arjaa"
+        },
+        {
+          "text": "Instagram",
+          "href": "https://www.instagram.com/arjaaom"
+        },
+        {
+          "text": "WhatsApp",
+          "href": "https://wa.me/96872665405"
+        },
+        {
+          "text": "Email Us",
+          "href": "mailto:info@arjaaom.com"
+        },
+        {
+          "text": "Get in Touch",
+          "href": "https://wa.me/96872665405"
+        },
+        {
+          "text": "Send an Email",
+          "href": "mailto:info@arjaaom.com"
+        }
+      ]
+    },
+    {
+      "path": "/meet-our-scholars",
+      "url": "https://www.arjaaom.com/meet-our-ambassadors",
+      "file": "meet-our-scholars.html",
+      "text": "Meet Our Scholars - Arjaa\nMeet Our Scholars\nتعرف على طلابنا\nYour mentors for\nstudying abroad\nمرشدوك في\nالدراسة في الخارج\nReal Omani students who have earned scholarships to the world's finest universities. They have walked the path and now they guide yours.\nطلاب عمانيون حقيقيون حصلوا على منح دراسية في أرقى جامعات العالم. لقد سلكوا هذا الطريق والآن يرشدونك في مسيرتك.\nOur Ambassadors\nسفراؤنا\nAmbassadors around the world\nطلاب حول\nالعالم\nUSA\nالولايات المتحدة\n01\nShihab Al Kindi\nشهاب الكندي\nScholar United States\nمبتعث الولايات المتحدة\nUWC-USA · Aspiring Hydrogen Engineer · UK-bound\nUWC-USA · مهندس هيدروجين طموح\nShihab is an Omani scholar studying at UWC-USA in Grade 11, aspiring to pursue Hydrogen Engineering in the UK. One of Arjaa's most distinguished ambassadors, he represents the organisation through impactful leadership and a strong social media presence.\nشهاب طالب عماني مبتعث يدرس في UWC-USA في الصف الحادي عشر، يطمح إلى متابعة هندسة الهيدروجين في المملكة المتحدة.\n\"The best investment you can make is in yourself and studying abroad is the biggest step you can take.\"\n\"أفضل استثمار يمكنك القيام به هو في نفسك والدراسة في الخارج هي أكبر خطوة يمكنك اتخاذها.\"\nUSA\nUWC\nEngineering\nهندسة\nAmbassador\nسفير\nNew Zealand\nنيوزيلندا\n02\nRawan Al Sidairi\nروان السيدري\nScholar New Zealand\nمبتعثة نيوزيلندا\nPractical Guidance · Admissions Specialist\nتوجيه عملي · متخصصة في القبول الجامعي\nRawan is an Omani student majoring in Mathematics Education at the University of Auckland. As an ambassador for arjaa, she shares her personal scholarship journey from the other side of the world through social media, aiming to inspire students who aspire to study abroad, and she is dedicated to representing Omani students with excellence while encouraging others to confidently pursue their academic goals.\nتقدم روان نصائح عملية قابلة للتطبيق في كل مرحلة من مراحل رحلة الدراسة في الخارج.\n\"Don't wait until you feel ready the preparation is the process.\"\n\"لا تنتظر حتى تشعر أنك مستعد فالتحضير هو الطريق نفسه.\"\nNew Zealand\nAdmissions\nقبول جامعي\nMentor\nمرشدة\nScotland\nاسكتلندا\n03\nTariq Al Quri\nطارق القري\nScholar Scotland, UK\nمبتعث اسكتلندا\nGlasgow University · 2nd Year Medicine\nجامعة غلاسكو · السنة الثانية طب\nTariq is one of Arjaa's most prominent ambassadors, currently in his second year of Medicine at Glasgow University. Through his social media platforms he has educated thousands of Omani students about life abroad.\nطارق أحد أبرز سفراء أرجاء، يدرس حاليا في السنة الثانية طب في جامعة غلاسكو.\n\"Life abroad teaches you things no classroom can and I am here to make sure you are ready for every part of it.\"\n\"الحياة في الخارج تعلمك أشياء لا يمكن لأي فصل دراسي أن يعلمها.\"\nScotland\nGlasgow University\nMedicine\nطب\nAmbassador\nسفير\nJoin the Network\nانضم إلى الشبكة\nBecome an Ambassador\nكن\nسفيرا لأرجاء\nAlready studying abroad on a scholarship? You have something invaluable real experience that can change the trajectory of the next generation of Omani students.\nهل تدرس بالفعل في الخارج بمنحة دراسية؟ لديك شيء لا يقدر بثمن تجربة حقيقية يمكنها تغيير مسار الجيل القادم من الطلاب العمانيين.\n01\nAnswer Questions\nأجب على الأسئلة\nRespond to enquiries from students at your university\nأجب على استفسارات الطلاب في جامعتك\n02\nReview Applications\nراجع الطلبات\nGive honest feedback on personal statements\nقدم ملاحظات صادقة على رسائل الدوافع\n03\nRepresent Arjaa\nمثل أرجاء\nAttend events and share your story\nاحضر الفعاليات وشارك قصتك\n04\nSet Your Pace\nحدد وتيرتك\nFlexible commitment contribute as your studies allow\nالتزام مرن ساهم بقدر ما تسمح به دراستك\nApply to Join\nتقدم للانضمام\nConnect With Us\nتواصل معنا\nTalk to a mentor\nbefore you decide\nتحدث مع طالب\nقبل أن تقرر\nHave a question about a specific university, city, or scholarship? We will connect you with an ambassador who has been there.\nهل لديك سؤال عن جامعة أو مدينة أو منحة دراسية معينة؟ سنوصلك بسفير عاش التجربة بنفسه.\nGet Connected\nتواصل الآن\nOur Programmes\nبرامجنا",
+      "images": [
+        {
+          "src": "/assets/8497cdfdeb42.jpg",
+          "alt": "Shihab Al Kindi",
+          "class": []
+        },
+        {
+          "src": "/assets/815b1cbcc9ae.jpg",
+          "alt": "Rawan Al Sideri",
+          "class": []
+        },
+        {
+          "src": "/assets/ef30a197b69f.jpg",
+          "alt": "Tariq Al Quri",
+          "class": []
+        }
+      ],
+      "links": [
+        {
+          "text": "Apply to Join تقدم للانضمام",
+          "href": "https://forms.gle/2qiQtn7koJQ4ou7M6"
+        },
+        {
+          "text": "Get Connected تواصل الآن",
+          "href": "https://www.arjaaom.com/enquire-about-a-programme"
+        },
+        {
+          "text": "Our Programmes برامجنا",
+          "href": "https://www.arjaaom.com/our-courses-mentoring"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+/* Logo-inspired English typography preview. The supplied logo remains artwork. */
+@font-face{
+ font-family:'Montserrat Alternates';
+ src:url('/fonts/montserrat-alternates-400.ttf') format('truetype');
+ font-style:normal;
+ font-weight:400;
+ font-display:swap;
+}
+@font-face{font-family:'Montserrat Alternates';src:url('/fonts/montserrat-alternates-500.ttf') format('truetype');font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:'Montserrat Alternates';src:url('/fonts/montserrat-alternates-600.ttf') format('truetype');font-style:normal;font-weight:600;font-display:swap}
+@font-face{font-family:'Montserrat Alternates';src:url('/fonts/montserrat-alternates-700.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
+:root{--font-english:'Montserrat Alternates','Segoe UI',Arial,sans-serif}
+html[lang=en] body,
+html[lang=en] body *{font-family:var(--font-english)}
+html[lang=en] body{font-weight:400}
+html[lang=en] body :is(h1,h2,h3){letter-spacing:-.025em}

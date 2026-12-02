@@ -1,0 +1,18 @@
+/* Use the original artwork's alpha channel for an exact green silhouette in light mode. */
+html[data-theme=light],.studio-theme[data-appearance=pearl]{--arjaa-logo-tint:1}
+html[data-theme=green],.studio-theme[data-appearance=forest]{--arjaa-logo-tint:0}
+.arjaa-brand-art{position:relative;display:inline-flex;flex:none;align-items:center;justify-content:center;background:transparent;border:0;border-radius:0;padding:0;vertical-align:middle;line-height:0;direction:ltr}
+.arjaa-brand-art.arjaa-brand-wordmark{width:88px;aspect-ratio:840/223;--arjaa-logo-mask:url('/assets/brand/arjaa-wordmark.png')}
+.arjaa-brand-art.arjaa-brand-full{width:72px;--arjaa-logo-mask:url('/assets/brand/arjaa-lockup.png')}
+html body .arjaa-brand-art>img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;filter:none;mix-blend-mode:normal;opacity:calc(1 - var(--arjaa-logo-tint,0))}
+.arjaa-brand-art::after{content:'';position:absolute;inset:0;background:#075b45;mask-image:var(--arjaa-logo-mask);mask-mode:alpha;mask-size:contain;mask-position:center;mask-repeat:no-repeat;opacity:var(--arjaa-logo-tint,0);pointer-events:none}
+.brand:has(.arjaa-brand-art),.studio-wordmark:has(.arjaa-brand-art){flex:none;line-height:0;letter-spacing:normal}
+.mobile-sheet .arjaa-brand-art.arjaa-brand-wordmark{width:108px}
+.footer-top:has(.arjaa-brand-full){align-items:center}
+@media(max-width:600px){.arjaa-brand-art.arjaa-brand-wordmark{width:76px}.arjaa-brand-art.arjaa-brand-full{width:64px}.mobile-sheet .arjaa-brand-art.arjaa-brand-wordmark{width:96px}}
+
+/* One proportional header wordmark on every route, independent of page artwork. */
+.arjaa-shell .global-header .brand{display:flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;padding:0;gap:0}
+.arjaa-shell .global-header .arjaa-brand-wordmark{width:104px;height:auto;aspect-ratio:840/223;flex:none}
+.arjaa-shell .global-header .arjaa-brand-wordmark>img{width:100%;height:auto;max-width:100%;max-height:none;aspect-ratio:840/223;object-fit:contain;object-position:center;transform:none}
+@media(max-width:640px){.arjaa-shell .global-header .arjaa-brand-wordmark{width:88px}}

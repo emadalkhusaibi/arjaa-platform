@@ -1,0 +1,17 @@
+node_modules
+.next
+.vinext
+dist
+.wrangler
+.sites-runtime
+.playwright-cli
+.git
+.env*
+!.env.example
+docs
+output
+outputs
+examples
+*.tsbuildinfo
+*.log
+.font-swap-backup

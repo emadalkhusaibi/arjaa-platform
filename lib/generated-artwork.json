@@ -1,0 +1,91 @@
+{
+  "generator": "Built-in image_gen",
+  "created": "2026-09-28",
+  "notes": "AI-created decorative country illustrations without city markers. Institution names and links come from the existing Arjaa destination guide. Original assets remain stored. Real scholar portraits were not regenerated.",
+  "assets": [
+    {
+      "kind": "country-map",
+      "slug": "uk",
+      "path": "public/assets/maps-gold/uk.png",
+      "transparent": true,
+      "prompt": "Transform the supplied UK map into an elegant CHAMPAGNE GOLD metal map for a luxury study-abroad website. KEEP the entire United Kingdom silhouette and islands, north up and original composition. CHANGE all green glass material to satin brushed champagne-gold titanium with softly polished bevel edges. Main face pale warm gold #cfb77a, shadows rich bronze #7b6035, narrow bright champagne reflections #f5e3b1. Absolutely NO green remaining anywhere. Retain extremely fine tone-on-tone engraved topographic contour lines for restrained detail; flat smooth face, thin low-profile extrusion, no rugged mountainous relief. Soft large studio lighting, Apple-style precision product render; understated matte luxury, NOT shiny yellow jewelry, glitter or neon. Map isolated on a truly transparent background, clean antialiased edges. No plate, pedestal, backdrop, floor, logos, labels, pins, lettering, compass, or added objects. High resolution square transparent PNG with comfortable margins."
+    },
+    {
+      "kind": "country-map",
+      "slug": "usa",
+      "path": "public/assets/maps-gold/usa.png",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Create one high-resolution transparent PNG country map sculpture for a prestigious study-abroad website. Subject: UNITED STATES OF AMERICA. Accurate recognizable national silhouette, north up, almost top-down with only a slight oblique angle. The entire land is SATIN BRUSHED CHAMPAGNE GOLD TITANIUM: pale warm gold face #cfb77a, subtle bronze shadows #7b6035, softly polished thin bevel catching #f5e3b1 highlights. Thin low-profile extrusion. Ultra-fine tone-on-tone engraved topographic contour lines; smooth flat face, no rugged mountains. Understated Apple-style precision product render, calm large studio light from upper left, meticulous edges, restrained luxury. NO GREEN anywhere, no neon, glitter, bright yellow, white rock, plastic or glass. Isolate on genuine transparent background: no background, floor, shadow plate or pedestal. Entire map centered and uncropped within a square composition with 12% transparent margins. No labels, text, flags, pins, buildings, compass, grids or symbols. Decorative country artwork, not scientific cartography. Show the contiguous 48 states as main accurate outline, with Florida, Maine and Great Lakes cutouts. Include Alaska and Hawaii as smaller detached insets below the mainland, separated by ample transparent space. Exclude Canada and Mexico."
+    },
+    {
+      "kind": "country-map",
+      "slug": "canada",
+      "path": "public/assets/maps-gold/canada.png",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Create one high-resolution transparent PNG country map sculpture for a prestigious study-abroad website. Subject: CANADA. Accurate recognizable national silhouette, north up, almost top-down with only a slight oblique angle. The entire land is SATIN BRUSHED CHAMPAGNE GOLD TITANIUM: pale warm gold face #cfb77a, subtle bronze shadows #7b6035, softly polished thin bevel catching #f5e3b1 highlights. Thin low-profile extrusion. Ultra-fine tone-on-tone engraved topographic contour lines; smooth flat face, no rugged mountains. Understated Apple-style precision product render, calm large studio light from upper left, meticulous edges, restrained luxury. NO GREEN anywhere, no neon, glitter, bright yellow, white rock, plastic or glass. Isolate on genuine transparent background: no background, floor, shadow plate or pedestal. Entire map centered and uncropped within a square composition with 12% transparent margins. No labels, text, flags, pins, buildings, compass, grids or symbols. Decorative country artwork, not scientific cartography. Include the Canadian mainland with its correct angular USA boundary, large transparent Hudson Bay, Newfoundland, Vancouver Island and Arctic archipelago. Exclude Alaska, the rest of USA and Greenland."
+    },
+    {
+      "kind": "country-map",
+      "slug": "ireland",
+      "path": "public/assets/maps-gold/ireland.png",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Create one high-resolution transparent PNG country map sculpture for a prestigious study-abroad website. Subject: REPUBLIC OF IRELAND. Accurate recognizable national silhouette, north up, almost top-down with only a slight oblique angle. The entire land is SATIN BRUSHED CHAMPAGNE GOLD TITANIUM: pale warm gold face #cfb77a, subtle bronze shadows #7b6035, softly polished thin bevel catching #f5e3b1 highlights. Thin low-profile extrusion. Ultra-fine tone-on-tone engraved topographic contour lines; smooth flat face, no rugged mountains. Understated Apple-style precision product render, calm large studio light from upper left, meticulous edges, restrained luxury. NO GREEN anywhere, no neon, glitter, bright yellow, white rock, plastic or glass. Isolate on genuine transparent background: no background, floor, shadow plate or pedestal. Entire map centered and uncropped within a square composition with 12% transparent margins. No labels, text, flags, pins, buildings, compass, grids or symbols. Decorative country artwork, not scientific cartography. The Republic of Ireland only, with the northeastern Northern Ireland area correctly excluded by the land border. Preserve Ireland's recognizable western peninsulas and its smooth east coast. No Great Britain."
+    },
+    {
+      "kind": "country-map",
+      "slug": "germany",
+      "path": "public/assets/maps-gold/germany.png",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Create one high-resolution transparent PNG country map sculpture for a prestigious study-abroad website. Subject: GERMANY. Accurate recognizable national silhouette, north up, almost top-down with only a slight oblique angle. The entire land is SATIN BRUSHED CHAMPAGNE GOLD TITANIUM: pale warm gold face #cfb77a, subtle bronze shadows #7b6035, softly polished thin bevel catching #f5e3b1 highlights. Thin low-profile extrusion. Ultra-fine tone-on-tone engraved topographic contour lines; smooth flat face, no rugged mountains. Understated Apple-style precision product render, calm large studio light from upper left, meticulous edges, restrained luxury. NO GREEN anywhere, no neon, glitter, bright yellow, white rock, plastic or glass. Isolate on genuine transparent background: no background, floor, shadow plate or pedestal. Entire map centered and uncropped within a square composition with 12% transparent margins. No labels, text, flags, pins, buildings, compass, grids or symbols. Decorative country artwork, not scientific cartography. Precise recognizable Germany national outline, its northern coast and fine jagged land borders. Exclude all neighboring countries."
+    },
+    {
+      "kind": "country-map",
+      "slug": "netherlands",
+      "path": "public/assets/maps-gold/netherlands.png",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Create one high-resolution transparent PNG country map sculpture for a prestigious study-abroad website. Subject: THE NETHERLANDS. Accurate recognizable national silhouette, north up, almost top-down with only a slight oblique angle. The entire land is SATIN BRUSHED CHAMPAGNE GOLD TITANIUM: pale warm gold face #cfb77a, subtle bronze shadows #7b6035, softly polished thin bevel catching #f5e3b1 highlights. Thin low-profile extrusion. Ultra-fine tone-on-tone engraved topographic contour lines; smooth flat face, no rugged mountains. Understated Apple-style precision product render, calm large studio light from upper left, meticulous edges, restrained luxury. NO GREEN anywhere, no neon, glitter, bright yellow, white rock, plastic or glass. Isolate on genuine transparent background: no background, floor, shadow plate or pedestal. Entire map centered and uncropped within a square composition with 12% transparent margins. No labels, text, flags, pins, buildings, compass, grids or symbols. Decorative country artwork, not scientific cartography. Show the European Netherlands national outline, including Zeeland's estuary islands, the IJsselmeer as transparent water and the Wadden Islands. Exclude Belgium and Germany. No overseas territories or extra countries."
+    },
+    {
+      "kind": "country-map",
+      "slug": "france",
+      "path": "public/assets/maps-gold/france.png",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Create one high-resolution transparent PNG country map sculpture for a prestigious study-abroad website. Subject: FRANCE. Accurate recognizable national silhouette, north up, almost top-down with only a slight oblique angle. The entire land is SATIN BRUSHED CHAMPAGNE GOLD TITANIUM: pale warm gold face #cfb77a, subtle bronze shadows #7b6035, softly polished thin bevel catching #f5e3b1 highlights. Thin low-profile extrusion. Ultra-fine tone-on-tone engraved topographic contour lines; smooth flat face, no rugged mountains. Understated Apple-style precision product render, calm large studio light from upper left, meticulous edges, restrained luxury. NO GREEN anywhere, no neon, glitter, bright yellow, white rock, plastic or glass. Isolate on genuine transparent background: no background, floor, shadow plate or pedestal. Entire map centered and uncropped within a square composition with 12% transparent margins. No labels, text, flags, pins, buildings, compass, grids or symbols. Decorative country artwork, not scientific cartography. Show metropolitan mainland France with its recognizable hexagonal shape, Brittany, Normandy, Atlantic coast and Mediterranean coast, plus Corsica correctly detached southeast. Exclude neighboring countries and overseas territories."
+    },
+    {
+      "kind": "country-map",
+      "slug": "australia",
+      "path": "public/assets/maps-gold/australia.png",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Create one high-resolution transparent PNG country map sculpture for a prestigious study-abroad website. Subject: AUSTRALIA. Accurate recognizable national silhouette, north up, almost top-down with only a slight oblique angle. The entire land is SATIN BRUSHED CHAMPAGNE GOLD TITANIUM: pale warm gold face #cfb77a, subtle bronze shadows #7b6035, softly polished thin bevel catching #f5e3b1 highlights. Thin low-profile extrusion. Ultra-fine tone-on-tone engraved topographic contour lines; smooth flat face, no rugged mountains. Understated Apple-style precision product render, calm large studio light from upper left, meticulous edges, restrained luxury. NO GREEN anywhere, no neon, glitter, bright yellow, white rock, plastic or glass. Isolate on genuine transparent background: no background, floor, shadow plate or pedestal. Entire map centered and uncropped within a square composition with 12% transparent margins. No labels, text, flags, pins, buildings, compass, grids or symbols. Decorative country artwork, not scientific cartography. Include Australia's entire mainland with Cape York and the Gulf of Carpentaria, and detached Tasmania southeast in the correct position. No New Guinea or New Zealand."
+    },
+    {
+      "kind": "country-map",
+      "slug": "new-zealand",
+      "path": "public/assets/maps-gold/new-zealand.png",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Create one high-resolution transparent PNG country map sculpture for a prestigious study-abroad website. Subject: NEW ZEALAND. Accurate recognizable national silhouette, north up, almost top-down with only a slight oblique angle. The entire land is SATIN BRUSHED CHAMPAGNE GOLD TITANIUM: pale warm gold face #cfb77a, subtle bronze shadows #7b6035, softly polished thin bevel catching #f5e3b1 highlights. Thin low-profile extrusion. Ultra-fine tone-on-tone engraved topographic contour lines; smooth flat face, no rugged mountains. Understated Apple-style precision product render, calm large studio light from upper left, meticulous edges, restrained luxury. NO GREEN anywhere, no neon, glitter, bright yellow, white rock, plastic or glass. Isolate on genuine transparent background: no background, floor, shadow plate or pedestal. Entire map centered and uncropped within a square composition with 12% transparent margins. No labels, text, flags, pins, buildings, compass, grids or symbols. Decorative country artwork, not scientific cartography. Include distinct North Island and South Island separated by Cook Strait, plus Stewart Island south of South Island. Show correct northeast-to-southwest alignment, north up. No Australia."
+    },
+    {
+      "kind": "programme-illustration",
+      "slug": "mentoring",
+      "path": "public/assets/programmes-editorial/mentoring.png",
+      "transparent": false,
+      "prompt": "Use case: photorealistic-natural. Create a high-resolution portrait editorial photograph for Arjaa, a premium Omani study-abroad guidance website. 1024x1536 portrait composition, sophisticated natural photography, restrained warm ivory, champagne and charcoal palette, subtle fine film texture, exceptional detail and believable material surfaces. Soft directional daylight. Reserve the upper 35 percent as quiet darker architectural negative space for white HTML headline overlay; main subject occupies lower two-thirds. Rich dimensional composition, luxurious but authentic academic atmosphere. No rendered text, logos, watermarks, flags, fake university signage, people or faces. This is illustrative programme imagery, not a documentary claim of a specific campus. An intimate beautifully designed private library study desk with a closed ivory notebook, a refined brass pen, open academic books with indistinct unreadable pages, and a softly lit laptop seen obliquely with unidentifiable defocused screen. Warm walnut desk, blurred tall library shelving, sunlight from the right, sense of personal preparation and attentive mentoring. Avoid obvious stock-photo arrangement."
+    },
+    {
+      "kind": "programme-illustration",
+      "slug": "scholars",
+      "path": "public/assets/programmes-editorial/scholars.png",
+      "transparent": false,
+      "prompt": "Use case: photorealistic-natural. Create a high-resolution portrait editorial photograph for Arjaa, a premium Omani study-abroad guidance website. 1024x1536 portrait composition, sophisticated natural photography, restrained warm ivory, champagne and charcoal palette, subtle fine film texture, exceptional detail and believable material surfaces. Soft directional daylight. Reserve the upper 35 percent as quiet darker architectural negative space for white HTML headline overlay; main subject occupies lower two-thirds. Rich dimensional composition, luxurious but authentic academic atmosphere. No rendered text, logos, watermarks, flags, fake university signage, people or faces. This is illustrative programme imagery, not a documentary claim of a specific campus. A soaring modern university library atrium, refined pale limestone and warm oak, sculptural spiral stair and slim brass handrails, very tall glass windows with soft daylight, meticulously detailed quiet study desks below. Camera from an upper balcony, strong architectural depth and elegant vertical perspective, globally ambitious education. No people."
+    },
+    {
+      "kind": "programme-illustration",
+      "slug": "life-abroad",
+      "path": "public/assets/programmes-editorial/life-abroad.png",
+      "transparent": false,
+      "prompt": "Use case: photorealistic-natural. Create a high-resolution portrait editorial photograph for Arjaa, a premium Omani study-abroad guidance website. 1024x1536 portrait composition, sophisticated natural photography, restrained warm ivory, champagne and charcoal palette, subtle fine film texture, exceptional detail and believable material surfaces. Soft directional daylight. Reserve the upper 35 percent as quiet darker architectural negative space for white HTML headline overlay; main subject occupies lower two-thirds. Rich dimensional composition, luxurious but authentic academic atmosphere. No rendered text, logos, watermarks, flags, fake university signage, people or faces. This is illustrative programme imagery, not a documentary claim of a specific campus. A serene historic British university-style stone cloister opening to a sunlit quadrangle and a beautiful mature tree, warm honey limestone and subtle sandstone arches, finely detailed paving, soft morning light and realistic natural shadows. Camera looking through the shaded arch toward the inviting campus courtyard, atmospheric sense of arrival and possibility. No recognizable named campus or signage."
+    }
+  ]
+}

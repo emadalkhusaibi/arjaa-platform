@@ -1,0 +1,858 @@
+{
+  "snapshot": "2026-09-28",
+  "total": 2258,
+  "countryCount": 54,
+  "countries": [
+    {
+      "slug": "uk",
+      "name": "United Kingdom",
+      "nameAr": "المملكة المتحدة",
+      "count": 128,
+      "region": "europe",
+      "photo": {
+        "src": "/assets/atlas/uk.webp",
+        "title": "Tower Bridge",
+        "subject": "Tower Bridge",
+        "article": "https://en.wikipedia.org/wiki/Tower_Bridge",
+        "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+        "artist": "Fuzzypiggy",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file": "File:Tower_Bridge_at_Dawn.jpg",
+        "width": 960,
+        "height": 640
+      },
+      "universities": [
+        {
+          "id": "uk-38",
+          "name": "Oxford Brookes University",
+          "photo": {
+            "src": "/assets/institutions/uk-38-photo-edca13d1b6.webp",
+            "title": "Oxford Brookes University campus",
+            "subject": "Oxford Brookes University",
+            "file": "https://media-cdn.brookes.ac.uk/mediacontainer/medialibraries/oxfordbrookes/images/student%20life/campus%20life/campus-life-banner.jpg?width=900&height=350&ext=.jpg",
+            "source": "https://www.brookes.ac.uk/",
+            "article": "https://www.brookes.ac.uk/",
+            "assetSource": "https://media-cdn.brookes.ac.uk/mediacontainer/medialibraries/oxfordbrookes/images/student%20life/campus%20life/campus-life-banner.jpg?width=900&height=350&ext=.jpg",
+            "artist": "Oxford Brookes University",
+            "license": "University media; copyright retained by the institution",
+            "licenseUrl": "https://www.brookes.ac.uk/",
+            "entity": "Q132478",
+            "reviewedAt": "2026-09-28T22:28:11.777Z",
+            "width": 900,
+            "height": 350
+          },
+          "brand": {
+            "logo": "/assets/institutions/uk-38-logo-caf7672d6d.png",
+            "name": "Oxford Brookes University",
+            "source": "https://www.brookes.ac.uk/",
+            "article": "https://www.brookes.ac.uk/",
+            "assetSource": "https://www.brookes.ac.uk/getmedia/355438e9-d5d7-4ba5-b880-88bf59d8bf4d/brookeslogo.svg",
+            "artist": "Oxford Brookes University",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.brookes.ac.uk/",
+            "entity": "Q132478",
+            "reviewedAt": "2026-09-28T21:59:40.057Z",
+            "wide": true,
+            "colors": [
+              "#33373B"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        },
+        {
+          "id": "uk-74",
+          "name": "University of Cambridge",
+          "photo": {
+            "src": "/assets/institutions/uk-74-photo-international-9b82644f73.webp",
+            "title": "Aerial View of St Edmund's College",
+            "subject": "University of Cambridge",
+            "file": "https://upload.wikimedia.org/wikipedia/commons/f/f5/St_Edmund%27s_Aerial.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+            "source": "https://commons.wikimedia.org/wiki/File:St_Edmund%27s_Aerial.jpg",
+            "article": "https://commons.wikimedia.org/wiki/File:St_Edmund%27s_Aerial.jpg",
+            "assetSource": "https://upload.wikimedia.org/wikipedia/commons/f/f5/St_Edmund%27s_Aerial.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+            "artist": "DroitetLiberté",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "entity": "Q35794",
+            "reviewedAt": "2026-09-29T13:35:09.528Z",
+            "width": 1000,
+            "height": 562
+          },
+          "brand": {
+            "logo": "/assets/institutions/uk-74-logo-1c59437e52.png",
+            "name": "University of Cambridge",
+            "source": "https://www.cam.ac.uk/",
+            "article": "https://www.cam.ac.uk/",
+            "assetSource": "https://www.cam.ac.uk/themes/custom/fresh/images/interface/cambridge_university2.svg",
+            "artist": "University of Cambridge",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.cam.ac.uk/",
+            "entity": "Q35794",
+            "reviewedAt": "2026-09-28T21:59:40.938Z",
+            "wide": true,
+            "colors": [
+              "#9c5510",
+              "#e56764",
+              "#b29904"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        },
+        {
+          "id": "uk-22",
+          "name": "Imperial College London",
+          "photo": {
+            "src": "/assets/institutions/uk-22-photo-commons-485df5b12b.webp",
+            "title": "Imperial College London campus",
+            "subject": "Imperial College London",
+            "file": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Imperial_College_London_down_Exhibition_Road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "source": "https://commons.wikimedia.org/wiki/File:Imperial_College_London_down_Exhibition_Road.jpg",
+            "article": "https://commons.wikimedia.org/wiki/File:Imperial_College_London_down_Exhibition_Road.jpg",
+            "assetSource": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Imperial_College_London_down_Exhibition_Road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "artist": "Shadowssettle",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "entity": "Q189022",
+            "reviewedAt": "2026-09-28T22:51:01.959Z",
+            "width": 1000,
+            "height": 732
+          },
+          "brand": {
+            "logo": "/assets/institutions/uk-22-logo-commons-b8cd3e8e93.png",
+            "name": "Imperial College London",
+            "source": "https://commons.wikimedia.org/wiki/File:Imperial_College_London_new_logo.png",
+            "article": "https://commons.wikimedia.org/wiki/File:Imperial_College_London_new_logo.png",
+            "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/06/Imperial_College_London_new_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "artist": "Imperial College London",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "entity": "Q189022",
+            "reviewedAt": "2026-09-28T22:51:01.956Z",
+            "wide": true,
+            "colors": [
+              "#0000d0"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "germany",
+      "name": "Germany",
+      "nameAr": "ألمانيا",
+      "count": 112,
+      "region": "europe",
+      "photo": {
+        "src": "/assets/atlas/germany.webp",
+        "title": "Brandenburg Gate",
+        "subject": "Brandenburg Gate",
+        "article": "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+        "source": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+        "artist": "Thomas Wolf, www.foto-tw.de",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file": "File:Brandenburger_Tor_abends.jpg",
+        "width": 960,
+        "height": 640
+      },
+      "universities": [
+        {
+          "id": "germany-65",
+          "name": "Technical University of Munich",
+          "photo": {
+            "src": "/assets/institutions/germany-65-photo.webp",
+            "title": "Technical University of Munich",
+            "subject": "Technical University of Munich",
+            "source": "https://commons.wikimedia.org/wiki/File:Technische_Universitaet_Muenchen-1.jpg",
+            "artist": "Rufus46",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "file": "File:Technische Universitaet Muenchen-1.jpg",
+            "article": "https://en.wikipedia.org/wiki/Technical_University_of_Munich",
+            "entity": "Q157808",
+            "width": 640,
+            "height": 1000
+          },
+          "brand": {
+            "logo": "/assets/institutions/germany-65-logo.png",
+            "name": "Technical University of Munich",
+            "source": "https://commons.wikimedia.org/wiki/File:TU_Muenchen_Logo.svg",
+            "artist": "Unknown authorUnknown author",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "file": "File:TU Muenchen Logo.svg",
+            "article": "https://en.wikipedia.org/wiki/Technical_University_of_Munich",
+            "entity": "Q157808",
+            "wide": true,
+            "colors": [
+              "#0069c4"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        },
+        {
+          "id": "germany-84",
+          "name": "University of Heidelberg",
+          "photo": {
+            "src": "/assets/institutions/germany-84-photo-13d29a86ef.webp",
+            "title": "University of Heidelberg campus",
+            "subject": "University of Heidelberg",
+            "file": "https://backend.uni-heidelberg.de/sites/default/files/styles/img_21_9_aspect_3100/public/2018-06/Alte%20Uni%20Haupteingang-1249.jpg?h=637a6915&itok=qU4js6l0",
+            "source": "https://www.uni-heidelberg.de/en",
+            "article": "https://www.uni-heidelberg.de/en",
+            "assetSource": "https://backend.uni-heidelberg.de/sites/default/files/styles/img_21_9_aspect_3100/public/2018-06/Alte%20Uni%20Haupteingang-1249.jpg?h=637a6915&itok=qU4js6l0",
+            "artist": "University of Heidelberg",
+            "license": "University media; copyright retained by the institution",
+            "licenseUrl": "https://www.uni-heidelberg.de/en",
+            "entity": "Q151510",
+            "reviewedAt": "2026-09-28T22:18:20.734Z",
+            "width": 1000,
+            "height": 1000
+          },
+          "brand": {
+            "logo": "/assets/institutions/germany-84-logo.png",
+            "name": "Heidelberg University",
+            "source": "https://commons.wikimedia.org/wiki/File:Ruprecht-Karls-Universit%C3%A4t_Heidelberg_Logo.svg",
+            "artist": "Original: Tou-x Vector: Lệ Xuân",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "file": "File:Ruprecht-Karls-Universität Heidelberg Logo.svg",
+            "article": "https://en.wikipedia.org/wiki/Heidelberg_University",
+            "entity": "Q151510",
+            "wide": false,
+            "colors": [
+              "#9c0721",
+              "#590f07"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        },
+        {
+          "id": "germany-38",
+          "name": "Humboldt University of Berlin",
+          "photo": {
+            "src": "/assets/institutions/germany-38-photo.webp",
+            "title": "Humboldt University of Berlin",
+            "subject": "Humboldt University of Berlin",
+            "source": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn_Humboldtova_univerzita_3.jpg",
+            "artist": "VitVit",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "file": "File:Berlín Humboldtova univerzita 3.jpg",
+            "article": "https://en.wikipedia.org/wiki/Humboldt_University_of_Berlin",
+            "entity": "Q152087",
+            "width": 760,
+            "height": 431
+          },
+          "brand": {
+            "logo": "/assets/institutions/germany-38-logo.png",
+            "name": "Humboldt University of Berlin",
+            "source": "https://commons.wikimedia.org/wiki/File:Huberlin-logo.svg",
+            "artist": "Humboldt-Universität Berlin",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "file": "File:Huberlin-logo.svg",
+            "article": "https://en.wikipedia.org/wiki/Humboldt_University_of_Berlin",
+            "entity": "Q152087",
+            "wide": false,
+            "colors": [
+              "#9bb4d2",
+              "#567fb2",
+              "#124c93"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "dark"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "nameAr": "سويسرا",
+      "count": 17,
+      "region": "europe",
+      "photo": {
+        "src": "/assets/atlas/switzerland.webp",
+        "title": "Chapel Bridge",
+        "subject": "Chapel Bridge",
+        "article": "https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke",
+        "source": "https://commons.wikimedia.org/wiki/File:Kapellbruecke.JPG",
+        "artist": "Simon Koopmann",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "file": "File:Kapellbruecke.JPG",
+        "width": 960,
+        "height": 638
+      },
+      "universities": [
+        {
+          "id": "switzerland-3",
+          "name": "Swiss Federal Institute of Technology Zurich",
+          "photo": {
+            "src": "/assets/institutions/switzerland-3-photo-fcf8d11e52.webp",
+            "title": "Swiss Federal Institute of Technology Zurich campus",
+            "subject": "Swiss Federal Institute of Technology Zurich",
+            "file": "https://ethz.ch/etc/designs/ethz/img/header/eth_default_og.jpg",
+            "source": "https://ethz.ch/de.html",
+            "article": "https://ethz.ch/de.html",
+            "assetSource": "https://ethz.ch/etc/designs/ethz/img/header/eth_default_og.jpg",
+            "artist": "Swiss Federal Institute of Technology Zurich",
+            "license": "University media; copyright retained by the institution",
+            "licenseUrl": "https://ethz.ch/de.html",
+            "entity": "Q11942",
+            "reviewedAt": "2026-09-28T22:12:57.171Z",
+            "width": 1000,
+            "height": 562
+          },
+          "brand": {
+            "logo": "/assets/institutions/switzerland-3-logo-99faa46e3b.png",
+            "name": "Swiss Federal Institute of Technology Zurich",
+            "source": "https://ethz.ch/de.html",
+            "article": "https://ethz.ch/de.html",
+            "assetSource": "https://ethz.ch/de.html#switzerland-3-inline-0.svg",
+            "artist": "Swiss Federal Institute of Technology Zurich",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://ethz.ch/de.html",
+            "entity": "Q11942",
+            "reviewedAt": "2026-09-28T21:59:40.260Z",
+            "wide": true,
+            "colors": [
+              "#33373B"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        },
+        {
+          "id": "switzerland-4",
+          "name": "Swiss Federal Institutes of Technology of Lausanne",
+          "photo": {
+            "src": "/assets/institutions/switzerland-4-photo-20e73c8d8e.webp",
+            "title": "Swiss Federal Institutes of Technology of Lausanne campus",
+            "subject": "Swiss Federal Institutes of Technology of Lausanne",
+            "file": "https://www.epfl.ch/wp-content/uploads/2020/01/EPFL-vue-aerienne.jpg",
+            "source": "https://www.epfl.ch/fr/",
+            "article": "https://www.epfl.ch/fr/",
+            "assetSource": "https://www.epfl.ch/wp-content/uploads/2020/01/EPFL-vue-aerienne.jpg",
+            "artist": "Swiss Federal Institutes of Technology of Lausanne",
+            "license": "University media; copyright retained by the institution",
+            "licenseUrl": "https://www.epfl.ch/fr/",
+            "reviewedAt": "2026-09-28T22:12:57.349Z",
+            "width": 1000,
+            "height": 750
+          },
+          "brand": {
+            "logo": "/assets/institutions/switzerland-4-logo-e569b16adb.png",
+            "name": "Swiss Federal Institutes of Technology of Lausanne",
+            "source": "https://www.epfl.ch/fr/",
+            "article": "https://www.epfl.ch/fr/",
+            "assetSource": "https://www.epfl.ch/wp-content/themes/wp-theme-2018/assets/svg/epfl-logo.svg",
+            "artist": "Swiss Federal Institutes of Technology of Lausanne",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.epfl.ch/fr/",
+            "reviewedAt": "2026-09-28T21:59:40.901Z",
+            "wide": true,
+            "colors": [
+              "#ff0000"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        },
+        {
+          "id": "switzerland-9",
+          "name": "University of Geneva",
+          "photo": {
+            "src": "/assets/institutions/switzerland-9-photo-156567ff8d.webp",
+            "title": "University of Geneva campus",
+            "subject": "University of Geneva",
+            "file": "https://vie-de-campus.unige.ch/application/files/6517/0964/5060/bandeau04.jpg",
+            "source": "https://www.unige.ch/",
+            "article": "https://www.unige.ch/",
+            "assetSource": "https://vie-de-campus.unige.ch/application/files/6517/0964/5060/bandeau04.jpg",
+            "artist": "University of Geneva",
+            "license": "University media; copyright retained by the institution",
+            "licenseUrl": "https://www.unige.ch/",
+            "entity": "Q503473",
+            "reviewedAt": "2026-09-28T22:28:12.088Z",
+            "width": 1000,
+            "height": 250
+          },
+          "brand": {
+            "logo": "/assets/institutions/switzerland-9-logo-ccfd619d85.png",
+            "name": "University of Geneva",
+            "source": "https://www.unige.ch/",
+            "article": "https://www.unige.ch/",
+            "assetSource": "https://www.unige.ch/cdn/themes/unige2016/img/unige-logo.svg",
+            "artist": "University of Geneva",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.unige.ch/",
+            "entity": "Q503473",
+            "reviewedAt": "2026-09-28T21:59:41.080Z",
+            "wide": true,
+            "colors": [
+              "#33373B"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "dark"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "japan",
+      "name": "Japan",
+      "nameAr": "اليابان",
+      "count": 53,
+      "region": "asia",
+      "photo": {
+        "src": "/assets/atlas/japan.webp",
+        "title": "Kiyomizu-dera",
+        "subject": "Kiyomizu-dera",
+        "article": "https://en.wikipedia.org/wiki/Kiyomizu-dera",
+        "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg",
+        "artist": "Jordy Meow",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "file": "File:Kiyomizu.jpg",
+        "width": 960,
+        "height": 641
+      },
+      "universities": [
+        {
+          "id": "japan-33",
+          "name": "Institute of Science Tokyo",
+          "photo": {
+            "src": "/assets/institutions/japan-33-photo-33b2b70b8c.webp",
+            "title": "Institute of Science Tokyo campus",
+            "subject": "Institute of Science Tokyo",
+            "file": "https://www.isct.ac.jp/cms/component/data/3477/059f3662cfb29e7d7ce9869d47363e12.webp",
+            "source": "https://www.isct.ac.jp/en",
+            "article": "https://www.isct.ac.jp/en",
+            "assetSource": "https://www.isct.ac.jp/cms/component/data/3477/059f3662cfb29e7d7ce9869d47363e12.webp",
+            "artist": "Institute of Science Tokyo",
+            "license": "University media; copyright retained by the institution",
+            "licenseUrl": "https://www.isct.ac.jp/en",
+            "entity": "Q116264906",
+            "reviewedAt": "2026-09-28T22:35:19.786Z",
+            "width": 1000,
+            "height": 562
+          },
+          "brand": {
+            "logo": "/assets/institutions/japan-33-logo-cb57fded57.png",
+            "name": "Institute of Science Tokyo",
+            "source": "https://www.isct.ac.jp/en",
+            "article": "https://www.isct.ac.jp/en",
+            "assetSource": "https://www.isct.ac.jp/assets/img/logo.svg",
+            "artist": "Institute of Science Tokyo",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.isct.ac.jp/en",
+            "entity": "Q116264906",
+            "reviewedAt": "2026-09-28T22:18:20.642Z",
+            "wide": true,
+            "colors": [
+              "#1e347f",
+              "#8199c5",
+              "#556ba1"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        },
+        {
+          "id": "japan-15",
+          "name": "Kyoto University",
+          "photo": {
+            "src": "/assets/atlas/japan-15.webp",
+            "title": "Kyoto University",
+            "subject": "Kyoto University",
+            "article": "https://en.wikipedia.org/wiki/Kyoto_University",
+            "source": "https://commons.wikimedia.org/wiki/File:Kyoto_University_Campus.jpg",
+            "artist": "Soraie8288",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "file": "File:Kyoto University Campus.jpg",
+            "entity": "Q336264",
+            "width": 640,
+            "height": 480
+          },
+          "brand": {
+            "logo": "/assets/institutions/japan-15-logo-89c281d9d1.png",
+            "name": "Kyoto University",
+            "source": "https://www.kyoto-u.ac.jp/ja",
+            "article": "https://www.kyoto-u.ac.jp/ja",
+            "assetSource": "https://www.kyoto-u.ac.jp/themes/custom/camphor/images/header-logo-horizontal.svg",
+            "artist": "Kyoto University",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.kyoto-u.ac.jp/ja",
+            "entity": "Q336264",
+            "reviewedAt": "2026-09-28T21:59:40.296Z",
+            "wide": true,
+            "colors": [
+              "#33373B"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "dark"
+          }
+        },
+        {
+          "id": "japan-23",
+          "name": "Osaka University",
+          "photo": {
+            "src": "/assets/institutions/japan-23-photo-commons-ed4b4a0964.webp",
+            "title": "Osaka University campus",
+            "subject": "Osaka University",
+            "file": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Osaka_University_Faculty_of_Medicine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "source": "https://commons.wikimedia.org/wiki/File:Osaka_University_Faculty_of_Medicine.jpg",
+            "article": "https://commons.wikimedia.org/wiki/File:Osaka_University_Faculty_of_Medicine.jpg",
+            "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Osaka_University_Faculty_of_Medicine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "artist": "ignis",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "entity": "Q651233",
+            "reviewedAt": "2026-09-28T23:04:15.680Z",
+            "width": 1000,
+            "height": 667
+          },
+          "brand": {
+            "logo": "/assets/institutions/japan-23-logo-724794d116.png",
+            "name": "Osaka University",
+            "source": "https://www.osaka-u.ac.jp/ja",
+            "article": "https://www.osaka-u.ac.jp/ja",
+            "assetSource": "https://www.osaka-u.ac.jp/assets/images/header/logo_for_folder.svg",
+            "artist": "Osaka University",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.osaka-u.ac.jp/ja",
+            "entity": "Q651233",
+            "reviewedAt": "2026-09-28T21:59:39.258Z",
+            "wide": true,
+            "colors": [
+              "#2d2880"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "australia",
+      "name": "Australia",
+      "nameAr": "استراليا",
+      "count": 38,
+      "region": "oceania",
+      "photo": {
+        "src": "/assets/atlas/australia.webp",
+        "title": "Sydney Opera House",
+        "subject": "Sydney Opera House",
+        "article": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+        "source": "https://commons.wikimedia.org/wiki/File:Sydney_Australia._(21339175489).jpg",
+        "artist": "Bernard Spragg. NZ from Christchurch, New Zealand",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "file": "File:Sydney_Australia._(21339175489).jpg",
+        "width": 960,
+        "height": 589
+      },
+      "universities": [
+        {
+          "id": "australia-3",
+          "name": "University of Melbourne",
+          "photo": {
+            "src": "/assets/institutions/australia-3-photo-wiki-faf537a9e0.webp",
+            "title": "University of Melbourne, Old Arts Building",
+            "subject": "University of Melbourne",
+            "file": "https://upload.wikimedia.org/wikipedia/commons/7/7d/University_of_Melbourne%2C_Old_Arts_Building.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+            "source": "https://commons.wikimedia.org/wiki/File:University_of_Melbourne,_Old_Arts_Building.jpg",
+            "article": "https://commons.wikimedia.org/wiki/File:University_of_Melbourne,_Old_Arts_Building.jpg",
+            "assetSource": "https://upload.wikimedia.org/wikipedia/commons/7/7d/University_of_Melbourne%2C_Old_Arts_Building.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+            "artist": "Unknown author Unknown author",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "entity": "Q319078",
+            "reviewedAt": "2026-09-29T13:22:45.643Z",
+            "width": 1000,
+            "height": 667
+          },
+          "brand": {
+            "logo": "/assets/5c7b2b27fc21.png",
+            "name": "University of Melbourne",
+            "wide": false,
+            "colors": [
+              "#2c66a0",
+              "#9bb6d1",
+              "#638eb8"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "source": "https://i.postimg.cc/KvHjtyhc/the-university-of-melbourne-logo-png-transparent.png",
+            "assetSource": "https://i.postimg.cc/KvHjtyhc/the-university-of-melbourne-logo-png-transparent.png",
+            "artist": "University of Melbourne",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.unimelb.edu.au",
+            "surface": "dark"
+          }
+        },
+        {
+          "id": "australia-1",
+          "name": "Australian National University",
+          "photo": {
+            "src": "/assets/institutions/australia-1-campus-review-2.webp",
+            "title": "Di Riddell Student Centre, Australian National University",
+            "subject": "Australian National University",
+            "file": "https://upload.wikimedia.org/wikipedia/commons/6/6c/AUS_Canberra%2C_Central%2C_Australian_National_University_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "source": "https://commons.wikimedia.org/wiki/File:AUS_Canberra,_Central,_Australian_National_University_004.jpg",
+            "article": "https://commons.wikimedia.org/wiki/File:AUS_Canberra,_Central,_Australian_National_University_004.jpg",
+            "assetSource": "https://upload.wikimedia.org/wikipedia/commons/6/6c/AUS_Canberra%2C_Central%2C_Australian_National_University_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "artist": "-wuppertaler",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "entity": "Q127990",
+            "reviewedAt": "2026-09-29T14:08:29.928Z",
+            "width": 1200,
+            "height": 765
+          },
+          "brand": {
+            "logo": "/assets/institutions/australia-1-logo-international-44024ad013.png",
+            "name": "Australian National University",
+            "source": "https://zh.wikipedia.org/wiki/File:Australian_National_University_Logo.svg",
+            "article": "https://zh.wikipedia.org/wiki/File:Australian_National_University_Logo.svg",
+            "assetSource": "https://upload.wikimedia.org/wikipedia/zh/4/46/Australian_National_University_Logo.svg?utm_source=zh.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+            "artist": "Australian National University",
+            "license": "Fair use",
+            "licenseUrl": "https://zh.wikipedia.org/wiki/File:Australian_National_University_Logo.svg",
+            "entity": "Q127990",
+            "reviewedAt": "2026-09-29T13:53:11.080Z",
+            "wide": true,
+            "colors": [
+              "#be862a"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        },
+        {
+          "id": "australia-7",
+          "name": "University of Sydney",
+          "photo": {
+            "src": "/assets/institutions/australia-7-photo-8ecdc5baa6.webp",
+            "title": "University of Sydney campus",
+            "subject": "University of Sydney",
+            "file": "https://www.sydney.edu.au/content/dam/homepage-hero-2026/cs6259_cropv2_highres_heromage001.jpg",
+            "source": "https://www.sydney.edu.au/",
+            "article": "https://www.sydney.edu.au/",
+            "assetSource": "https://www.sydney.edu.au/content/dam/homepage-hero-2026/cs6259_cropv2_highres_heromage001.jpg",
+            "artist": "University of Sydney",
+            "license": "University media; copyright retained by the institution",
+            "licenseUrl": "https://www.sydney.edu.au/",
+            "entity": "Q487556",
+            "reviewedAt": "2026-09-28T22:12:57.159Z",
+            "width": 1000,
+            "height": 524
+          },
+          "brand": {
+            "logo": "/assets/institutions/australia-7-logo-ad093aefd5.png",
+            "name": "University of Sydney",
+            "source": "https://www.sydney.edu.au/",
+            "article": "https://www.sydney.edu.au/",
+            "assetSource": "https://www.sydney.edu.au/content/dam/icons/logos/logo-usyd-dark.svg",
+            "artist": "University of Sydney",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.sydney.edu.au/",
+            "entity": "Q487556",
+            "reviewedAt": "2026-09-28T21:59:39.930Z",
+            "wide": true,
+            "colors": [
+              "#33373B"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "canada",
+      "name": "Canada",
+      "nameAr": "كندا",
+      "count": 86,
+      "region": "americas",
+      "photo": {
+        "src": "/assets/atlas/canada.webp",
+        "title": "Moraine Lake",
+        "subject": "Moraine Lake",
+        "article": "https://en.wikipedia.org/wiki/Moraine_Lake",
+        "source": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
+        "artist": "Gorgo",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "file": "File:Moraine_Lake_17092005.jpg",
+        "width": 960,
+        "height": 720
+      },
+      "universities": [
+        {
+          "id": "canada-37",
+          "name": "Toronto Metropolitan Unive rsity",
+          "photo": {
+            "src": "/assets/institutions/canada-37-photo-b878eda6ba.webp",
+            "title": "Toronto Metropolitan Unive rsity campus",
+            "subject": "Toronto Metropolitan Unive rsity",
+            "file": "https://www.torontomu.ca/content/dam/images/home/tmu-quad-lto.jpg",
+            "source": "https://www.torontomu.ca/",
+            "article": "https://www.torontomu.ca/",
+            "assetSource": "https://www.torontomu.ca/content/dam/images/home/tmu-quad-lto.jpg",
+            "artist": "Toronto Metropolitan Unive rsity",
+            "license": "University media; copyright retained by the institution",
+            "licenseUrl": "https://www.torontomu.ca/",
+            "reviewedAt": "2026-09-28T22:12:56.291Z",
+            "width": 1000,
+            "height": 750
+          },
+          "brand": {
+            "logo": "/assets/institutions/canada-37-logo-8d67a92028.png",
+            "name": "Toronto Metropolitan Unive rsity",
+            "source": "https://www.torontomu.ca/",
+            "article": "https://www.torontomu.ca/",
+            "assetSource": "https://www.torontomu.ca/etc.clientlibs/ryecms/static/clientlib-site/resources/images/tmu_logo.svg",
+            "artist": "Toronto Metropolitan Unive rsity",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.torontomu.ca/",
+            "reviewedAt": "2026-09-28T21:59:39.945Z",
+            "wide": false,
+            "colors": [
+              "#014c9b",
+              "#ffdc00",
+              "#b3cae1"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        },
+        {
+          "id": "canada-25",
+          "name": "McGill University",
+          "photo": {
+            "src": "/assets/institutions/canada-25-photo-commons-ca7265cdf4.webp",
+            "title": "McGill University campus",
+            "subject": "McGill University",
+            "file": "https://upload.wikimedia.org/wikipedia/commons/d/df/Arts_Building%2C_McGill_University%2C_Aug_31_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "source": "https://commons.wikimedia.org/wiki/File:Arts_Building,_McGill_University,_Aug_31_2022.jpg",
+            "article": "https://commons.wikimedia.org/wiki/File:Arts_Building,_McGill_University,_Aug_31_2022.jpg",
+            "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/df/Arts_Building%2C_McGill_University%2C_Aug_31_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "artist": "D. Benjamin Miller",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "entity": "Q201492",
+            "reviewedAt": "2026-09-28T22:51:02.058Z",
+            "width": 960,
+            "height": 640
+          },
+          "brand": {
+            "logo": "/assets/institutions/canada-25-logo-reclassified-5ceab62c3a.png",
+            "name": "McGill University",
+            "source": "https://www.mcgill.ca/",
+            "article": "https://www.mcgill.ca/",
+            "assetSource": "https://www.mcgill.ca/sites/all/themes/moriarty/images/mcgill_crest.png",
+            "artist": "McGill University",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.mcgill.ca/",
+            "entity": "Q201492",
+            "reviewedAt": "2026-09-28T22:35:19.618Z",
+            "wide": false,
+            "colors": [
+              "#ec1125",
+              "#f8cace",
+              "#f25866"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": false,
+            "transparent": false,
+            "surface": "light"
+          }
+        },
+        {
+          "id": "canada-5",
+          "name": "British Columbia Institute of Technology",
+          "photo": {
+            "src": "/assets/institutions/canada-5-photo-ae017876ab.webp",
+            "title": "British Columbia Institute of Technology campus",
+            "subject": "British Columbia Institute of Technology",
+            "file": "https://www.bcit.ca/wp-content/uploads/2020/02/homepage_nuytco3-1200x630.jpg",
+            "source": "https://www.bcit.ca/",
+            "article": "https://www.bcit.ca/",
+            "assetSource": "https://www.bcit.ca/wp-content/uploads/2020/02/homepage_nuytco3-1200x630.jpg",
+            "artist": "British Columbia Institute of Technology",
+            "license": "University media; copyright retained by the institution",
+            "licenseUrl": "https://www.bcit.ca/",
+            "entity": "Q820796",
+            "reviewedAt": "2026-09-28T22:12:57.166Z",
+            "width": 1000,
+            "height": 525
+          },
+          "brand": {
+            "logo": "/assets/institutions/canada-5-logo-svg-17fee3353d.png",
+            "name": "British Columbia Institute of Technology",
+            "source": "https://www.bcit.ca/",
+            "article": "https://www.bcit.ca/",
+            "assetSource": "https://www.bcit.ca/#embedded-svg-17fee3353d",
+            "artist": "British Columbia Institute of Technology",
+            "license": "University trademark; rights retained by the institution",
+            "licenseUrl": "https://www.bcit.ca/",
+            "entity": "Q820796",
+            "reviewedAt": "2026-09-29T13:28:04.952Z",
+            "wide": false,
+            "colors": [
+              "#fff200",
+              "#013b71",
+              "#3b6657"
+            ],
+            "colorSource": "sampled-logo",
+            "hasAlpha": true,
+            "transparent": true,
+            "surface": "light"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  [
+    "CNAME",
+    "sparkpost._domainkey",
+    "sparkpost._domainkey.webador.com",
+    "",
+    "1 hour"
+  ],
+  [
+    "CNAME",
+    "jouwweb._domainkey",
+    "website-rendering._domainkey.jouwweb.nl",
+    "",
+    "1 hour"
+  ],
+  [
+    "TXT",
+    "mandrill._domainkey",
+    "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCrLHiExVd55zd/IQ/J/mRwSRMAocV/hMB3jXwaHH36d9NaVynQFYV8NaWi69c1veUtRzGt7yAioXqLj7Z4TeEUoOLgrKsn8YnckGs9i3B3tVFB+Ch/4mPhXWiNfNdynHWBcPcbJ8kjEQ2U8y78dHZj1YeRXXVvWob2OaKynO8/lQIDAQAB;",
+    "",
+    "3600"
+  ],
+  [
+    "CNAME",
+    "autodiscover",
+    "block.mail.webador.com",
+    "",
+    "3600"
+  ],
+  [
+    "SRV",
+    "_autodiscover._tcp",
+    "0 443 autoconfig.mail.webador.com",
+    "0",
+    "3600"
+  ],
+  [
+    "CNAME",
+    "mail",
+    "mail.webador.com",
+    "",
+    "3600"
+  ],
+  [
+    "CNAME",
+    "autoconfig",
+    "autoconfig.mail.webador.com",
+    "",
+    "3600"
+  ],
+  [
+    "TXT",
+    "_dmarc",
+    "v=DMARC1; p=none",
+    "",
+    "3600"
+  ],
+  [
+    "CNAME",
+    "*",
+    "website-rendering.webador.com",
+    "",
+    "3600"
+  ],
+  [
+    "TXT",
+    "",
+    "v=spf1 include:_spf.webador.com ~all",
+    "",
+    "3600"
+  ],
+  [
+    "MX",
+    "",
+    "mail.webador.com",
+    "0",
+    "3600"
+  ],
+  [
+    "A",
+    "",
+    "35.204.150.5",
+    "",
+    "3600"
+  ]
+]
